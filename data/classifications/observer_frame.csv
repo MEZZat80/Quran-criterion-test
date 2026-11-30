@@ -1,0 +1,74 @@
+item_id,corpus,reference,arabic_excerpt,class,marker_or_note
+OF001,quran,Q 6:76,فلما جن عليه الليل رأى كوكبا قال هذا ربي فلما أفل,A,perception
+OF002,quran,Q 6:77,فلما رأى القمر بازغا قال هذا ربي فلما أفل,A,perception
+OF003,quran,Q 6:78,فلما رأى الشمس بازغة قال هذا ربي هذا أكبر فلما أفلت,A,perception
+OF004,quran,Q 18:17,وترى الشمس إذا طلعت تزاور عن كهفهم ذات اليمين وإذا غربت تقرضهم,A,perception
+OF005,quran,Q 18:86,حتى إذا بلغ مغرب الشمس وجدها تغرب في عين حمئة,A,perception
+OF006,quran,Q 18:90,حتى إذا بلغ مطلع الشمس وجدها تطلع على قوم,A,perception
+OF007,quran,Q 20:130,وسبح بحمد ربك قبل طلوع الشمس وقبل غروبها,A,command / human time
+OF008,quran,Q 50:39,وسبح بحمد ربك قبل طلوع الشمس وقبل الغروب,A,command / human time
+OF009,quran,Q 17:78,أقم الصلاة لدلوك الشمس إلى غسق الليل,A,command / human time
+OF010,quran,Q 52:49,ومن الليل فسبحه وإدبار النجوم,A,command / human time
+OF011,quran,Q 53:1,والنجم إذا هوى,A,not apparent motion: hawa is not afala (settled separately); counted as consistent
+OF012,hadith,Bukhari 542 / Muslim 1329,فإن استطعتم أن لا تغلبوا على صلاة قبل طلوع الشمس وقبل غروبها فافعلوا,A,human time
+OF013,hadith,Bukhari 566 / Muslim 1270,من أدرك من الصبح ركعة قبل أن تطلع الشمس فقد أدرك الصبح,A,human time
+OF014,hadith,Bukhari 545,إنما بقاؤكم فيما سلف قبلكم من الأمم كما بين صلاة العصر إلى غروب الشمس,A,human time
+OF015,hadith,Muslim 1815,لا صلاة بعد صلاة العصر حتى تغرب الشمس ولا صلاة بعد صلاة الفجر حتى تطلع الشمس,A,command / human time
+OF016,hadith,Bukhari 571 / Muslim 1817,لا تحروا بصلاتكم طلوع الشمس ولا غروبها,A,command
+OF017,hadith,Bukhari 3138,إذا طلع حاجب الشمس فدعوا الصلاة حتى تبرز… فإنها تطلع بين قرني شيطان,A,command
+OF018,hadith,Muslim 1284,ووقت صلاة الصبح من طلوع الفجر ما لم تطلع الشمس فإذا طلعت الشمس فأمسك عن الصلاة,A,human time
+OF019,hadith,Muslim 1822,أقصر عن الصلاة حتى تطلع الشمس… فإنها تطلع حين تطلع بين قرني شيطان وحينئذ يسجد لها الكفار,A,command
+OF020,hadith,Bukhari 2598 / Muslim 2219,كل سلامى من الناس عليه صدقة كل يوم تطلع فيه الشمس,A,human time (sensitivity: B)
+OF021,hadith,Bukhari 1883,إذا أقبل الليل من هاهنا وأدبر النهار من هاهنا وغربت الشمس فقد أفطر الصائم,A,human time
+OF022,hadith,Muslim 1320,شغلونا عن الصلاة الوسطى حتى غربت الشمس,A,human time
+OF023,hadith,Muslim 1331,لن يلج النار أحد صلى قبل طلوع الشمس وقبل غروبها,A,human time
+OF024,hadith,Muslim 1819,ولا صلاة بعدها حتى يطلع الشاهد والشاهد النجم,A,human time
+OF025,hadith,Muslim 6694,من تاب قبل أن تطلع الشمس من مغربها تاب الله عليه,A,human time
+OF026,hadith,Muslim 6817,يبسط يده بالنهار ليتوب مسيء الليل حتى تطلع الشمس من مغربها,A,human time
+OF027,hadith,Bukhari 4430,لا تقوم الساعة حتى تطلع الشمس من مغربها فإذا طلعت ورآها الناس آمنوا أجمعون,A,perception
+OF028,hadith,Muslim 7106,إنها لن تقوم حتى ترون قبلها عشر آيات… وطلوع الشمس من مغربها,A,perception
+OF029,hadith,Muslim 2663,أيكم يذكر حين طلع القمر وهو مثل شق جفنة,A,perception
+OF030,hadith,Bukhari 6317 / Muslim 6963,كما تراءون الكوكب الغارب في الأفق الشرقي والغربي,A,perception
+OF031,hadith,Bukhari 6827,الفتنة هاهنا من حيث يطلع قرن الشيطان أو قال قرن الشمس,A,direction
+OF032,hadith,Muslim 96,والفخر والخيلاء في الفدادين أهل الوبر قبل مطلع الشمس,A,direction
+OF033,hadith,Muslim 7213,بادروا بالأعمال ستا طلوع الشمس من مغربها أو الدخان…,A,command
+OF034,hadith,Muslim 303,ثلاث إذا خرجن لا ينفع نفسا إيمانها… طلوع الشمس من مغربها,A,effect on humans
+OF035,hadith,"Bukhari 3066, 4596, 7141; Muslim 304, 306",إن هذه تجري حتى تنتهي إلى مستقرها تحت العرش… فترجع فتصبح طالعة من مطلعها ثم تجري,B,unmarked (consistent across 6 narrations)
+OF036,hadith,Bukhari 2680 / Muslim 4742,خير مما تطلع عليه الشمس وتغرب,B,unmarked idiom (sensitivity: A)
+OF037,hadith,Muslim 1868,خير يوم طلعت عليه الشمس يوم الجمعة,B,unmarked idiom (sensitivity: A)
+OF038,hadith,Muslim 7199,إن أول الآيات خروجا طلوع الشمس من مغربها,B,unmarked
+OF039,hadith,Muslim 1677,وأمارتها أن تطلع الشمس في صبيحة يومها بيضاء لا شعاع لها,X,"Companion's words (Ubayy), not the Prophet's"
+OF040,jahili,'Alqama,فجالدتهم… وقد حان من شمس النهار غروب,A,human time
+OF041,jahili,'Amr ibn Qami'a,فأدلج حتى تطلع الشمس قاصدا,A,human time
+OF042,jahili,'Antara,كم ليلة سرت في البيداء منفردا والليل للغرب قد مالت كواكبه,A,direction / human time
+OF043,jahili,Hatim,سبقت طلوع الشمس منها بمرصد,A,human time
+OF044,jahili,Hatim,إذا النجم أضحى مغرب الشمس مائلا,A,direction
+OF045,jahili,al-Muhalhil,وأبكي والنجوم مطلعات,A,human time
+OF046,jahili,Qays ibn al-Khatim,فرأيت مثل الشمس عند طلوعها,A,perception
+OF047,jahili,Salama ibn Jandal,إنا إذا غربت شمس أو ارتفعت,A,human time
+OF048,jahili,Tufayl,لا يرى النجم طالعا من الليل,A,perception
+OF049,jahili,Tufayl,تخال الشمس فيها بعيد طلوعها,A,perception
+OF050,jahili,Imru' al-Qays,الخير ما طلعت شمس وما غربت,B,unmarked
+OF051,jahili,al-Muhalhil,أظلمت شمس النهار فما تريد طلوعا,B,unmarked
+OF052,jahili,al-Nabigha,كالشمس يوم طلوعها بالأسعد,B,simile with the real sun (sensitivity: excluded)
+OF053,jahili,al-Nabigha,يوما كأيام تبدو كواكبه والشمس طالعة,B,unmarked (sensitivity: A)
+OF054,jahili,'Antara,أشارت إليها الشمس عند غروبها تقول إذا اسود الدجى فاطلعي بعدي,X,body personified
+OF055,jahili,'Antara,شمس إذا طلعت سجدت جلالة لجمالها,X,body stands for a person
+OF056,jahili,al-Nabigha,فإنك شمس والملوك كواكب إذا طلعت لم يبد منهن كوكب,X,body stands for a person
+OF057,post_islamic,al-Mutanabbi,أراقب فيه الشمس أيان تغرب,A,perception
+OF058,post_islamic,al-Sharif al-Radi,وأرعى طلوع النجم حتى مغيبه,A,perception
+OF059,post_islamic,al-Sharif al-Radi,رد الضوء من مطلع الشمس,A,direction
+OF060,post_islamic,al-Sharif al-Radi,يسير أمام النجم عند طلوعه,A,human time
+OF061,post_islamic,al-Mutanabbi,تكسب الشمس منك النور طالعة,B,unmarked
+OF062,post_islamic,Nahj al-Balagha,وتعقبه الشمس ذات النور في الأفول والكرور,B,unmarked
+OF063,post_islamic,Nahj al-Balagha,كمثل نجوم السماء إذا خوى نجم طلع نجم,B,unmarked
+OF064,post_islamic,Nahj al-Balagha,ما أنار فجر ساطع وخوى نجم طالع,B,unmarked
+OF065,post_islamic,al-Sharif al-Radi,أغنى طلوع الشمس عن أوصافها,B,unmarked
+OF066,post_islamic,al-Sharif al-Radi,إذا غربت شمس النهار,B,unmarked
+OF067,post_islamic,al-Sharif al-Radi,وقد غور القمر الغارب,B,unmarked
+OF068,post_islamic,al-Sharif al-Radi,ما طلع النجم وأورق الشجر,B,unmarked
+OF069,post_islamic,al-Sharif al-Radi,وقد ميل الغرب النجوم,B,unmarked
+OF070,post_islamic,al-Sharif al-Radi,لو طلع البدر به ما أضا,B,unmarked
+OF071,post_islamic,al-Sharif al-Radi,كأن الشمس مال بها غروب,B,simile with the real sun
+OF072,post_islamic,al-Sharif al-Radi,يسر خابطه أن يطلع القمر,X,ambiguous
+OF073,post_islamic,al-Sharif al-Radi,والبدر مطلع حتى استجاب لقائد الأفل,X,ambiguous
