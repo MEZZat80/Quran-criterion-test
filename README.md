@@ -13,6 +13,7 @@ The Quran names its own failure condition: a text "from other than God" would sh
 | Apparent motion (rise, set) stated as a plain fact about a celestial body | 0 of 11 | Prophetic speech 4 of 27 (15%) · pre-Islamic poetry 4 of 14 (29%) · post-Islamic poetry and prose 11 of 15 (73%) | 4 |
 | Register-controlled stylometry: is the Prophet's formal speech closer to the Quran or to *Nahj al-Balagha*? | — | Closer to *Nahj al-Balagha*: d(Q,P) − d(P,N) = +0.055, 95% CI [0.013, 0.100] | 5 |
 | Exhaustive lexical fields (*j-r-y* 64/64, *mustaqarr* 10/10, *d-w-r* for celestial bodies 0/55) | no inconsistency | — | 3 |
+| Negative control: *j-r-y* used in an abstract sense | 0 of 64 | *Nahj al-Balagha* 35 of 43 (81%) · pre-Islamic poetry 4 of 50 (8%, Fisher p = 0.035) | 3.2 |
 
 Negative and inconclusive results are reported in full in the paper (Section 6) and in `PREREGISTRATION.md`.
 
@@ -29,6 +30,7 @@ python src/stylometry.py --sens            # Section 5: distances, bootstrap CI,
 python src/observer_frame_hadith.py > candidates_hadith.tsv   # Section 4: 138 hadith candidates
 python src/observer_frame_poetry.py        # Sections 4 and 6: pre-Islamic scans (D1, D2, D3)
 python src/make_classification_files.py    # prints the observer-frame shares from the classification table
+python src/classify_jry.py                 # Section 3.2: negative control for the j-r-y field
 ```
 
 Expected stylometry output, main setting:

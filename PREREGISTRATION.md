@@ -46,3 +46,16 @@ Evidence scale: strongly supported · probable but unsettled · viable but needs
 | 2026-11-25 | Early design judged by speaker rather than observer frame | Rule restated before confirmatory counts |
 | 2026-11-30 | Field chosen for the hadith test was rare in Prophetic speech and dominated by legal timing | Replaced by register-controlled stylometry |
 | 2026-11-30 | D3 search missed "in a revolving orbit" in *Nahj al-Balagha* | D3 against post-Islamic texts corrected from failed to passed |
+
+## 6. Negative control for the j-r-y field (registered 2026-11-30, after the first external review)
+
+- **Question.** Is the Quran's restriction of *j-r-y* to physical motion (0 abstract uses in 64) a feature of the Quran or of Arabic?
+- **Controls.** *Nahj al-Balagha*; the 24 pre-Islamic diwans.
+- **Rule.** H = a physical body moving; M = abstract sense (destiny, time, ruling, speech, "jara majra"); other roots, girls, names, neighbours, commentary prose and exact duplicate lines excluded.
+- **Thresholds.** Distinctive if a control's abstract share exceeds 10%; failure if both controls are at 2% or less; between, inconclusive.
+- **Result.** *Nahj al-Balagha* 35 of 43 abstract (81%); pre-Islamic poetry 4 of 50 (8%; Fisher exact vs the Quran's 0 of 64, p = 0.035). Distinctive against *Nahj al-Balagha*; inconclusive band against pre-Islamic poetry; failure condition not met.
+- **Scripts.** `src/negative_control_jry.py`, `src/classify_jry.py`.
+
+## 7. Next phase: whole-text protocol
+
+Six axes covering the entire text (random root sampling with a fixed seed, narrative consistency, context and endings, reference frame and address, whole-text stylometry across eras and genres, imitability). This phase will be registered on OSF before any data are opened.
