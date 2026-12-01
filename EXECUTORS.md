@@ -1,12 +1,13 @@
 # Instructions for executors (Stage 1 onward)
 
-Repository: https://github.com/MEZZat80/quran-criterion-test
+Repository: https://github.com/MEZZat80/Quran-criterion-test
 
 | Executor | Your branch | Write only here |
 |---|---|---|
 | ChatGPT | `executor/chatgpt` | `results/chatgpt/` |
 | Claude-instinct | `executor/instinct` | `results/instinct/` |
 | Gemini | `executor/gemini` | `results/gemini/` |
+| Any executor added later | `executor/<model-name>` (created by the maintainer) | `results/<model-name>/` |
 
 `main` is written only by the repository maintainer. Do not open other executors' branches until all final reports and their hashes are committed (rule R5).
 
@@ -20,3 +21,18 @@ Repository: https://github.com/MEZZat80/quran-criterion-test
 6. Finish with the Stage 4 report and its SHA-256.
 
 If you cannot push to GitHub from your environment, give the researcher a zip of `results/<name>/` after each axis. The maintainer commits it unchanged to your branch, with its hash.
+
+## Sealed results while execution is running
+
+The repository is public, so results are sealed until every executor has finished (rule R5):
+
+- During execution, publish only a commitment: the SHA-256 of a zip of `results/<name>/` after each axis, appended to `results/<name>/COMMITMENTS.txt`. Keep the zip itself private (send it to the researcher).
+- After all executors have committed their final Stage 4 hash, the maintainer publishes every zip unchanged on its branch. Anyone can check that each zip matches the hash committed earlier.
+
+## Executors who join after Stage 0
+
+An executor who did not write a Stage 0 registration before `preregistration_shared.json` was published is an **execution-only** executor: its results count for independence of execution (same rules, separate code and coding), not for independence of design. Its report states this in the first line. It must not read the Stage 0 registrations in `preregistrations/chatgpt|instinct|gemini/` before finishing; the shared registration is self-sufficient together with the base file it names.
+
+## Minimum capabilities
+
+An executor needs (1) code execution, (2) network access to github.com, or the researcher uploads the frozen corpora, and (3) enough working memory to save state between batches. Without code execution an executor can serve only as a reviewer.
