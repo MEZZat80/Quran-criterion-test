@@ -31,7 +31,7 @@ The repository is public, so results are sealed until every executor has finishe
 
 ## Executors who join after Stage 0
 
-An executor who did not write a Stage 0 registration before `preregistration_shared.json` was published is an **execution-only** executor: its results count for independence of execution (same rules, separate code and coding), not for independence of design. Its report states this in the first line. It must not read the Stage 0 registrations in `preregistrations/chatgpt|instinct|gemini/` before finishing; the shared registration is self-sufficient together with the base file it names.
+An executor who did not write a Stage 0 registration before `preregistration_shared.json` was published is an **execution-only** executor: its results count for independence of execution (same rules, separate code and coding), not for independence of design. Its report states this in the first line. It reads `preregistration_shared.json` and the base file it names (`preregistrations/chatgpt/preregistration_v1.json`), which together define every test; it does not need the other Stage 0 files.
 
 ## Minimum capabilities
 
