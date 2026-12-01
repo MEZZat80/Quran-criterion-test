@@ -1,0 +1,425 @@
+[
+  {
+    "bytes": 1174536,
+    "corpus": "quran_text",
+    "path": "quran-json/data/tanzil/simple-clean.json",
+    "sha256": "c073e908f5ca16978328652d38648e65c15c69f4ea15c5392056c226339eacfa"
+  },
+  {
+    "bytes": 6309503,
+    "corpus": "quran_morphology_primary_QAC0.4",
+    "path": "quranic-corpus/quranic-corpus-morphology-0.4.txt",
+    "sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46"
+  },
+  {
+    "bytes": 6322866,
+    "corpus": "quran_morphology_sensitivity_fork",
+    "path": "quran-morph-fork/quran-morphology.txt",
+    "sha256": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f"
+  },
+  {
+    "bytes": 7876864,
+    "corpus": "hadith",
+    "path": "hadith-json/db/by_book/the_9_books/abudawud.json",
+    "role": "not_used_in_confirmatory_tests",
+    "sha256": "da55afe7f372a803f4c484da2982c440c62a8b3d891d3cc50a687606a56b9884"
+  },
+  {
+    "bytes": 2377018,
+    "corpus": "hadith",
+    "path": "hadith-json/db/by_book/the_9_books/ahmed.json",
+    "role": "not_used_in_confirmatory_tests",
+    "sha256": "d889aedc76563439a230d0b557d2059b29de169ed310a064a92638dc84566d32"
+  },
+  {
+    "bytes": 12751095,
+    "corpus": "hadith",
+    "path": "hadith-json/db/by_book/the_9_books/bukhari.json",
+    "role": "primary",
+    "sha256": "9d2e4194786c275f64f627c834711ea0e339a8fe226d5e9569ef962595a562f1"
+  },
+  {
+    "bytes": 3054859,
+    "corpus": "hadith",
+    "path": "hadith-json/db/by_book/the_9_books/darimi.json",
+    "role": "not_used_in_confirmatory_tests",
+    "sha256": "45ec3ac92b072287e6c7451084f55f50a2676e0eab2ec165c4ffecfa57f41d2a"
+  },
+  {
+    "bytes": 5723666,
+    "corpus": "hadith",
+    "path": "hadith-json/db/by_book/the_9_books/ibnmajah.json",
+    "role": "not_used_in_confirmatory_tests",
+    "sha256": "6c5d2abcabb0c880ae09cb3f03f1f716c166a14b89d5243bc04ad65e1023119d"
+  },
+  {
+    "bytes": 3266633,
+    "corpus": "hadith",
+    "path": "hadith-json/db/by_book/the_9_books/malik.json",
+    "role": "not_used_in_confirmatory_tests",
+    "sha256": "a926eb6395a391c2b7a571cceef8bc058a9d06960a2135f37964a18dc5348ef8"
+  },
+  {
+    "bytes": 11453925,
+    "corpus": "hadith",
+    "path": "hadith-json/db/by_book/the_9_books/muslim.json",
+    "role": "primary",
+    "sha256": "12e3cbe8e2c83acc787b3e1e644877eff0feab11f1b32493386c60703d9076ae"
+  },
+  {
+    "bytes": 7886743,
+    "corpus": "hadith",
+    "path": "hadith-json/db/by_book/the_9_books/nasai.json",
+    "role": "not_used_in_confirmatory_tests",
+    "sha256": "d32d122202ab17af5f12b91b2b3737b1e208d9feff3e92effd027f10da56befe"
+  },
+  {
+    "bytes": 7660980,
+    "corpus": "hadith",
+    "path": "hadith-json/db/by_book/the_9_books/tirmidhi.json",
+    "role": "not_used_in_confirmatory_tests",
+    "sha256": "9ba6da92af6b0db9768c67f4c562c24bbbdb7be83509a78c40994c6d93366437"
+  },
+  {
+    "bytes": 57610,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001AwsIbnHajar/0001AwsIbnHajar.Diwan/0001AwsIbnHajar.Diwan.JK007502-ara1",
+    "poet": "0001AwsIbnHajar",
+    "role": "primary",
+    "sha256": "50bb93f6cc78b88954f0bdace5426587463bcd004201b24308f59857dfa5dc8f"
+  },
+  {
+    "bytes": 24056,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001CalqamaFahl/0001CalqamaFahl.Diwan/0001CalqamaFahl.Diwan.JK007522-ara1",
+    "poet": "0001CalqamaFahl",
+    "role": "primary",
+    "sha256": "b1d51220eac6643e9d3188261e8cf26fdac41a8ee3ce8482ef99739f209f215c"
+  },
+  {
+    "bytes": 1921,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001CamrIbnKulthum/0001CamrIbnKulthum.Diwan/0001CamrIbnKulthum.Diwan.JK007524-ara1",
+    "poet": "0001CamrIbnKulthum",
+    "role": "primary",
+    "sha256": "16822f8afce7a718b65f6bd75787274cf80bd39422ae70546261da8f20a348a7"
+  },
+  {
+    "bytes": 16791,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 1,
+    "path": "0025AH/data/0001CamrIbnMalik/0001CamrIbnMalik.Diwan/0001CamrIbnMalik.Diwan.JK007525-ara1",
+    "poet": "0001CamrIbnMalik",
+    "role": "primary",
+    "sha256": "9460a32f143e00b2c7ee37bc162682b19d3bc4488c558ac6ee6b4b629c5335cf"
+  },
+  {
+    "bytes": 25956,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001CamrIbnQumaya/0001CamrIbnQumaya.Diwan/0001CamrIbnQumaya.Diwan.JK007523-ara1",
+    "poet": "0001CamrIbnQumaya",
+    "role": "primary",
+    "sha256": "5ad6b8144dddbb858ad88d26ab0320a78498eaa09aeaaa62e8a7be1c4d99f9b1"
+  },
+  {
+    "bytes": 183276,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 3,
+    "path": "0025AH/data/0001CantaraIbnShaddad/0001CantaraIbnShaddad.Diwan/0001CantaraIbnShaddad.Diwan.JK007526-ara1",
+    "poet": "0001CantaraIbnShaddad",
+    "role": "primary",
+    "sha256": "9ccb17e720229ba44978d50250804bab33a2514784d6fbc0aa7df6617140aae8"
+  },
+  {
+    "bytes": 27499,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001CurwaIbnWard/0001CurwaIbnWard.Diwan/0001CurwaIbnWard.Diwan.JK007521-ara1",
+    "poet": "0001CurwaIbnWard",
+    "role": "primary",
+    "sha256": "4f3cab4a6059f229da032cfe8869efae90c521a5412dfaf6c6654c7ee2400762"
+  },
+  {
+    "bytes": 3420,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 1,
+    "path": "0025AH/data/0001HajibIbnMudallil/0001HajibIbnMudallil.Diwan/0001HajibIbnMudallil.Diwan.JK007515-ara1",
+    "poet": "0001HajibIbnMudallil",
+    "role": "primary",
+    "sha256": "c171a940f31ce66c8ddf30b7b51bcfe71cef84c0bcb4cf3480113751774d3305"
+  },
+  {
+    "bytes": 18264,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001HarithIbnHilliza/0001HarithIbnHilliza.Diwan/0001HarithIbnHilliza.Diwan.JK007505-ara1",
+    "poet": "0001HarithIbnHilliza",
+    "role": "primary",
+    "sha256": "929f39187406be946b484522b9d99f6669729e7bab38d547cac18ac1ad950d74"
+  },
+  {
+    "bytes": 43822,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001HatimTai/0001HatimTai.Diwan/0001HatimTai.Diwan.JK007514-ara1",
+    "poet": "0001HatimTai",
+    "role": "primary",
+    "sha256": "35b7af350dcfa1a97cfc8134b00468c1463383d3c898b46529a014b46df40f87"
+  },
+  {
+    "bytes": 60731,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001ImruQaysIbnHujr/0001ImruQaysIbnHujr.Diwan/0001ImruQaysIbnHujr.Diwan.JK007512-ara1",
+    "poet": "0001ImruQaysIbnHujr",
+    "role": "primary",
+    "sha256": "7236a43a2309e92f556f6347d3b2279100eab606405563b2f07e9c54d1bd04d7"
+  },
+  {
+    "bytes": 7961,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001LaqitIbnYacmur/0001LaqitIbnYacmur.Diwan/0001LaqitIbnYacmur.Diwan.JK007528-ara1",
+    "poet": "0001LaqitIbnYacmur",
+    "role": "primary",
+    "sha256": "e8b1d48c3e09ccf5f2c180161083dc3fa627fb360b487c4d86409bcbb18f669f"
+  },
+  {
+    "bytes": 37991,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001MuhalhilIbnRabica/0001MuhalhilIbnRabica.Diwan/0001MuhalhilIbnRabica.Diwan.JK007529-ara1",
+    "poet": "0001MuhalhilIbnRabica",
+    "role": "primary",
+    "sha256": "5117cb62da1ff6eb7d2157001dd1b06af80c37cf0036bdf8e915cd182fc6cba3"
+  },
+  {
+    "bytes": 17731,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001MuthaqqibCabdi/0001MuthaqqibCabdi.Diwan/0001MuthaqqibCabdi.Diwan.JK007510-ara1",
+    "poet": "0001MuthaqqibCabdi",
+    "role": "primary",
+    "sha256": "68c8d44640da350076be2fde70128130eb56b2d7fc90bab3f8fcdee95bc75865"
+  },
+  {
+    "bytes": 79084,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001NabighaDhubyani/0001NabighaDhubyani.Diwan/0001NabighaDhubyani.Diwan.JK007511-ara1",
+    "poet": "0001NabighaDhubyani",
+    "role": "primary",
+    "sha256": "8c3ddf06368369be35d619d9d11b4a56d16e620171bf8953666d824f04535445"
+  },
+  {
+    "bytes": 35265,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001QaysIbnKhatim/0001QaysIbnKhatim.Diwan/0001QaysIbnKhatim.Diwan.JK007527-ara1",
+    "poet": "0001QaysIbnKhatim",
+    "role": "primary",
+    "sha256": "5282f6feb803e56f83eaf81268b989dc301ae6e9cfdef7fc0b5feb7e66d27183"
+  },
+  {
+    "bytes": 24417,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001SalamaIbnJandal/0001SalamaIbnJandal.Diwan/0001SalamaIbnJandal.Diwan.JK007517-ara1",
+    "poet": "0001SalamaIbnJandal",
+    "role": "primary",
+    "sha256": "6021a855aed24283a57ccd5938cf3f4aa2cab8e20890e7c075b0b90aaa75995d"
+  },
+  {
+    "bytes": 11390,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001SamawalIbnCadiya/0001SamawalIbnCadiya.Diwan/0001SamawalIbnCadiya.Diwan.JK007508-ara1",
+    "poet": "0001SamawalIbnCadiya",
+    "role": "primary",
+    "sha256": "bbaaeea8f44b789ac5e244421ca6a26b0437ea1355beafd426081170d002944b"
+  },
+  {
+    "bytes": 8634,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001Shanfara/0001Shanfara.Diwan/0001Shanfara.Diwan.JK007509-ara1",
+    "poet": "0001Shanfara",
+    "role": "primary",
+    "sha256": "0f381077bc20a5719446c727637cad08a688eccd428b32c9dd4cfcb2c046441d"
+  },
+  {
+    "bytes": 2588,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001SulaykIbnSulaka/0001SulaykIbnSulaka.Diwan/0001SulaykIbnSulaka.Diwan.JK007507-ara1",
+    "poet": "0001SulaykIbnSulaka",
+    "role": "primary",
+    "sha256": "73e13d7e8a4ba25f1c35a16935f33c4f1f4ef71ec2a85da2d1fad7d00ec63df2"
+  },
+  {
+    "bytes": 34469,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001TaabbataSharran/0001TaabbataSharran.Diwan/0001TaabbataSharran.Diwan.JK007513-ara1",
+    "poet": "0001TaabbataSharran",
+    "role": "primary",
+    "sha256": "3abf2d824269c6c779b28d29377765f2ec8617e93db014461f7af23550cd979e"
+  },
+  {
+    "bytes": 47045,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001TarafaIbnCabd/0001TarafaIbnCabd.Diwan/0001TarafaIbnCabd.Diwan.JK007518-ara2",
+    "poet": "0001TarafaIbnCabd",
+    "role": "primary",
+    "sha256": "bde2655e74a09670c78decab34573e2913f2ba9e90b04438fc65410a49aedf38"
+  },
+  {
+    "bytes": 43460,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001TufaylGhanawi/0001TufaylGhanawi.Diwan/0001TufaylGhanawi.Diwan.JK007519-ara1",
+    "poet": "0001TufaylGhanawi",
+    "role": "primary",
+    "sha256": "da5866b958ddd19f73e9cbcd369c810af8f7cc15555babfa29b1b554e4ad4518"
+  },
+  {
+    "bytes": 50602,
+    "corpus": "pre_islamic_poetry",
+    "era": "jahili",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0001ZuhayrIbnAbiSulma/0001ZuhayrIbnAbiSulma.Diwan/0001ZuhayrIbnAbiSulma.Diwan.JK007516-ara1",
+    "poet": "0001ZuhayrIbnAbiSulma",
+    "role": "primary",
+    "sha256": "fd85ac078ca57ecd83eeb288e94be54dc80b56bf01a4e151ad904e6a170ccf6f"
+  },
+  {
+    "bytes": 10934,
+    "corpus": "pre_islamic_poetry",
+    "era": "mukhadram",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0005Hadira/0005Hadira.Diwan/0005Hadira.Diwan.JK007504-ara1",
+    "poet": "0005Hadira",
+    "role": "sensitivity_only",
+    "sha256": "ad4200cec54b014bf87cec6fefb1f8b14961d8ea6a227a318a42cd794676a738"
+  },
+  {
+    "bytes": 217458,
+    "corpus": "pre_islamic_poetry",
+    "era": "mukhadram",
+    "n_witnesses": 1,
+    "path": "0025AH/data/0007MaymunIbnQaysAcsha/0007MaymunIbnQaysAcsha.Diwan/0007MaymunIbnQaysAcsha.Diwan.JK007503-ara1.completed",
+    "poet": "0007MaymunIbnQaysAcsha",
+    "role": "sensitivity_only",
+    "sha256": "9c16c59dcd1d3733207c06890b859141de2a79dbc987e3b5e9c3f33b1a0947ca"
+  },
+  {
+    "bytes": 39638,
+    "corpus": "pre_islamic_poetry",
+    "era": "mukhadram",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0011CamirIbnTufayl/0011CamirIbnTufayl.Diwan/0011CamirIbnTufayl.Diwan.JK007520-ara1",
+    "poet": "0011CamirIbnTufayl",
+    "role": "sensitivity_only",
+    "sha256": "5e5191a36f4e1c299d3f48d75c6e4315bc5e514a2e4032918712cb6c2dddc59b"
+  },
+  {
+    "bytes": 10996,
+    "corpus": "pre_islamic_poetry",
+    "era": "mukhadram",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0021CamrZubaydi/0021CamrZubaydi.Diwan/0021CamrZubaydi.Diwan.JK007536-ara1",
+    "poet": "0021CamrZubaydi",
+    "role": "sensitivity_only",
+    "sha256": "76f6e869c8cf4c644aa933878687f10b036be30cdeeb939b347811053f07f3eb"
+  },
+  {
+    "bytes": 60921,
+    "corpus": "pre_islamic_poetry",
+    "era": "mukhadram",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0022ShammakhIbnDirar/0022ShammakhIbnDirar.Diwan/0022ShammakhIbnDirar.Diwan.JK007533-ara1",
+    "poet": "0022ShammakhIbnDirar",
+    "role": "sensitivity_only",
+    "sha256": "5b8e7bafe023f35b11f1e98b0630239fdbeada3d7d791664812b551ff12385ed"
+  },
+  {
+    "bytes": 91657,
+    "corpus": "pre_islamic_poetry",
+    "era": "mukhadram",
+    "n_witnesses": 2,
+    "path": "0025AH/data/0024TumadirBinCamrKhansa/0024TumadirBinCamrKhansa.Diwan/0024TumadirBinCamrKhansa.Diwan.JK007532-ara1",
+    "poet": "0024TumadirBinCamrKhansa",
+    "role": "sensitivity_only",
+    "sha256": "7e88188991f8468e5047da9f3db49f28dcfd257deb98ce51b100baec2f11d664"
+  },
+  {
+    "bytes": 759408,
+    "corpus": "nahj_al_balagha",
+    "n_witnesses": 3,
+    "path": "0425AH/data/0406SharifRadi/0406SharifRadi.NahjBalagha/0406SharifRadi.NahjBalagha.Shia20200618-ara1.mARkdown",
+    "sha256": "eae1127a8e95f90f85892086a29b5030196817be1ccce86164f118f0f1f3409f"
+  },
+  {
+    "bytes": 1638678,
+    "corpus": "radi_diwan",
+    "n_witnesses": 3,
+    "path": "0425AH/data/0406SharifRadi/0406SharifRadi.Diwan/0406SharifRadi.Diwan.JK007608-ara1",
+    "sha256": "838181007e5e37591e39f937de9a4d416262b31cf9e62964f9b0009a53c72cd0"
+  },
+  {
+    "bytes": 92251,
+    "corpus": "mutanabbi",
+    "n_witnesses": 2,
+    "path": "0375AH/data/0354Mutanabbi/0354Mutanabbi.Diwan/0354Mutanabbi.Diwan.JK007610-ara1.completed",
+    "sha256": "1f4c2d4230d874d64e160f047bb517504cc3b5dfd29ac2dc558bfebbeec09e07"
+  },
+  {
+    "bytes": 503391,
+    "corpus": "hariri_maqamat",
+    "n_witnesses": 3,
+    "path": "0525AH/data/0516IbnCaliHariri/0516IbnCaliHariri.Maqamat/0516IbnCaliHariri.Maqamat.JK009202-ara1",
+    "sha256": "7d6e3a89d9baf10b27883dc8558258168138c7ff1815471de86156f4d030f173"
+  },
+  {
+    "bytes": 95949,
+    "corpus": "ibn_muqaffa_adab_kabir",
+    "n_witnesses": 2,
+    "path": "0150AH/data/0139IbnMuqaffac/0139IbnMuqaffac.AdabKabir/0139IbnMuqaffac.AdabKabir.JK009203-ara1",
+    "sha256": "7b6aa0a311465a28ae5f52b04c919fd89118e8b29cb283ac96a71710c62381b1"
+  },
+  {
+    "bytes": 83018,
+    "corpus": "ibn_muqaffa_durra_yatima",
+    "n_witnesses": 1,
+    "path": "0150AH/data/0139IbnMuqaffac/0139IbnMuqaffac.DurraYatima/0139IbnMuqaffac.DurraYatima.Hindawi094852947-ara1",
+    "sha256": "665d45085c77d624a7b849e4fb60e4e4e647cb6e7df574b24754b2081cf2a0e9"
+  }
+]

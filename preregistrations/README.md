@@ -16,3 +16,12 @@ Independent re-verification on 2026-12-01:
 - instinct's figure of 1,651 roots comes from a modified fork of QAC (root corrections), not from a counting error.
 
 Next file in this folder: `preregistration_shared.json`, the common execution registration (Stage 1).
+
+## Stage 1 (committed 2026-12-01)
+
+| File | SHA-256 |
+|---|---|
+| `preregistration_shared.json` | see `preregistration_shared.sha256` |
+| `data_freeze_manifest.json` | listed inside `preregistration_shared.json` |
+
+Built by `src/build_shared_registration.py`; corpora fixed by `scripts/fetch_frozen_corpora.sh` and `src/build_freeze_manifest.py`. Executor instructions: `EXECUTORS.md`.
