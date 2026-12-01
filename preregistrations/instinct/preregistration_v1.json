@@ -1,0 +1,1122 @@
+{
+  "corpora": {
+    "arabic_bible_proposal": {
+      "candidate": "Smith-Van Dyck عبر eBible.org (صفحة التفاصيل id=arbvd ردّت 200؛ رابط التنزيل المباشر الذي جرّبته أعاد 404 فلم أجد ملف التنزيل بعد)",
+      "name": "الترجمة العربية للكتاب المقدس (لاختبار ٧ والمحور ٢ والمحور ٣-ب)",
+      "status": "مقترح غير مُثبَّت. لا نص ولا commit ولا بصمة. يحتاج موافقتك وتثبيت الصيغة الدقيقة."
+    },
+    "early_prose_proposal": {
+      "candidates": [
+        {
+          "caveat": "ابن المقفع (ت ~139هـ) مؤلف كتّاب مترسّل لا خطيب؛ كليلة ودمنة مُستبعد لأنه ترجمة",
+          "items": [
+            "0139IbnMuqaffac.AdabKabir",
+            "0139IbnMuqaffac.DurraYatima"
+          ],
+          "repo_commit": "f9a52b5bbc3a65673fc73fb32331e7f33811c480",
+          "source": "OpenITI/0150AH"
+        },
+        {
+          "caveat": "نسبة الرسائل إلى زيد بن علي محل خلاف؛ تُسجَّل درجة الثقة منخفضة",
+          "items": [
+            "0122ZaydIbnCali.MajmucRasail"
+          ],
+          "repo_commit": "c8e0444fe90c9bfcc8bd9245b6a255d05d125210",
+          "source": "OpenITI/0125AH"
+        }
+      ],
+      "name": "نثر القرنين 1–2هـ (مقترح للموافقة)",
+      "status": "اقتراح فقط، لم يُنزَّل ولم يُحلَّل. لم أجد مصدر خُطب موثّقًا. بدونه تُعلَن الضوابط الزمنية القريبة ناقصة التغطية."
+    },
+    "hadith": {
+      "name": "الحديث (9 كتب)",
+      "paths": [
+        "db/by_book/the_9_books/bukhari.json",
+        "db/by_book/the_9_books/muslim.json",
+        "db/by_book/the_9_books/abudawud.json",
+        "db/by_book/the_9_books/tirmidhi.json",
+        "db/by_book/the_9_books/nasai.json",
+        "db/by_book/the_9_books/ibnmajah.json",
+        "db/by_book/the_9_books/malik.json",
+        "db/by_book/the_9_books/ahmed.json",
+        "db/by_book/the_9_books/darimi.json"
+      ],
+      "repo_commit": "70b83d6d21995bb32f8d7271cd75501be5a922a7",
+      "source": "AhmedBaset/hadith-json",
+      "status": "commit والملفات مُتحقَّق من وجودها في شجرة المستودع. الحقول: id, chapterId, bookId, arabic, english{narrator,text}. لا وسم «مرفوع» ولا فصل دعاء/خطبة (مُتحقَّق من README ومن بنية الحقول). لم أنزّل الملفات."
+    },
+    "hariri_maqamat": {
+      "chosen_witness": "Shamela0026585-ara1 (الأطول: 527474 بايت)",
+      "folder": "data/0516IbnCaliHariri/0516IbnCaliHariri.Maqamat",
+      "name": "مقامات الحريري (سجع)",
+      "repo_commit": "6290621b58e063ed1aa47ffd0a6fc1630191e7cb",
+      "source": "OpenITI/0525AH",
+      "status": "تصحيح لما قاله البروتوكول: مجلد الحريري والمقامات موجودان فعلًا (مُتحقَّق). (يوجد أيضًا DurratGhawwas وهو غير مطلوب.)",
+      "witnesses": [
+        "JK009202-ara1",
+        "ShamAY0033787-ara1",
+        "Shamela0026585-ara1"
+      ]
+    },
+    "jahili_poetry": {
+      "exclude_folders": [
+        "data/0001Quran",
+        "data/0001AbuTalibCabdManaf"
+      ],
+      "name": "الشعر الجاهلي",
+      "one_witness_per_work": true,
+      "repo_commit": "05bfb1cad632ff98d62c925c6a28c0e3b4e67a64",
+      "source": "OpenITI/0025AH",
+      "status": "المستودع والـcommit ومجلد 0001Quran (ثلاث نسخ) مُتحقَّق من وجودهما. المستودع يضم أيضًا مخضرمين (0005Hadira, 0007MaymunIbnQaysAcsha, 0011CamirIbnTufayl, 0021CamrZubaydi, 0022ShammakhIbnDirar, 0024TumadirBinCamrKhansa) فتُعلَّم الحقبة في المانيفست ويُحدَّد قبل التنفيذ هل يُدخلون (انظر الخلل ١٠).",
+      "use_only": "مجلدات *.Diwan (تُستبعد *.Mucallaqa لأنها مكررة داخل الدواوين)"
+    },
+    "mutanabbi": {
+      "chosen_witness": "ShamAY0037830-ara1 (الأطول: 114039 بايت؛ JK007610 مُعلَّم completed ولا يُعرف إن كان الأكمل، يُفحص عند التنفيذ)",
+      "folder": "data/0354Mutanabbi/0354Mutanabbi.Diwan",
+      "name": "ديوان المتنبي",
+      "repo_commit": "16ef2958043f734f4296c596e254846e4a33c3e1",
+      "source": "OpenITI/0375AH",
+      "status": "الـcommit مُثبَّت الآن (HEAD وقت القراءة) والمجلد مُتحقَّق من وجوده.",
+      "witnesses": [
+        "JK007610-ara1.completed",
+        "ShamAY0037830-ara1"
+      ]
+    },
+    "nahj_balagha": {
+      "attribution_note": "جمعه الشريف الرضي (ت 406هـ)؛ نسبة النص إلى علي بن أبي طالب خلافية؛ درجة الثقة في النسبة: متوسطة-منخفضة",
+      "chosen_witness": "Shia20200618-ara1.mARkdown (الاختيار ملزِم ويُفحص بمقارنة شاهد ثانٍ بعد النتيجة كحساسية)",
+      "folder": "data/0406SharifRadi/0406SharifRadi.NahjBalagha",
+      "name": "نهج البلاغة",
+      "repo_commit": "3a3c829e55a1e4fb614aa857e0d85f51d6a9f0ee",
+      "source": "OpenITI/0425AH",
+      "status": "مُتحقَّق من وجود المجلد والملفات والـcommit.",
+      "witnesses": [
+        "Shia20200618-ara1.mARkdown",
+        "Zaydiyya0000009-ara2",
+        "Zaydiyya0000212-ara3"
+      ]
+    },
+    "quran": {
+      "bytes_declared": 1174536,
+      "file": "data/tanzil/simple-clean.json",
+      "file_sha256_declared_by_repo": "c073e908f5ca16978328652d38648e65c15c69f4ea15c5392056c226339eacfa",
+      "name": "القرآن (حفص)",
+      "repo_commit": "6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123",
+      "source": "risan/quran-json",
+      "status": "commit مُتحقَّق من وجوده ومن تطابقه مع المختصر 6523a9a عبر واجهة GitHub؛ لم أنزّل الملف ولم أحسب بصمته في المرحلة ٠ (يُحسب عند التنفيذ ويُطابَق مع البصمة المعلنة)"
+    },
+    "quran_morphology": {
+      "bytes": 6322866,
+      "file": "quran-morphology.txt",
+      "file_sha256_computed_by_code": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f",
+      "name": "التحليل الصرفي للقرآن",
+      "repo_commit": "8f38b39016824284f9ed16ae15069ff9102c4acf",
+      "source": "mustafa0x/quran-morphology (fork معدَّل من Quranic Arabic Corpus v0.4)",
+      "status": "نُزّل فعلًا وحُسبت بصمته بكود. تنبيه: ليس ملف corpus.quran.com الأصلي حرفيًا (صفحة التنزيل الرسمية تطلب إدخال بريد إلكتروني، ولم أدخل بريدًا). النسخة معدَّلة (تصحيح جذور وألمّات وفصل «ئذ»)، وهذا قرار يحتاج موافقتك (انظر الخلل ٢)."
+    },
+    "radi_diwan": {
+      "chosen_witness": "JK007608-ara1",
+      "folder": "data/0406SharifRadi/0406SharifRadi.Diwan",
+      "name": "ديوان الشريف الرضي",
+      "repo_commit": "3a3c829e55a1e4fb614aa857e0d85f51d6a9f0ee",
+      "source": "OpenITI/0425AH",
+      "status": "مُتحقَّق من وجوده.",
+      "witnesses": [
+        "JK007608-ara1",
+        "Masaha003399Vols-ara1",
+        "ShamAY0037890-ara1"
+      ]
+    }
+  },
+  "encoding": "UTF-8 بلا BOM، LF، مفاتيح مرتّبة",
+  "executor": "Claude (Anthropic)",
+  "families": {
+    "F_A": [
+      "A1",
+      "A2",
+      "A4",
+      "A5"
+    ],
+    "F_B": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ],
+    "descriptive_outside_correction": [
+      "A3",
+      "A6",
+      "A7"
+    ],
+    "exploratory": [
+      "B6"
+    ],
+    "note": "التقسيم اقتراحي ويحتاج موافقتك",
+    "provenance": "executor_proposal"
+  },
+  "hash_algorithm": "SHA-256",
+  "labels_five_state": [
+    "نجاح وفق المعيار المسجّل",
+    "فشل وفق المعيار المسجّل",
+    "غير حاسم إحصائيًا",
+    "غير قابل للتقييم بسبب نقص البيانات",
+    "غير صالح منهجيًا بسبب ضعف القياس أو التصنيف"
+  ],
+  "limits_of_stage0": [
+    "لم أصنف ولم أقس أي نص تحليليًا",
+    "لم أنزّل نص القرآن ولا الحديث ولا مدونات OpenITI (تحققت من وجودها عبر واجهة GitHub فقط)",
+    "نزّلت ملف الصرف فقط لتثبيته وعدّ الجذور"
+  ],
+  "multiple_testing_default": {
+    "confirmatory": "Holm-Bonferroni",
+    "exploratory": "Benjamini-Hochberg",
+    "provenance": "protocol",
+    "report": [
+      "p خام",
+      "p مصحح",
+      "حجم التأثير",
+      "فترة ثقة 95%"
+    ]
+  },
+  "normalization_unified": {
+    "note": "تطبيع أسلوبي منفصل عن التحليل الصرفي والدلالي؛ الحساب الأساسي على المعالَج ثم حساسية على الأصلي (قاعدة ١٥)",
+    "provenance": "protocol",
+    "same_code_for_all_corpora": true,
+    "steps": [
+      "إزالة التشكيل",
+      "توحيد الهمزات (أ إ آ ٱ → ا)",
+      "التاء المربوطة → ه",
+      "الألف المقصورة → ي"
+    ]
+  },
+  "open_for_user_decision": [
+    "اعتماد fork الصرف أو الحصول على v0.4 الأصلي",
+    "أداة صرفية موحدة",
+    "تثبيت B6 استكشافيًا",
+    "مصدر القرنين 1-2 والترجمة العربية للكتاب المقدس",
+    "أسماء الملفات الجديدة (preregistration_shared.json، execution_state.json)"
+  ],
+  "preregistration_id": "preregistration_v1",
+  "protocol_title": "مشروع اللغات",
+  "protocol_version": "3.1",
+  "quote_filter": {
+    "provenance": "protocol",
+    "rule": "حذف الجمل التي فيها 5 كلمات متتالية أو أكثر مطابقة للقرآن من المدونات البشرية (التطابق وحده لا يثبت الاقتباس؛ يُسجَّل في exclusions.csv ويُحسب أثره)"
+  },
+  "quran_reference_counts": {
+    "distinct_roots": {
+      "caveat": "عدّ آلي بلا مراجعة يدوية؛ يتأثر بقرارات الفورك (تصحيح الجذور)",
+      "label": "مستخرج قراءة فنية في المرحلة ٠",
+      "method": "عدّ قيم ROOT المختلفة في ملف quran-morphology.txt في commit 8f38b39016824284f9ed16ae15069ff9102c4acf (بصمة الملف 742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f)",
+      "value": 1651
+    },
+    "distinct_word_positions": {
+      "caveat": "قد يختلف عن 77430 المتداول للقرآن؛ سبب الاختلاف غير مفحوص",
+      "label": "مستخرج قراءة فنية في المرحلة ٠",
+      "value": 77429
+    },
+    "morphology_segments": {
+      "label": "مستخرج قراءة فنية في المرحلة ٠",
+      "value": 130030
+    },
+    "verses_hafs": {
+      "label": "مرجعي غير متحقق منه (من README المستودع، لم أعدّه)",
+      "value": 6236
+    }
+  },
+  "reliability": {
+    "alpha_kappa_valid": 0.8,
+    "provenance": "protocol",
+    "provisional": 0.67,
+    "sample_fraction": 0.1
+  },
+  "seed": 20261201,
+  "stage": 0,
+  "tests": [
+    {
+      "H0": "نسبة المعنى المجرد (م) في القرآن لا تقل عنها في الضابط",
+      "H1": "نسبة (م) في الضابط أعلى منها في القرآن",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "expected_direction": "م(ضابط) > م(قرآن)",
+      "extraction_algorithm": "الاستخراج بالجذر من التحليل الصرفي للقرآن، وللضوابط بأداة موحدة (انظر خلل ٢)، ثم مراجعة يدوية لعينة لكل ضابط؛ كل المواضع تُصنَّف.",
+      "failure_criterion": {
+        "provenance": "protocol",
+        "text": "(م) ≤ 2% في الضابطين"
+      },
+      "id": "A1_JRY_lexical_discipline",
+      "inclusion_exclusion": {
+        "corpora": [
+          "القرآن",
+          "نهج البلاغة",
+          "الشعر الجاهلي"
+        ],
+        "exclusion": "المعنى «فتاة» والأسماء",
+        "root": "ج ر ي"
+      },
+      "inconclusive_criterion": {
+        "provenance": "protocol",
+        "text": "(م) بين 2% و10% في أي ضابط"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "فرق مطلق ≥ 8 نقاط مئوية بين (م) في الضابط و(م) في القرآن"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "alpha": 0.05,
+        "family": "F_A",
+        "method": "Holm-Bonferroni"
+      },
+      "part": "A",
+      "primary_metric": "نسبة (م) في كل مدونة",
+      "resampling_unit": "السورة/القصيدة/الخطبة كاملة",
+      "research_question": "هل الجذر «جري» منضبط معجميًا في القرآن (معنى حسي) مقارنة بالضوابط؟",
+      "secondary_metrics": [
+        "حجم التأثير (فرق نسب، OR)",
+        "فترة الثقة 95%",
+        "تحليل مجمَّع يراعي التجمع بالسورة/المؤلف"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "stable_id": 1,
+      "statistical_test": "Fisher exact (إعادة الإنتاج) + اختبار تبديل للوحدات المجمَّعة (تحليل التجمع)",
+      "success_criterion": {
+        "interpretation": "executor_proposal",
+        "provenance": "protocol",
+        "text": "(م) في الضابط > 10% (حرفيًا من البروتوكول). تفسيري: المطلوب تحققه في كلا الضابطين؛ يحتاج موافقتك."
+      },
+      "test_index": 1,
+      "unit_of_analysis": "موضع الجذر (للتصنيف) والوحدة المجمَّعة للتحليل المجمَّع: السورة/القصيدة/الخطبة",
+      "variables": {
+        "exclusions": "«جارية» بمعنى فتاة والأسماء (تُحدَّد قائمتها في annotation_codebook.md قبل التصنيف)",
+        "outcome": "حسي (ح) / مجرد (م)"
+      },
+      "weight_rule": "🟡 إذا نجح؛ لا 🟢 دون حصر كامل وتغطية موثقة"
+    },
+    {
+      "H0": "نسبة (ب) في القرآن لا تقل دالًا عن الضابط",
+      "H1": "نسبة (ب) في الضابط > 20% وفي القرآن أقل دالًا",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "expected_direction": "ب(ضابط) > ب(قرآن)",
+      "extraction_algorithm": "بحث بالجذر/الصيغ على كل المدونات بنافذة ±6 كلمات بعد التطبيع الموحد؛ قائمة الصيغ المنتجة تُحفظ في CSV.",
+      "failure_criterion": {
+        "provenance": "protocol",
+        "text": "Fisher p ≥ 0.05 مع أي ضابط محدد مسبقًا، أو نسبة (ب) في القرآن تساوي أو تفوق نسبته في الضابط"
+      },
+      "id": "A2_celestial_description_frame",
+      "inclusion_exclusion": {
+        "exclude": "الاستعارة التي يكون فيها الجرم شخصًا",
+        "hadith": "الصحيحان (البخاري ومسلم): الكلام النبوي المرفوع فقط، والمتن الواحد مرة واحدة (قاعدة الاستخراج في خلل ٣)"
+      },
+      "inconclusive_criterion": {
+        "provenance": "protocol",
+        "text": "بين النجاح والفشل"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "فرق مطلق ≥ 10 نقاط مئوية"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "alpha": 0.05,
+        "family": "F_A",
+        "method": "Holm-Bonferroni"
+      },
+      "named_controls": [
+        "نهج البلاغة (OpenITI/0425AH witness Shia20200618)",
+        "الشعر الجاهلي (OpenITI/0025AH، دواوين فقط)",
+        "المتنبي",
+        "الشريف الرضي",
+        "الكلام النبوي (الصحيحان)"
+      ],
+      "part": "A",
+      "primary_metric": "نسبة (ب)",
+      "resampling_unit": "السورة/القصيدة/الخطبة",
+      "research_question": "هل يُوصف الأجرام في القرآن بإطار إنساني (أ) أكثر من خبر مطلق (ب)؟",
+      "secondary_metrics": [
+        "الأبعاد الثلاثة",
+        "OR وفترة الثقة"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "stable_id": 2,
+      "statistical_test": "Fisher exact لكل ضابط + تحليل مجمَّع بالسورة/المؤلف",
+      "success_criterion": {
+        "gap_fill": "النجاح: (ب)>20% في كل ضابط مسمى وFisher مصحح p<0.05 لكل منها (اقتراحي؛ انظر خلل ٥)",
+        "gap_fill_provenance": "executor_proposal",
+        "provenance": "protocol",
+        "text": "(ب) في الضابط > 20%، ولا يقل القرآن دالًا"
+      },
+      "test_index": 2,
+      "unit_of_analysis": "موضع: فعل ظاهرة ضمن ±6 كلمات من اسم جرم",
+      "variables": {
+        "binary": "(أ) إطار إنساني معلَّم / (ب) خبر مطلق",
+        "extra_variables": [
+          "وجود إطار إنساني صريح",
+          "وجود قضية خبرية عن الظاهرة",
+          "طبيعة الوصف: ظاهري/فيزيائي/مجازي/غير محسوم"
+        ],
+        "extra_variables_role": "فحص صلاحية فقط؛ التصنيف الثنائي هو معيار الحكم",
+        "lexicon_bodies": [
+          "شمس",
+          "قمر",
+          "بدر",
+          "هلال",
+          "نجم",
+          "كوكب",
+          "ثريا"
+        ],
+        "lexicon_verbs": [
+          "طلع",
+          "غرب",
+          "أفل",
+          "بزغ",
+          "دلك",
+          "وكل صيغها"
+        ]
+      },
+      "weight_rule": "يُحدَّد بعد ضبط الأبعاد الثلاثة؛ لا 🟢 دون حصر"
+    },
+    {
+      "H0": "لا فرق في الاستعمال بين القرآن والضوابط",
+      "H1": "القرآن لا يستعمل الجذرين لهذين الغرضين (تنبؤ وصفي)",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "expected_direction": "تنبؤ: صفر في القرآن (وصفي بلا اختبار استدلالي)",
+      "extraction_algorithm": "حصر كل مواضع الجذرين ثم تصنيف يدوي: جرم/فلك أم لا.",
+      "failure_criterion": {
+        "provenance": "executor_proposal",
+        "text": "وجود موضع واحد على الأقل يطابق الاستعمال المنفي"
+      },
+      "id": "A3_hawa_afala_and_rotation",
+      "inclusion_exclusion": {
+        "corpora": "كل المدونات المسماة"
+      },
+      "inconclusive_criterion": {
+        "provenance": "executor_proposal",
+        "text": "مواضع غير محسومة دلاليًا بعد المراجعة"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "لا ينطبق (حصر وصفي)"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "family": "descriptive",
+        "note": "خارج Holm"
+      },
+      "part": "A",
+      "primary_metric": "عدد المواضع التي تطابق الاستعمال المسؤول عنه",
+      "resampling_unit": "لا يوجد",
+      "research_question": "هل يُستعمل «هوى/أهوى» لجرم بمعنى الغروب؟ وهل يوصف جرم/فلك بـ«دار/يدور/دائر/دوّار»؟",
+      "secondary_metrics": [
+        "قائمة المواضع كاملة"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "stable_id": 3,
+      "statistical_test": "وصفي + فاصل ثقة Clopper-Pearson عند كل صفر",
+      "success_criterion": {
+        "gap": "البروتوكول لا يضع معيار نجاح/فشل لهذا الاختبار؛ المعيار اقتراحي",
+        "provenance": "executor_proposal",
+        "text": "لا توجد مواضع مخالفة في القرآن بعد مراجعة عينة يدوية لأي صفر"
+      },
+      "test_index": 3,
+      "unit_of_analysis": "موضع",
+      "variables": {
+        "roots": [
+          "هوي",
+          "دور"
+        ],
+        "words": [
+          "هوى",
+          "أهوى",
+          "دار",
+          "يدور",
+          "دائر",
+          "دوّار"
+        ]
+      },
+      "weight_rule": "لا يتجاوز 🟡 (حصر وصفي بلا ضابط إحصائي)"
+    },
+    {
+      "H0": "الارتباط في الآيات الحقيقية = الارتباط بعد التبديل",
+      "H1": "الارتباط الحقيقي أعلى من التبديل",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "expected_direction": "الارتباط الحقيقي > متوسط التبديل",
+      "extraction_algorithm": "استخراج الآيات بخاتمة من قائمة أسماء الله ثابتة تُحفظ في الملف؛ بدائل التبديل غير السليمة نحويًا تُرفض بقاعدة فحص معلنة.",
+      "failure_criterion": {
+        "provenance": "protocol",
+        "text": "«لا رابط» ≥ 5%"
+      },
+      "id": "A4_divine_name_endings",
+      "inclusion_exclusion": {
+        "only": "الآيات التي تنتهي باسمين من أسماء الله"
+      },
+      "inconclusive_criterion": {
+        "provenance": "executor_proposal",
+        "text": "p<0.05 لكن عدد التبديلات الصالحة قليل، أو الاتفاق مع المصنف الثاني < 0.67"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "d ≥ 0.2 على توزيع التبديل"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "alpha": 0.05,
+        "family": "F_A",
+        "method": "Holm-Bonferroni"
+      },
+      "part": "A",
+      "primary_metric": "مقياس ارتباط يُثبَّت قبل التنفيذ (اقتراحي): تقاطع جذور الخاتم مع جذور الآية والآية السابقة",
+      "resampling_unit": "الآية (مع بقاء السورة مجمّعة في فحص الحساسية)",
+      "research_question": "هل يرتبط الخاتم بأسماء الله بمضمون الآية أو التي قبلها أكثر من الصدفة؟",
+      "secondary_metrics": [
+        "نسبة «لا رابط» (يدوي، عميان)",
+        "عدد التبديلات الصالحة فعليًا"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "stable_id": 4,
+      "statistical_test": "اختبار تبديل B=10000 مع p=(b+1)/(B+1)",
+      "success_criterion": {
+        "gap": "البروتوكول يعرّف الفشل فقط (لا رابط ≥ 5%)",
+        "provenance": "executor_proposal",
+        "text": "p<0.05 بعد Holm مع «لا رابط» < 5%"
+      },
+      "test_index": 4,
+      "unit_of_analysis": "آية تنتهي باسمين من أسماء الله (A4)؛ واحد أو اثنان في المحور ٣-أ",
+      "variables": {
+        "B": 10000,
+        "manual_codes": [
+          "رابط واضح",
+          "صيغة تعريف",
+          "رابط محتاج استنتاج",
+          "لا رابط"
+        ],
+        "p_formula": "p=(b+1)/(B+1)",
+        "permutation": "تبديل الخواتيم مع تثبيت الفاصلة (القافية)، والحفاظ على عدد الأسماء وتكرار كل اسم وطول الآية ونوع الخطاب والبنية النحوية"
+      },
+      "weight_rule": "🟡 على الأكثر إذا تحقق"
+    },
+    {
+      "H0": "d(Q,N) ≤ d(N,B)",
+      "H1": "d(Q,N) > d(N,B)",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "expected_direction": "D > 0",
+      "extraction_algorithm": "تقسيم الكلمات بفاصل مسافات بعد التطبيع الموحد؛ السوابق المتصلة بقاعدة معلنة (إزالة و/ف/ب/ل/ك من أول الكلمة فقط عندما يبقى الجذع ≥ 2 حرف) مع الحساب بدون سوابق للحساسية؛ التكرارات النسبية لكل 1000 كلمة؛ Z-score بمتوسط وانحراف معياري محسوبين على المدونات الثلاث معًا فقط؛ أي متغير عديم التباين يُحذف؛ bootstrap على السور/الخطب بإعادة السحب B=10000.",
+      "failure_criterion": {
+        "gap": "البروتوكول يحدد الفرضية فقط",
+        "provenance": "executor_proposal",
+        "text": "فاصل الثقة يحوي الصفر أو D≤0"
+      },
+      "id": "A5_style_after_genre",
+      "inclusion_exclusion": {
+        "excluded_words": [
+          "الضمائر",
+          "النداء (اللهم، رب، ربنا)",
+          "لفظ الجلالة"
+        ],
+        "last_segment": "المقطع الأخير الناقص (<1000 كلمة) يُستبعد ويُسجَّل في exclusions.csv"
+      },
+      "inconclusive_criterion": {
+        "provenance": "executor_proposal",
+        "text": "عدد مقاطع N أقل من 10 أو اختلاف الإشارة بين 1000 و500"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "D ≥ 0.1 وحدة Delta"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "alpha": 0.05,
+        "family": "F_A",
+        "method": "Holm-Bonferroni"
+      },
+      "part": "A",
+      "primary_metric": "D = d(Q,N) − d(N,B) على مقاطع 1000",
+      "resampling_unit": "السورة/الخطبة/القصيدة كاملة",
+      "research_question": "هل القرآن أبعد أسلوبًا عن الكلام النبوي من بُعد الكلام النبوي عن نهج البلاغة؟",
+      "secondary_metrics": [
+        "إعادة بمقاطع 500",
+        "بدون السوابق",
+        "الأدعية فقط"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "stable_id": 5,
+      "statistical_test": "bootstrap طبقي بالوحدة الكاملة، فاصل ثقة 95%",
+      "success_criterion": {
+        "provenance": "protocol",
+        "text": "D>0 وفاصل ثقة bootstrap 95% لا يحوي الصفر"
+      },
+      "test_index": 5,
+      "unit_of_analysis": "مقطع 1000 كلمة غير متداخل (وحدة إعادة السحب: السورة/الخطبة كاملة)",
+      "variables": {
+        "corpora": {
+          "B": "نهج البلاغة",
+          "N": "الكلام النبوي الرسمي: الأدعية والخطب المرفوعة من الصحيحين بعد حذف الاقتباسات القرآنية",
+          "Q": "القرآن"
+        },
+        "delta": "Burrows' Delta",
+        "features": "40 كلمة وظيفية من الملحق + معدلات السوابق و/ف/ب/ل/ك"
+      },
+      "weight_rule": "لا 🟢؛ الأسلوب وحده لا يقرر"
+    },
+    {
+      "H0": "لا فرق بين الاستعمال القرآني والتنبؤ",
+      "H1": "تنبؤ مسجل لكل حقل (انظر predictions)",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "expected_direction": "لا مخالفات",
+      "extraction_algorithm": "حصر نصي بالجذر والصيغة ثم قراءة السياق",
+      "failure_criterion": {
+        "provenance": "executor_proposal",
+        "text": "مخالفة واحدة مؤكدة لأي تنبؤ"
+      },
+      "id": "A6_inner_fields",
+      "inclusion_exclusion": {
+        "all": "كل المواضع"
+      },
+      "inconclusive_criterion": {
+        "provenance": "executor_proposal",
+        "text": "مواضع غير محسومة"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "لا ينطبق"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "family": "descriptive"
+      },
+      "part": "A",
+      "predictions": {
+        "سنة الله": {
+          "failure": "موضع يُشير إلى مستقبل غير مرتبط بسابق",
+          "prediction": "ترتبط بإجراء ماضٍ أو معتاد",
+          "provenance": "executor_proposal"
+        },
+        "للعالمين": {
+          "failure": "وصف التوراة بها",
+          "prediction": "لم توصف التوراة بها في القرآن",
+          "provenance": "executor_proposal"
+        },
+        "وسعها/طاقة": {
+          "failure": "تداخل الاستعمالين في موضع واحد على الأقل بلا سبب سياقي",
+          "prediction": "وُسع في تكليف تشريعي، طاقة في عجز أو مشقة",
+          "provenance": "executor_proposal"
+        }
+      },
+      "primary_metric": "عدد المخالفات للتنبؤ المسجل",
+      "resampling_unit": "لا يوجد",
+      "research_question": "حقول: «وُسعها»/«طاقة» (المتكلم والسياق)، «سنة الله» (ارتباطها بالماضي)، «للعالمين» (هل وُصفت بها التوراة؟)",
+      "secondary_metrics": [
+        "قائمة المواضع كاملة"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "stable_id": 6,
+      "statistical_test": "وصفي",
+      "success_criterion": {
+        "provenance": "executor_proposal",
+        "text": "لا مخالفة لأي تنبؤ مسجل"
+      },
+      "test_index": 6,
+      "unit_of_analysis": "موضع",
+      "variables": {
+        "words": [
+          "وسعها",
+          "وسع",
+          "طاقة",
+          "سنة الله",
+          "للعالمين"
+        ]
+      },
+      "weight_rule": "لا يتجاوز 🟡 (حصر وصفي)"
+    },
+    {
+      "H0": "لا تمييز",
+      "H1": "القرآن يستوفي الشروط الأربعة أكثر من النصوص المقارنة",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "expected_direction": "لا حكم مسبق",
+      "extraction_algorithm": "قراءة يدوية مُرمَّزة مع تسجيل سبب كل حكم ونسخة عمياء",
+      "failure_criterion": {
+        "provenance": "executor_proposal",
+        "text": "غير محدد في البروتوكول"
+      },
+      "id": "A7_deut18_criterion",
+      "inclusion_exclusion": {
+        "source": "الترجمة العربية المعتمدة (غير مُثبَّتة؛ انظر arabic_bible_proposal؛ نص موروني العربي لم أجد له مصدرًا بعد)"
+      },
+      "inconclusive_criterion": {
+        "provenance": "executor_proposal",
+        "text": "تعذر تثبيت الترجمة أو نص موروني العربي → غير قابل للتقييم"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "لا ينطبق"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "family": "descriptive"
+      },
+      "part": "A",
+      "primary_metric": "عدد الشروط المستوفاة من 4 لكل نص",
+      "resampling_unit": "لا يوجد",
+      "research_question": "هل نصوص معيار الاختبار الذاتي تستوفي أربعة شروط مقابل ما ادّعاه القرآن؟",
+      "secondary_metrics": [
+        "سبب كل حكم"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "stable_id": 7,
+      "statistical_test": "وصفي",
+      "success_criterion": {
+        "provenance": "executor_proposal",
+        "text": "غير محدد في البروتوكول؛ يُسجَّل الجدول فقط"
+      },
+      "test_index": 7,
+      "unit_of_analysis": "نص",
+      "variables": {
+        "conditions": [
+          "على الكتاب كله؟",
+          "موضوعي؟",
+          "بلا إيمان مسبق؟",
+          "مفتوح دائمًا؟"
+        ],
+        "rule": "لا تُضاف نصوص من الذاكرة؛ أي اقتراح يُقدَّم بمصدر موثق للموافقة",
+        "texts": [
+          "التثنية 18:21–22",
+          "إشعياء 41:21–23",
+          "موروني 10:4",
+          "1 يوحنا 4:1",
+          "1 تسالونيكي 5:21"
+        ]
+      },
+      "weight_rule": "لا وزن إيجابيًا؛ وصفي"
+    },
+    {
+      "H0": "التشتت الدلالي (Shannon) في القرآن ≥ الضابط",
+      "H1": "أقل في أغلب الجذور المشتركة",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "axis": 1,
+      "expected_direction": "H(قرآن) < H(ضابط)",
+      "extraction_algorithm": "الجذور من الملف الصرفي المثبَّت للقرآن ومن أداة صرفية موحدة للضوابط (غير مسماة؛ انظر خلل ٢)؛ تصنيف المعاني من سياقات كل مدونة وحدها ثم توحيد أسماء الفئات.",
+      "failure_criterion": {
+        "provenance": "protocol",
+        "text": "Sign test لا يُظهر قرآنًا أقل تشتتًا (p≥0.05 بعد التصحيح)، أو معدل الاختلاف في القرآن ≥ أي ضابط مسمى"
+      },
+      "id": "B1_lexical_semantic_consistency",
+      "inclusion_exclusion": {
+        "descriptive_only": "أحادية الورود وما دون الحد",
+        "inferential_roots": "الجذور المشتركة التي يسمح عدد مواضعها بتقدير التشتت (حد أدنى مقترح: ≥ 5 مواضع في كل من القرآن والضابط)"
+      },
+      "inconclusive_criterion": {
+        "provenance": "protocol",
+        "text": "اتفاق 0.67–0.80 → مؤقت؛ <0.67 → غير صالح منهجيًا"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "فرق وسيط ≥ 0.1 بت"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "alpha": 0.05,
+        "family": "F_B",
+        "method": "Holm-Bonferroni"
+      },
+      "named_controls": [
+        "نهج البلاغة",
+        "الشعر الجاهلي"
+      ],
+      "part": "B",
+      "primary_metric": "فرق الإنتروبيا المصححة (قرآن − ضابط) لكل جذر مشترك",
+      "reliability_thresholds": {
+        "provenance": "protocol",
+        "provisional": "0.67 to <0.80",
+        "unreliable": "< 0.67",
+        "valid": ">= 0.80"
+      },
+      "resampling_unit": "السورة/القصيدة/الخطبة (لا الموضع)",
+      "research_question": "هل تشتت دلالات الجذور في القرآن أقل منه في الضوابط؟ هل الاختلاف بتعريف النساء 82 أقل؟ هل الاختيار المعجمي منضبط؟",
+      "secondary_metrics": [
+        "معدل الاختلاف لكل مدونة",
+        "انضباط أزواج الألفاظ",
+        "Alpha/Kappa على عينة 10%"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "statistical_test": "Sign test على الجذور المشتركة + Wilcoxon signed-rank ثانويًا + permutation مجمَّع بالسورة",
+      "success_criterion": {
+        "provenance": "protocol",
+        "text": "تشتت القرآن أقل في أغلب الجذور، و«الاختلاف» أقل، والأزواج منضبطة (مع p<0.05 بعد Holm)"
+      },
+      "test_index": 8,
+      "unit_of_analysis": "جذر (لتقدير التشتت) وموضع (للتصنيف)",
+      "variables": {
+        "codebook": "annotation_codebook.md قبل أي تصنيف",
+        "coverage_plan": "كل الجذور (1651 جذرًا، عدد مستخرج قراءة فنية في المرحلة ٠ من الملف الصرفي المثبَّت) على دفعات قابلة للاستئناف تُحفظ بعد كل دفعة",
+        "difference_indicators": [
+          "تباين معجمي/دلالي",
+          "عدم اتساق داخلي",
+          "تناقض منطقي بين قضيتين"
+        ],
+        "entropy": "Shannon خام + مصحَّح لحجم العينة بسحوب متكررة (B=1000) عند أحجام متساوية",
+        "lexical_choice_pairs": [
+          "أفل/هوى",
+          "وُسع/طاقة",
+          "نجم/شهاب"
+        ]
+      },
+      "weight_rule": "🟡 على الأكثر عند اكتمال الحصر والاتفاق ≥ 0.80"
+    },
+    {
+      "H0": "نسبة التناقض في القرآن ≥ الضابط",
+      "H1": "صفر تناقض ونسبة (٣) > 50% من الفروق",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "axis": 2,
+      "expected_direction": "0 تناقض",
+      "extraction_algorithm": "كشف آلي للقصص المتكررة بأسماء الأعلام ثم تدقيق يدوي؛ استخراج القضايا ثم تصنيف الفروق",
+      "failure_criterion": {
+        "provenance": "protocol",
+        "text": "تناقض واحد لا يرتفع إلا بافتراض خارجي، أو نسبة التناقض في القرآن ليست أقل من الضابط"
+      },
+      "id": "B2_repeated_stories",
+      "inclusion_exclusion": {
+        "control_caveat": "نقلية غير عربية متعددة المحررين والمترجمين؛ لا حكم بها وحدها",
+        "controls": [
+          "الأناجيل الأربعة (روايات متوازية)",
+          "مزدوجات سفر التكوين"
+        ],
+        "stories": "كل قصة وردت في سورتين أو أكثر؛ القائمة تُستخرج آليًا قبل القراءة"
+      },
+      "inconclusive_criterion": {
+        "provenance": "executor_proposal",
+        "text": "ضابط غير كافٍ أو اتفاق < 0.67"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "لا ينطبق"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "alpha": 0.05,
+        "family": "F_B",
+        "method": "Holm-Bonferroni"
+      },
+      "part": "B",
+      "primary_metric": "عدد التناقضات الصارمة ونسبتها",
+      "resampling_unit": "القصة",
+      "research_question": "هل القصص المتكررة في القرآن خالية من التناقض بالتعريف الصارم؟",
+      "secondary_metrics": [
+        "نسبة (٣)",
+        "اتفاق مع مصنف ثانٍ"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "statistical_test": "Fisher exact على نسبة التناقض + Clopper-Pearson عند الصفر",
+      "success_criterion": {
+        "provenance": "protocol",
+        "text": "صفر تناقض ونسبة (٣) > 50%"
+      },
+      "test_index": 9,
+      "unit_of_analysis": "فرق وقائعي بين روايتين",
+      "variables": {
+        "categories": [
+          "تناقض",
+          "تنوع متوافق",
+          "تنوع مرتبط بسياق السورة"
+        ],
+        "contradiction_definition": "الموضوع والزمان والظروف والاعتبار نفسها وامتناع الصدق معًا، ولا يرتفع إلا بقضية لا ينص عليها أي نص من النصوص المقارنة نفسها",
+        "fact_fields": [
+          "من",
+          "ماذا",
+          "العدد",
+          "الترتيب",
+          "المكان",
+          "القائل"
+        ]
+      },
+      "weight_rule": "🟡/🟠 مع الضابط المترجَم؛ ليس 🟢"
+    },
+    {
+      "H0": "لا ارتباط فوق الصدفة",
+      "H1": "ارتباط أعلى من التبديل",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "axis": 3,
+      "expected_direction": "الحقيقي > التبديل",
+      "extraction_algorithm": "كما في A4 للجزء (أ)؛ للجزء (ب) استخراج النصوص آليًا وتصنيف يدوي مخلوط بلا أسماء",
+      "failure_criterion": {
+        "provenance": "protocol",
+        "text": "p≥0.05 في (أ) أو (ب)، أو الضابط البشري يحقق نفس قوة الارتباط"
+      },
+      "id": "B3_context_and_endings",
+      "inclusion_exclusion": {
+        "controls": [
+          "خطب نهج البلاغة الطويلة",
+          "اللوازم والخواتيم في المزامير (نص نقلي مترجم، موسوم)"
+        ],
+        "short_surahs": "السور القصيرة جدًا تُقارن كاملة"
+      },
+      "inconclusive_criterion": {
+        "provenance": "executor_proposal",
+        "text": "إن تعذر إخفاء القرآن عن المصنِّف (نموذج لغوي) يُسجَّل الجزء (ب) غير صالح منهجيًا"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "d ≥ 0.2"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "alpha": 0.05,
+        "family": "F_B",
+        "method": "Holm-Bonferroni"
+      },
+      "part": "B",
+      "primary_metric": "متوسط درجة الرابط (ب) وارتباط (أ)",
+      "resampling_unit": "السورة / الآية",
+      "research_question": "(أ) ارتباط خواتيم الأسماء الإلهية بمضمون الآية؛ (ب) ارتباط أول 5 آيات بآخر 5 في كل سورة",
+      "secondary_metrics": [
+        "الضابط البشري"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "statistical_test": "Permutation B=10000، p=(b+1)/(B+1)",
+      "success_criterion": {
+        "provenance": "executor_proposal",
+        "text": "p<0.05 بعد Holm في (أ) و(ب)، ولا يحقق الضابط البشري نفس القوة"
+      },
+      "test_index": 10,
+      "unit_of_analysis": "(أ) آية؛ (ب) سورة (114)",
+      "variables": {
+        "A": "نفس A4 بكل ضوابطه على كل الخواتيم",
+        "B": {
+          "permutation": "أزواج بداية/نهاية من سور مختلفة، B=10000",
+          "rating": "0..2 رابط معنوي بلا معرفة اسم السورة قدر الإمكان"
+        }
+      },
+      "weight_rule": "🟠 على الأكثر للجزء (ب) بسبب العمى"
+    },
+    {
+      "H0": "(ب) في القرآن ≥ 5% أو لا يختلف دالًا عن ضابط",
+      "H1": "(ب) ≤ 5% وأقل من كل ضابط",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "axis": 4,
+      "expected_direction": "(ب) ≤ 5% وأقل من الضوابط",
+      "extraction_algorithm": "قائمة الألفاظ تُحفظ في الملف وتُستخرج آليًا ثم تُصنَّف يدويًا بنفس الدليل",
+      "failure_criterion": {
+        "provenance": "protocol",
+        "text": "(ب) > 5% أو لا يختلف دالًا عن ضابط واحد على الأقل"
+      },
+      "id": "B4_description_frame_beyond_bodies",
+      "inclusion_exclusion": {
+        "controls_named": [
+          "الشعر الجاهلي",
+          "نهج البلاغة",
+          "الكلام النبوي"
+        ]
+      },
+      "inconclusive_criterion": {
+        "provenance": "executor_proposal",
+        "text": "موضع غير محسوم > 15% من المواضع أو ضابط بعدد مواضع قليل"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "فرق مطلق ≥ 10 نقاط"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "alpha": 0.05,
+        "family": "F_B",
+        "method": "Holm-Bonferroni"
+      },
+      "part": "B",
+      "primary_metric": "نسبة (ب)",
+      "resampling_unit": "السورة/النص كاملًا",
+      "research_question": "هل الوصف الطبيعي القرآني بلغة المظهر مُعلَّم بإطار إنساني (أ) أم خبر مطلق (ب)؟",
+      "secondary_metrics": [
+        "الأبعاد الثلاثة"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "statistical_test": "Fisher exact + تحليل مجمَّع",
+      "success_criterion": {
+        "provenance": "protocol",
+        "text": "(ب) في القرآن ≤ 5% وأقل من كل ضابط (Fisher p<0.05)"
+      },
+      "test_index": 11,
+      "unit_of_analysis": "موضع",
+      "variables": {
+        "extra_role": "فحص صلاحية فقط",
+        "extra_variables": [
+          "وجود إطار إنساني صريح",
+          "وجود قضية خبرية عن الظاهرة",
+          "طبيعة الوصف"
+        ],
+        "phenomena_lexicon": {
+          "أخرى": [
+            "المطر",
+            "السحاب",
+            "الليل",
+            "النهار",
+            "البحر"
+          ],
+          "الأرض": [
+            "مدّ",
+            "بسط",
+            "سطح",
+            "فرش",
+            "مهد",
+            "دحا"
+          ],
+          "الجبال": [
+            "رواسي",
+            "أوتاد"
+          ],
+          "السماء": [
+            "سقف",
+            "بناء",
+            "رفع"
+          ]
+        }
+      },
+      "weight_rule": "🟡 على الأكثر"
+    },
+    {
+      "H0": "أقرب مدونة داخل التشتت الداخلي للقرآن",
+      "H1": "أقرب مدونة أبعد من متوسط المسافة بين المدونتين",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "axis": 5,
+      "expected_direction": "النسبة > 1",
+      "extraction_algorithm": "كما في A5 + n-grams حرفية على النص المطبَّع",
+      "failure_criterion": {
+        "provenance": "protocol",
+        "text": "مدونة بشرية واحدة على الأقل مسافتها ≤ متوسط المسافة بين مقاطع القرآن"
+      },
+      "id": "B5_style_full_text",
+      "inclusion_exclusion": {
+        "note": "كل ضوابط A5 تنطبق"
+      },
+      "inconclusive_criterion": {
+        "provenance": "executor_proposal",
+        "text": "المقاييس تختلف في الإشارة، أو مدونة بأقل من 10 مقاطع"
+      },
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "نسبة ≥ 1.2"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "alpha": 0.05,
+        "family": "F_B",
+        "method": "Holm-Bonferroni"
+      },
+      "part": "B",
+      "primary_metric": "المسافة النسبية: أقرب مدونة بشرية للقرآن / متوسط مسافات المدونات البشرية المختلفة المؤلف",
+      "resampling_unit": "السورة/القصيدة/الخطبة",
+      "research_question": "هل أقرب مدونة بشرية للقرآن أبعد عنه من متوسط المسافة بين أي مدونتين بشريتين؟",
+      "secondary_metrics": [
+        "Ward للتصوير فقط"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "statistical_test": "bootstrap بالوحدة الكاملة B=10000 + permutation على تسميات المدونات",
+      "success_criterion": {
+        "provenance": "protocol",
+        "text": "أقرب مدونة بشرية أبعد من متوسط المسافة بين مدونتين بشريتين (فاصل ثقة 95% لا يحوي 1)"
+      },
+      "test_index": 12,
+      "unit_of_analysis": "مقطع 1000 كلمة غير متداخل",
+      "variables": {
+        "corpora": [
+          "القرآن",
+          "الشعر الجاهلي",
+          "الكلام النبوي المرفوع",
+          "نثر القرنين 1–2هـ (إن اعتُمد)",
+          "نهج البلاغة",
+          "مقامات الحريري",
+          "المتنبي"
+        ],
+        "genre_control": "تحليل إضافي يضبط النوع (شعر/نثر/سجع) والموضوع وطول المقطع",
+        "metrics": [
+          "Delta على الكلمات الوظيفية",
+          "n-grams حرفية 3–5 بنفس المسافة"
+        ]
+      },
+      "weight_rule": "لا 🟢؛ الأسلوب وحده ليس دليل استحالة"
+    },
+    {
+      "H0": "توجد محاكاة تستوفي الأربعة",
+      "H1": "لا محاكاة تستوفيها بينما يستوفيها القرآن بنسبة محددة",
+      "ambiguous_case_rule": "الحالة الملتبسة تُسجَّل «غير محسوم» في CSV مع السبب، وتبقى في المقام، وتُعاد الحسابات مرة بإدخالها في كل اتجاه كفحص حساسية (لا يغيّر الحكم).",
+      "axis": 6,
+      "expected_direction": "TPR ≥ حد مسجل (مقترح 0.7) وFPR = 0",
+      "extraction_algorithm": "كما في المحاور ١ و٣ و٤ و٥ على مجموعة المعايرة فقط",
+      "failure_criterion": {
+        "provenance": "protocol",
+        "text": "محاكاة واحدة تستوفي الأربعة معًا"
+      },
+      "id": "B6_simulability",
+      "inclusion_exclusion": {
+        "short_text_measurability": "أي مؤشر لا يُقاس على نص قصير يُسجَّل غير قابل للتقييم ولا يُحتسب نجاحًا"
+      },
+      "inconclusive_criterion": {
+        "provenance": "protocol",
+        "text": "البصمة ترفض المقاطع القرآنية المحجوزة بمعدل مرتفع → غير صالح"
+      },
+      "leakage_statement": "الفصل التقني غير مضمون: المحاور ١-٥ تغطي القرآن كاملًا قبل المحور ٦ ونفس النموذج ينفّذ الكل. حسب نص البروتوكول نفسه: إذا تعذر ضمان الفصل يُصنَّف الاختبار استكشافيًا. أسجّله مبدئيًا استكشافيًا، والقرار لك.",
+      "min_effect": {
+        "provenance": "executor_proposal",
+        "value": "TPR ≥ 0.70 (اقتراحي)"
+      },
+      "missing_data_rule": "وحدة بلا بيانات كافية تُسجَّل غير قابلة للتقييم ولا تُعوَّض بالتخمين (قاعدة ١٧)؛ لا حذف انتقائي بعد رؤية النتائج.",
+      "multiple_testing": {
+        "alpha": 0.1,
+        "family": "exploratory",
+        "method": "Benjamini-Hochberg"
+      },
+      "part": "B",
+      "primary_metric": "معدل قبول المقاطع القرآنية المحجوزة (TPR) ومعدل قبول المحاكاة (FPR)",
+      "resampling_unit": "السورة",
+      "research_question": "هل تحاكي نصوص مقلَّدة بصمة المؤشرات الأربعة؟",
+      "secondary_metrics": [
+        "قبول خاطئ",
+        "رفض خاطئ"
+      ],
+      "seed": 20261201,
+      "seed_note": "بذرة الاختبار = 20261201 كما في البروتوكول، وتُشتق منها بذرة فرعية ثابتة لكل مهمة: random.Random(20261201*1000+test_index)",
+      "statistical_test": "وصفي بفاصل Wilson",
+      "status_proposed": "exploratory_unless_separation_guaranteed",
+      "success_criterion": {
+        "provenance": "protocol",
+        "text": "لا محاكاة تستوفي الأربعة معًا على المحجوزة والقرآن ≥ النسبة المسجلة"
+      },
+      "test_index": 13,
+      "unit_of_analysis": "سورة أو مقطع قصير",
+      "variables": {
+        "datasets": {
+          "assignment": "قائمة السور في كل مجموعة تُثبَّت في الملف التنفيذي المشترك",
+          "calibration": "30%",
+          "development": "30% من سور القرآن بالتجزئة الطبقية بالبذرة الثابتة",
+          "held_out": "40%"
+        },
+        "fingerprint": "4 مؤشرات بعتبات رقمية تُثبَّت على المعايرة فقط",
+        "simulations": {
+          "exclusion": "حذف نص فيه 5 كلمات متتالية مطابقة للقرآن",
+          "historical": [
+            "مسيلمة (المصدر غير محدد)",
+            "نصوص المعارضة",
+            "الفرقان الحق 1999 (المصدر غير مثبت)"
+          ],
+          "llm_generated": {
+            "models": 3,
+            "texts": 20,
+            "tool_note": "لا أستطيع تشغيل نموذجين آخرين من هنا؛ يلزم أن يوفّر الباحث النصوص. لم أتحقق من توفر ذلك."
+          },
+          "retries": "لا استبدال للمحاولات الفاشلة؛ تُسجَّل كلها"
+        }
+      },
+      "weight_rule": "استكشافي ما لم يُضمن الفصل التقني"
+    }
+  ]
+}
