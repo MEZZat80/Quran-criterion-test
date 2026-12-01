@@ -1,0 +1,1509 @@
+{
+ "executor": "grok",
+ "note": "Commitments only. Contents stay sealed until every executor's final Stage 4 report and its SHA-256 are committed (R5).",
+ "sealed": true,
+ "submissions": [
+  {
+   "executor_reported_sha256_matches": true,
+   "file_count": 99,
+   "files": [
+    {
+     "path": "README.md",
+     "sha256": "94c0ad63ec3c83e988a6b74429f75a711acd2c985862c845ba9c03dcde3a2559"
+    },
+    {
+     "path": "audit/annotation_codebook.md",
+     "sha256": "2f35a2fe26cf2225fae63911aeee979ccc8ecac3f09c4d0255c13662e8629304"
+    },
+    {
+     "path": "audit/annotations/S2_root_audit_tokens.csv",
+     "sha256": "253139c56d6e43f6c386bca2626038c8ab555a1448e9303a259b7e848c49c38b"
+    },
+    {
+     "path": "audit/annotations/S3_hadith_extraction_audit_BLIND.csv",
+     "sha256": "45f13d7d4d61e9856daaf52e2c4d34882856c4842d97296ef53344288b77fdfc"
+    },
+    {
+     "path": "audit/annotations/S3_hadith_extraction_audit_coder1.csv",
+     "sha256": "742b6f0d24dc9451ca91d48aed1c6be2f053006ca6ee57f50f4236451910e41a"
+    },
+    {
+     "path": "audit/annotations/blind_key.csv",
+     "sha256": "f0522ffb0565e5fc1632b8b654c8e32151630e12100bdd9008728777998431b2"
+    },
+    {
+     "path": "audit/annotations_blind.csv",
+     "sha256": "d1bffc75363bd656e5df56d9db2ef8e6158e068c64745e7df061fa6de6df9954"
+    },
+    {
+     "path": "audit/annotations_raw.csv",
+     "sha256": "3db0f45999facce2782fe033af1d99098497750dd3f6fc60f5f51b246cbc2c9c"
+    },
+    {
+     "path": "audit/base_preregistration_chatgpt_v1_AS_RECEIVED.json",
+     "sha256": "f173036cbf0c1f3a2446e2e1692db2c1ffbec4f2dc4d377a18e1ba6a955120a6"
+    },
+    {
+     "path": "audit/corpus_hash_verification.csv",
+     "sha256": "9ee5e4e57d69600535adbef574d288874b6b1569af19947663aa42ac0e66622e"
+    },
+    {
+     "path": "audit/corpus_manifest.csv",
+     "sha256": "cf744c13a6f35a26237ed17565b6d144cb4f03307fd88f0f962c0d354d9dc1d6"
+    },
+    {
+     "path": "audit/coverage_report.csv",
+     "sha256": "ae53673a319a2ca6570066d33065875b3b96c64fafb847ff6fedb5ff2424fab2"
+    },
+    {
+     "path": "audit/exclusions.csv",
+     "sha256": "f75bf11946a00c39b5978e95f027b2236cd79c30746558748acce1e5f2cd1df3"
+    },
+    {
+     "path": "audit/execution_state.json",
+     "sha256": "dcdad7d3eb4d613c5879cc519a60602d640aee1ae27c8c62542f3deeb6afa816"
+    },
+    {
+     "path": "audit/exploratory_notes.md",
+     "sha256": "7178c04aad28be62f9f274fb415fe01cc896e0a9d556f11d219cf20db249db34"
+    },
+    {
+     "path": "audit/normalization_log.csv",
+     "sha256": "829e5dc7e89ad5c0b9b372ba5f30aa666aa864b69fa58df3d906bc484a0f5adb"
+    },
+    {
+     "path": "audit/preregistration_shared.json",
+     "sha256": "01c6608a5de4e86c2c46faa3e7dcde97c73e16ca6e0d741f62f44eff9f40e218"
+    },
+    {
+     "path": "audit/preregistration_shared.sha256",
+     "sha256": "25b8fdc48b295f7ae71f8fefa2a4165b2627ead1dc79728993f853e7dab9747c"
+    },
+    {
+     "path": "audit/requirements.txt",
+     "sha256": "06960830ccfc7decf23c1d2f233f1be463d24a08b5ee95dfd320e3f41aebcea5"
+    },
+    {
+     "path": "audit/statistical_results.csv",
+     "sha256": "7880b789a9c019d59a4a4f97a65ee345b0f624f1df247363beb0d9262bdd7c00"
+    },
+    {
+     "path": "audit/verdicts_partA.csv",
+     "sha256": "f2959bf1a393046b59caffa5ebb72b63d8a87e831a084e8782ed30f964ed6fe9"
+    },
+    {
+     "path": "code/a4_select.py",
+     "sha256": "af3cf8b646cabb44508c98a86aa4c97bf86958f54bec4364ae687c6b6eb9ed8d"
+    },
+    {
+     "path": "code/annot_io.py",
+     "sha256": "da8c02063b7b36c5951f5c79d35357cc9b96ca8dd0f52220a55d3f7b5ffc971e"
+    },
+    {
+     "path": "code/build_corpora.py",
+     "sha256": "44e89d3b7f524ecd7bd4cc0cf8b4f8428ce550a5399cf5d494f984b51881fc91"
+    },
+    {
+     "path": "code/common.py",
+     "sha256": "707db9ff436efe201493a883f3ae1f79900ce19d663593600db18d2d41151ce2"
+    },
+    {
+     "path": "code/coverage.py",
+     "sha256": "90470bb55c021f4455776ecb5272471e79500f0c2a766a4b1bac729b715e1e29"
+    },
+    {
+     "path": "code/dedup_A2.py",
+     "sha256": "ab22562507830ec0e797f8a28ae5b9acc258d065bb056bf58b4600803cc3a90a"
+    },
+    {
+     "path": "code/holm_partA.py",
+     "sha256": "43b2e3e4f5fa07ab7748972afd41f09fdb8b7b70a0d70a667406d9a078e4518f"
+    },
+    {
+     "path": "code/morph.py",
+     "sha256": "3a4eb8590b6615fae0c7386d3ee481ec4dcc9a05b3e113e4499adf18b9007100"
+    },
+    {
+     "path": "code/power_partA.py",
+     "sha256": "b846f3c1d22424d6b0fb32a6ac115c19a01ea56911f91027d7f5a1c17c5520a3"
+    },
+    {
+     "path": "code/retrieve.py",
+     "sha256": "bc9b09666c92fcaa48090812d425acb122ae57cb866fc338933e1bf74604ed41"
+    },
+    {
+     "path": "code/retrieve_A2.py",
+     "sha256": "91524975d4057e090d9ba47c95bd2fa39c5226fd06fb75e54d5268ffb9962b41"
+    },
+    {
+     "path": "code/retrieve_A3.py",
+     "sha256": "b590aac9322df0d4ff8d795fcb1ac3757fde4e55f38df5f9935eb71ce218cfb4"
+    },
+    {
+     "path": "code/run_all.py",
+     "sha256": "45bf3cf32f7d9e6b19e0ddd7f971613efef57dc755134caa50c9099bd263538a"
+    },
+    {
+     "path": "code/s2_gate.py",
+     "sha256": "e898cd50e2b0d6b8f120b9375eb1726055099c88e9985d3bae26bedb46f227f7"
+    },
+    {
+     "path": "code/stats_util.py",
+     "sha256": "124a6be1d5421207742d51ad5b6070b1c1cc743dff0d7b82b3c2768a1cd30f4d"
+    },
+    {
+     "path": "code/test_A1.py",
+     "sha256": "72a16224ec869360ff0ae8123eb429a2974329a05344d46c94248b3f2c98392b"
+    },
+    {
+     "path": "code/test_A2.py",
+     "sha256": "f8d10106a349809bf918e1f124ee994b3484ff5fa5d19312029ee901d6f028be"
+    },
+    {
+     "path": "code/test_A3.py",
+     "sha256": "e5a5b04272a575b95b3541ab7dfa6d056f10ff59babfd3a444f3ff45bf47d16a"
+    },
+    {
+     "path": "code/test_A4.py",
+     "sha256": "5c2daf26a10b22ea5db4ef5df41e2d3f8a06623aa2784c985ab219e1712f8091"
+    },
+    {
+     "path": "code/test_A5.py",
+     "sha256": "a3734f98482ca97ddc648083c5f7e1ddbb711c7c86849639fa650b9d0ed1e51e"
+    },
+    {
+     "path": "code/test_A6.py",
+     "sha256": "7ef79d1e4aa313312c11eed5391c1cd9dac4ffaccde736e9961f78320501cd32"
+    },
+    {
+     "path": "code/verify_freeze.py",
+     "sha256": "12a53d8ce9700771ff009450f4ec937c3cd3c89567f9dacbb73940e0788e1859"
+    },
+    {
+     "path": "code/write_state.py",
+     "sha256": "c8eb68db43ea3d00b45f685752f3996d0640c15c4c0cac2a131b0787ce4be8b4"
+    },
+    {
+     "path": "work/A1_JAHILI_coded.json",
+     "sha256": "235aa26a0bbdd9ce533235c75f540b2942fd1d2e7f9a2a74dda8a7e5bcd27387"
+    },
+    {
+     "path": "work/A1_NAHJ_coded.json",
+     "sha256": "53646cbbace211d3b1a0a714d2ff8459247d02c03b80cfce4eb77b134c17f09d"
+    },
+    {
+     "path": "work/A1_ctrl_view.txt",
+     "sha256": "bf9b8c7064b7f381346375667ea83dff12ba34537429edb504fbe776a64d36f8"
+    },
+    {
+     "path": "work/A1_quran_view.txt",
+     "sha256": "9acd56e238846bb15f602c6a95adfb448d6b61d5b6e61d8eed1084809a1f4833"
+    },
+    {
+     "path": "work/A1_raw_hits.json",
+     "sha256": "74022b3a5d746a500e90fb94f68904e9be9695ecf4bb60ce6858c1672c293151"
+    },
+    {
+     "path": "work/A2_coded.json",
+     "sha256": "afbde52054f9754df1dd5c4f11c1b41ca0789faa5182d308c1d1190ac38a7a21"
+    },
+    {
+     "path": "work/A2_dedup_hits.json",
+     "sha256": "3bf6af12225a01f9c9b96383b09dd834d433883c201f68eb28df098d9d5b5197"
+    },
+    {
+     "path": "work/A2_raw_hits.json",
+     "sha256": "380e9901203e354d7e562fa282e9ae0e9b0f0fe96f53fbef5c9ff02cfaa0e799"
+    },
+    {
+     "path": "work/A2_run.log",
+     "sha256": "c980ea253a2761e0eeb97b93bb8a520073b9ade75aebce3c7586b986aa8a4b74"
+    },
+    {
+     "path": "work/A2_view.txt",
+     "sha256": "cef87b6e8877c7a7ae3eb822968fa0d12a5fdd0139248ffe235516e91adc2af3"
+    },
+    {
+     "path": "work/A3_hits.json",
+     "sha256": "5ec5e040c96f67f1eedf02023ccf4d61ca8d285dd772de7a345f8fa3a67ca416"
+    },
+    {
+     "path": "work/A3_view.txt",
+     "sha256": "84e1592d5188c57e426ea09a0edf8ebe5f9bb3a7d7480c069420ed1921e40730"
+    },
+    {
+     "path": "work/A4_endings.json",
+     "sha256": "5a6f4ac1cfd5bd1a1d83fcb770b5f1fba96ed8a422d2dc7c8e234035a01f6384"
+    },
+    {
+     "path": "work/A4_labels.txt",
+     "sha256": "ac189457f10f96e845ac422b397601139687161a939de41a9fe867f888b97028"
+    },
+    {
+     "path": "work/A4_pairtypes.json",
+     "sha256": "21af1db8722a31aac39f78f828948cc35069d982e7a4f19495c68c13b5c61936"
+    },
+    {
+     "path": "work/A4_view.txt",
+     "sha256": "fea560bb4c953e80de9388675f6ea0d7900e2cdba50129a1c51b05e0d070c900"
+    },
+    {
+     "path": "work/A5_run2.log",
+     "sha256": "6023ed5d16a212b65dbbf02f5e1612728af4686652a64af5bb15c0e216ef6db1"
+    },
+    {
+     "path": "work/A6_inv.json",
+     "sha256": "17c131deb1c68d4850899cb20f42a7a1c3f5b40475020b26fe8abb0dcbb5b12d"
+    },
+    {
+     "path": "work/a4chunks/c00.txt",
+     "sha256": "2408228b0aa4473abd0f07fcfc991acf6b8fb87c81e11313ca2f88e90a42cc51"
+    },
+    {
+     "path": "work/a4chunks/c01.txt",
+     "sha256": "18de52ddf77208193b742aa34ab9f31baaa72bd621e25168e380a55ab850ea38"
+    },
+    {
+     "path": "work/a4chunks/c02.txt",
+     "sha256": "ee079854cef837bd531398edd4f698eb97adaf3bf334e72d3a8dafad6de43460"
+    },
+    {
+     "path": "work/a4chunks/c03.txt",
+     "sha256": "498c3ab804ebfd545b206fe3e2a8d16606f9b139549a07f6a261f339c381d40d"
+    },
+    {
+     "path": "work/a4chunks/c04.txt",
+     "sha256": "dd6f5e964be8a71f9ed3b55daf500653fcae24593b9a24097226288bb40ab23a"
+    },
+    {
+     "path": "work/a4chunks/c05.txt",
+     "sha256": "f25140e9ba1fba43793a2bc6dada5b64cad9d99fcca139774d4278bf886279e7"
+    },
+    {
+     "path": "work/a4chunks/c06.txt",
+     "sha256": "04f749ecabb16248c1a3ef7eac10dd1209d6fa5da09185eb0d1e9dc7939f4985"
+    },
+    {
+     "path": "work/a4chunks/c07.txt",
+     "sha256": "9c7f635cb30e9a1416f91924860362fe0ad8a161725a55162e5d4efa5223325a"
+    },
+    {
+     "path": "work/a4chunks/c08.txt",
+     "sha256": "757b0a99b5e32611473b3d952e0f8e78c5045b16faf783e7254e7b47f0c71524"
+    },
+    {
+     "path": "work/a4chunks/c09.txt",
+     "sha256": "75671e99e0d616c6600096c325162e0a6c5697ab044d34ca15a558d1429a8c95"
+    },
+    {
+     "path": "work/a4chunks/c10.txt",
+     "sha256": "2bb221493253e775b1cf50ea8d82a424566c8f09fa0fd1ad10f5778740553c6e"
+    },
+    {
+     "path": "work/corpus_BUKHARI_MARFU.json",
+     "sha256": "18ea904d77c37b40e88e72ef5065289d2db86c115c29c1a44c2f9d42ba716edd"
+    },
+    {
+     "path": "work/corpus_JAHILI.json",
+     "sha256": "9127778add8a03f69323ae4850ea1fcacfe57b81439e92bf41a8e8949cf505a4"
+    },
+    {
+     "path": "work/corpus_MUKHADRAM.json",
+     "sha256": "78eb45203d019faa1a2879b4f574f74d4cd0ccfc73ab65dc544eccfb2b76b6db"
+    },
+    {
+     "path": "work/corpus_MUSLIM_MARFU.json",
+     "sha256": "56e531ff860a259fbafa5ea4c9fcaa835a3138e7496f77f3aa189882b5ca8218"
+    },
+    {
+     "path": "work/corpus_MUTANABBI.json",
+     "sha256": "44c1b431fb897add413749ab9b97649f06489ab8dd52dfc030d3f5bd99e860f0"
+    },
+    {
+     "path": "work/corpus_NAHJ.json",
+     "sha256": "4a7588f8f21374ddb88ba47bd02df1a2ab40f9f6eb53561facd3798f0229c67e"
+    },
+    {
+     "path": "work/corpus_QURAN.json",
+     "sha256": "60e925c10fdecb2ac61d7860ae20494806ef2def2d5a7f7cb8b6a92129e1ead2"
+    },
+    {
+     "path": "work/corpus_RADI.json",
+     "sha256": "8265b8c0881c0895e21ff5dee38c6b82352819dbcdd723a2d38bb2acaaf78609"
+    },
+    {
+     "path": "work/corpus_stats.json",
+     "sha256": "93ffb42844d474e28808de7f2a87f8bd99987564336d698a9dc75dfe3151fcd9"
+    },
+    {
+     "path": "work/gate_S2.json",
+     "sha256": "31bb9de01ce3545246897663122fed35a6505de401fda1117f47e0e3461aa264"
+    },
+    {
+     "path": "work/gate_S3.json",
+     "sha256": "292be07196b19225a3bda42f91c87089156fc1e39b31ea971008576f640c6c90"
+    },
+    {
+     "path": "work/results.json",
+     "sha256": "83296d5d5f261975c24c5cabbb24664cb388a03e9957565704802b3ddd5edf59"
+    },
+    {
+     "path": "work/results_corrupted_1257.json",
+     "sha256": "bf4db402194a1af8617d622e148d01ab67897df6de3cbd545dcfb6588f28f46c"
+    },
+    {
+     "path": "work/s2_gold_JAHILI_a.txt",
+     "sha256": "acaee3fc9caaefacc0e4aa2c5c065b0e0f015bdf6a6b98e8f919d1330bd8381f"
+    },
+    {
+     "path": "work/s2_gold_JAHILI_b.txt",
+     "sha256": "95ed317aa9294a6d6147f07d76a2984be121fd39931cf6ab88bc97c1cd3fd100"
+    },
+    {
+     "path": "work/s2_gold_NAHJ_a.txt",
+     "sha256": "1cbcdbb75e683bd1b0dbe658c2c8cb98d2498cdffc85a3a233e8d4486efa4871"
+    },
+    {
+     "path": "work/s2_gold_NAHJ_b.txt",
+     "sha256": "3187262a15cef042db91d76352edc7756617d846f5d46c464cc5afab0ca99b53"
+    },
+    {
+     "path": "work/s2_samples.json",
+     "sha256": "027e794ce7be1edb68b7a78c4aa55b1393cd340ff6c59e19d007b7425f77f994"
+    },
+    {
+     "path": "work/s2_view.txt",
+     "sha256": "17dcf09f742fdce518ed955a89a86def71dad38171f6e074b176116eef1fb165"
+    },
+    {
+     "path": "work/s3_audit_ids.json",
+     "sha256": "25593ae740ee47138d851ee85f077ac8d44564262fbda3eae1cdf0b09c645a6a"
+    },
+    {
+     "path": "work/s3_view.txt",
+     "sha256": "d67a402070ed22c6c0ba4442d98bc2d85031c995a6ac82ef941138be1390929b"
+    },
+    {
+     "path": "work/test_A1_rerun.log",
+     "sha256": "114a2e6b8d4c21ec9670b70a3fcb7e3b6ea49f2e95a8dbd270b43ea64fbe5129"
+    },
+    {
+     "path": "work/test_A2_rerun.log",
+     "sha256": "c980ea253a2761e0eeb97b93bb8a520073b9ade75aebce3c7586b986aa8a4b74"
+    },
+    {
+     "path": "work/test_A3_rerun.log",
+     "sha256": "9aab04075b548f6cace20fbcb6f638eddb9bd661835f26528bc5f7e368a3d8f2"
+    },
+    {
+     "path": "work/test_A4_rerun.log",
+     "sha256": "5042a460ddaf19b53c544ef6e3170116e5df8b189c31bf9db502ce9ef335520a"
+    },
+    {
+     "path": "work/test_A6_rerun.log",
+     "sha256": "c376dc5a20ce5b221d0462e66b593ee5d82319a6eaf2208b5ebb960661cc25a3"
+    }
+   ],
+   "received_utc": "2026-12-01T21:46Z",
+   "zip": "partA_20261201.zip",
+   "zip_sha256": "1a78fa6140b927dc80d3fa9516b7e6493d0c7dc43dcd2db20b4880546ce3f755"
+  },
+  {
+   "executor_reported_sha256_matches": true,
+   "file_count": 272,
+   "files": [
+    {
+     "path": "README.md",
+     "sha256": "94c0ad63ec3c83e988a6b74429f75a711acd2c985862c845ba9c03dcde3a2559"
+    },
+    {
+     "path": "audit/B1_root_inventory.csv",
+     "sha256": "d8cd5a5baced3e27000b094694f26010e4cbf9532d7cde32df527a3224d303e2"
+    },
+    {
+     "path": "audit/annotation_codebook.md",
+     "sha256": "6ac08fe938b8d98ac76d526d76eb9e702af020291800769998e2f8aa558166f4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0001_Zfr_QURAN.tsv",
+     "sha256": "681df2d8e37f91858a3f0ba4d0f8ad80ab8456364df3173553cfb8b0b34428ca"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0002_dmE_QURAN.tsv",
+     "sha256": "e0a4089e8daf4865940aada8aea97a877a0a45ee18689e76aa48bc157bb11056"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0003_kft_QURAN.tsv",
+     "sha256": "96471c8b76ed9f89d43338327ef3b490384932c16b61d09ac255948a8a1974cf"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0004_Awl_JAHILI.tsv",
+     "sha256": "2f56df6ac3c4a3e6be3f28a00f27482bb41380975e74d1d901977490e45377ef"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0004_Awl_NAHJ.tsv",
+     "sha256": "bdef48d614668e5f0381ad5fed9d74a07f0f5863674697e48522cda5beea9377"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0004_Awl_QURAN.tsv",
+     "sha256": "42b845d4121c9e2539e9cf8119310fe99f1da6d336c9ea1eacc3d79460bed289"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0005_Trw_QURAN.tsv",
+     "sha256": "40307cd4e56a966f8679a1e02dbdfc042112d0c5628898c84538474a9dafb61b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0006_rbb_JAHILI.tsv",
+     "sha256": "cbd78f13a0028232b57b32c0d57f2edff32e81d6cf433920f28e65ce56db41f7"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0006_rbb_NAHJ.tsv",
+     "sha256": "0b96e5734f1ebdedcb7bb5a233050e99922221cc319e2f8f9e2771b2211a46e5"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0006_rbb_QURAN.tsv",
+     "sha256": "e2c16b3d672039716a483a16de0ef6770637f1a2ab9787c7b09bd680f384ec1e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0007_sbg_QURAN.tsv",
+     "sha256": "ef06bd88edec39226a6afd2254071dced086387a2ecade354e102b5e77c03374"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0008_SbH_JAHILI.tsv",
+     "sha256": "9021bbeb0da8302cf6772ec7c7fb04c3ab5615c84873fdb2e6ea6d4838eca57d"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0008_SbH_NAHJ.tsv",
+     "sha256": "76e1cc44f36851350ae4e0b68f9655ed32fc92e89eefd7619d70f6ecbadfa0da"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0008_SbH_QURAN.tsv",
+     "sha256": "d5155386e578bf72a0b3ecbdee529cef348d202b858511aa2597e588190ac6d5"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0009_shkl_QURAN.tsv",
+     "sha256": "e40c84724b94cab4aebebdb89f72f9612759291d9e87487453c31a4bd5c55aeb"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0010_nshr_JAHILI.tsv",
+     "sha256": "3fce93cbcd9ae0d96922a6979b3fd7a8af92da1f3672a72cea3626db1a14ce5b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0010_nshr_NAHJ.tsv",
+     "sha256": "1b957b145c2598caafeb971b78227217501d5d1dc06c1a48dafb41230c4c1b1e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0010_nshr_QURAN.tsv",
+     "sha256": "925de4f4a582fd7e0649e74eaf8da3163e09bbf7e50b162f32395a635f00d9f4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0011_HDD_QURAN.tsv",
+     "sha256": "f61a712125bb2e3d96005a0bda52ce29a5668616086b2fd9c71b3e297ee0afd0"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0012_xrb_QURAN.tsv",
+     "sha256": "1ad6a828eda85e2b1341b95bba819ea951fbda1fd449f6273a8ee05fe8497f83"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0013_jbb_QURAN.tsv",
+     "sha256": "9dd19d676676a1c31dfe9bf9f6a2857f405546138dbe834aecd9a8eb72a1de98"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0014_wly_JAHILI.tsv",
+     "sha256": "a7ba0e3cee36ab594d5867a9fb4009f52857f00152f0a8697c0509a7b3d303c9"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0014_wly_NAHJ.tsv",
+     "sha256": "7f612e1eabc285f0dfcedf278523c303fbf76e9492496610f22be26e9a8e3d01"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0014_wly_QURAN.tsv",
+     "sha256": "58211a942534ea2edb5ab7b1e96ee37edde455dee530cef934a4bc57042bd4ee"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0015_hshm_QURAN.tsv",
+     "sha256": "f4c09048dd48eca800e7c47d99c7ca1bd09d0b616e2fbc2bb4fe249471c6cf2a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0016_glw_JAHILI.tsv",
+     "sha256": "185c6139a345de7feee09b8e4d9b4f686ee9d24978f8ca4ec14663722c29710f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0016_glw_QURAN.tsv",
+     "sha256": "3c69a289622ecf264b1fd546f892dc63e38a1cfaefc371e0428b7c8bca1b5dbf"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0017_jwr_JAHILI.tsv",
+     "sha256": "a11d0a91bc0c6d3d311a3dc0eb5341bf30ecf89c8d6459d76c438e17d8b461b4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0017_jwr_NAHJ.tsv",
+     "sha256": "50ccae4c2ac24003bf93f9883ffda838d3dd26556d757bf6531bfcd7d8906676"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0017_jwr_QURAN.tsv",
+     "sha256": "3eb55ea1319945789f60fd2586bc2ff89e253152e6dff250b4b804a20b6f173e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0018_Hrd_QURAN.tsv",
+     "sha256": "00cae9a9124fa1668a7e9436a04d635c234379e547daa5627d80e8b47043e649"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0019_rjj_QURAN.tsv",
+     "sha256": "96471c8b76ed9f89d43338327ef3b490384932c16b61d09ac255948a8a1974cf"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0020_kfl_JAHILI.tsv",
+     "sha256": "e4ba0a20b7fbfd1747ba5337cc8e1839eed162081fe7d6b1f93498f3ad32859f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0020_kfl_NAHJ.tsv",
+     "sha256": "7aca664c81e40b8853e43763fdeadc9f2289e1747f60f4265ef4368e97824d97"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0020_kfl_QURAN.tsv",
+     "sha256": "6d81022c6e1e1121b1505737e36ad6fe4f26c5b0dae6f5a28d3954809c9b86ad"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0021_whj_QURAN.tsv",
+     "sha256": "96471c8b76ed9f89d43338327ef3b490384932c16b61d09ac255948a8a1974cf"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0022_nzg_QURAN.tsv",
+     "sha256": "97d4d8992d776984fd0604c0d50b797e217d509141289cdab9f1e6f9b78f39ba"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0023_Hqb_QURAN.tsv",
+     "sha256": "3c044f3f9e41692e96c2af1464cafae93a4e5be24ee2bb74cabee3325b6de8a3"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0024_drr_JAHILI.tsv",
+     "sha256": "7804001536ef6e6722f9c708b779803bd9c55a3d6a094c6fe8f03da1dedb273a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0024_drr_NAHJ.tsv",
+     "sha256": "625444108cecc7b1d5d86395257dabce17eae60e8439e3034733797ed795c9da"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0024_drr_QURAN.tsv",
+     "sha256": "6765b5c3b84e8b8c8673700d3be9b45ac82705fec657aae89c31f178085662e7"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0025_shrH_QURAN.tsv",
+     "sha256": "cd0e152fab4c96465be87c3b3c3d4e157055ee031606cdbbaf178244e729ea66"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0026_dhmm_JAHILI.tsv",
+     "sha256": "3846a4e01721bb867dbcd79e440336043b21084b353c2f5b698a7a0c836c1c05"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0026_dhmm_NAHJ.tsv",
+     "sha256": "6d703b02feeac2509573aa5833270d6a166fcc9e4f8846e916a502e70c78cf6a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0026_dhmm_QURAN.tsv",
+     "sha256": "2b0ca7a9a5437049fa33a7b93b14e69aaa7af0417ae8d21c54604e6f1638b434"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0027_qsr_QURAN.tsv",
+     "sha256": "96471c8b76ed9f89d43338327ef3b490384932c16b61d09ac255948a8a1974cf"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0028_nfl_QURAN.tsv",
+     "sha256": "4728ebfad05af06f7e0f3cbe093eee279ef01be1d4a4c82d90b7beac1147f901"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0029_smm_JAHILI.tsv",
+     "sha256": "d8b983dacef65cfa83f0017911bd6de048ac08b7d43862791448ae7a85b5de8b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0029_smm_NAHJ.tsv",
+     "sha256": "2d07dd897a578d7db65ff5fa6433245c4d5bd10cb4a916153d978eb815774fe1"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0029_smm_QURAN.tsv",
+     "sha256": "f67525e0d8e7e7fba1e5f27670cbe5c34d42e97f3d11db0e77591c91281bb2dd"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0030_Hbl_JAHILI.tsv",
+     "sha256": "355f45fcbc8cebf68ab4216afb10babbdf5b96205c08e5b7721f1a23d8a3ded3"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0030_Hbl_NAHJ.tsv",
+     "sha256": "477607615c960145427b200698fc89bc528bda3ffcfbc71125df985b5674db1c"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/0030_Hbl_QURAN.tsv",
+     "sha256": "470a7a69c73fb1ea5f042a567ab23be9b4fa3a251539619b225d48f7a7cf71e4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/Afl_JAHILI.tsv",
+     "sha256": "1d078d607d1dcd63d286e1122f238c45a3c1244fa3b65af189c0980123520a46"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/Afl_NAHJ.tsv",
+     "sha256": "63873cd7ec0b19d0a5f82450042e5f177a814ae90ed4c913b1161a93b5cdd264"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/Afl_QURAN.tsv",
+     "sha256": "ce91808fadbbd1e6f4a40003ef53f70e49bd79e53fe1c986e49291df761860d2"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0004_Awl_JAHILI.tsv",
+     "sha256": "bca0bf51cb0f341e3b941c0e1fd0e30364c43c5a33b42163d26d47bbbcabf781"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0004_Awl_NAHJ.tsv",
+     "sha256": "0e0223e3ac9db2ce3ed69a4dc1be8d4d798030796cff72cf0c2bf45b275b6c34"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0006_rbb_JAHILI.tsv",
+     "sha256": "cf6871ca2ff5e931440b168776b0a88bf3edc7baaf79bd6bb1646d51801ba5c4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0006_rbb_NAHJ.tsv",
+     "sha256": "dbe5a02c18896934de7a9ebbfab8a3fe25bc8dd29623b9bce99aeb8792309df9"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0008_SbH_JAHILI.tsv",
+     "sha256": "6c9229ca5b580c26ee8d4be26f8605f81dc07866c2c96b9748f8aa7edf83aa63"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0008_SbH_NAHJ.tsv",
+     "sha256": "1ceaeef028e7709c6c614d5189d52cf37d61ae35c7a1a95d7d7be6d9ae066f0b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0010_nshr_JAHILI.tsv",
+     "sha256": "6ac0679a58e164f7caf7a754d29210a6f9d09d9791cf9ce9621f892eeb3a3437"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0010_nshr_NAHJ.tsv",
+     "sha256": "57a0d9c82039b50d83fd1783a638cf9458656fac8c45443dc55bdc77c928950c"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0014_wly_JAHILI.tsv",
+     "sha256": "b403af38f36309806d961ae0c538c5a5e29df36a6fdd073348d2599014ab37c4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0014_wly_NAHJ.tsv",
+     "sha256": "f48d69962e8011b695e7a8913263828d066ae9628ae58f2032bb846c0f0d0fe3"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0016_glw_JAHILI.tsv",
+     "sha256": "aec8f918e18cf45522758a5f1240b918a20591177065718b6ac7322120598dda"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0017_jwr_JAHILI.tsv",
+     "sha256": "37e2239d1d9be0fe5d2f5569cfcb23c36622c050262fd698d634d912e451007f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0017_jwr_NAHJ.tsv",
+     "sha256": "2b4c48d3bb88843293fd8dc6dec4a782635aff345f5d130516cb5f254cfe108c"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0020_kfl_JAHILI.tsv",
+     "sha256": "1f401be644fad21df4a3f419c7dac4d9942f0c4a1fc8b95967c9e098e08dc23e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0020_kfl_NAHJ.tsv",
+     "sha256": "acb3f21f7151b748763d968d2a1bb6ea3ba87dff6e359cc4f3ee67eb90f115af"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0024_drr_JAHILI.tsv",
+     "sha256": "aec118f378dc1d91cc14dc4196b9c1f9e3e72860005af8d73db1881f9fc5c546"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0024_drr_NAHJ.tsv",
+     "sha256": "b092d98406646db7ec7586ba9e698e3417cc3d8033c648869911d7f4a6f74720"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0026_dhmm_JAHILI.tsv",
+     "sha256": "7d9ecda473c61c00f294d1e3285ab29ad2ab7f7e92e72865ebe7715aa1a25495"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0026_dhmm_NAHJ.tsv",
+     "sha256": "ef3f059b4571d80898836e8c4326347345b7b9a31da5863b05519bbd151ce90f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0029_smm_JAHILI.tsv",
+     "sha256": "56c56c2b9b7fea66513e2594e499bd1e4a344ecc799bfd1a50eb7941f5b447ed"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0029_smm_NAHJ.tsv",
+     "sha256": "368f092e1e1a57643254593ef1b44a3210961e69fa688e34b50db09a7e31a432"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0030_Hbl_JAHILI.tsv",
+     "sha256": "08611c4c559aeaaaec586c3e903f3c4aa7e54faa13bebfaf4a40daeeef028150"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0030_Hbl_NAHJ.tsv",
+     "sha256": "31794ceddca3016845b5afd189c3c8d40bf406acc27f590bf3eaf71e7b03f608"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/Twq_JAHILI.tsv",
+     "sha256": "4aa6ed5b9b7ae95e476db1b535a3de7676819821b4cd9f0594c8f79e104fbd75"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/Twq_NAHJ.tsv",
+     "sha256": "07d7c0cdf2a09322dc91c37308dfbd418eec8b9b4f9655dc7c6bf0411d328e89"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/Twq_QURAN.tsv",
+     "sha256": "b094553d3f6b794680acd469e4bdf2d4d869b08661378ff850dadfb0ef430b21"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/hwy_JAHILI.tsv",
+     "sha256": "02e71987f88d98745f700a49c13753a97b6b0e4d165b63f4db7ac1b8703a17ac"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/hwy_NAHJ.tsv",
+     "sha256": "34f251198b5809e5eb782ebae0276bb999ce117d5e3112bbbcebf22222d16ba6"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/hwy_QURAN.tsv",
+     "sha256": "368d1b51a2614289dba69d5fd7f68f365b2275b480d3549205a3b6d4e85a4fb5"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/njm_JAHILI.tsv",
+     "sha256": "d6866057186fc8a8158ca948c3a6b739d74209f739d30b5529b64b14b80e0e98"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/njm_NAHJ.tsv",
+     "sha256": "fe2447b9387e1a5cfa233dbbf6ec46bb25a87adccf4c870fa713140f7215ec68"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/njm_QURAN.tsv",
+     "sha256": "927e9231a38e80c69a9fb490f4f03025128be288f3336c721d458f244d71bb0d"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/shhb_JAHILI.tsv",
+     "sha256": "465519017e29a94938c5c765b98ed6264df6eb23814cf69f9bbf7aef05e3afe2"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/shhb_NAHJ.tsv",
+     "sha256": "9e5b8ee99b02962959c2440f52f9126b7f20f523f708fa5f4df5fe45b4421ee3"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/shhb_QURAN.tsv",
+     "sha256": "adbb8633e0c3f6b649f05ce7d5f731b6b6f77ed8a40a9e416bd63ca86444256c"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/wsE_JAHILI.tsv",
+     "sha256": "4a61d2d8341a8c84a8bd8250da32322e2169d34754525a117b2c290453f216ff"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/wsE_NAHJ.tsv",
+     "sha256": "fee3477e423f724c3ca891b92a5ae3db0598d2e85710759ff4dce17bc750e0ec"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/wsE_QURAN.tsv",
+     "sha256": "e3052606b9cfab6af21e72805c23f24eda679b4abad3f071fbff8db52093a932"
+    },
+    {
+     "path": "audit/annotations/B1c_coder1.csv",
+     "sha256": "b8055aee0d830ee544978390f2306948b0bd4a3d72f4488228e8814f36976276"
+    },
+    {
+     "path": "audit/annotations/S2_root_audit_tokens.csv",
+     "sha256": "253139c56d6e43f6c386bca2626038c8ab555a1448e9303a259b7e848c49c38b"
+    },
+    {
+     "path": "audit/annotations/S3_hadith_extraction_audit_BLIND.csv",
+     "sha256": "45f13d7d4d61e9856daaf52e2c4d34882856c4842d97296ef53344288b77fdfc"
+    },
+    {
+     "path": "audit/annotations/S3_hadith_extraction_audit_coder1.csv",
+     "sha256": "742b6f0d24dc9451ca91d48aed1c6be2f053006ca6ee57f50f4236451910e41a"
+    },
+    {
+     "path": "audit/annotations/blind_key.csv",
+     "sha256": "f0522ffb0565e5fc1632b8b654c8e32151630e12100bdd9008728777998431b2"
+    },
+    {
+     "path": "audit/annotations_blind.csv",
+     "sha256": "d1bffc75363bd656e5df56d9db2ef8e6158e068c64745e7df061fa6de6df9954"
+    },
+    {
+     "path": "audit/annotations_raw.csv",
+     "sha256": "3db0f45999facce2782fe033af1d99098497750dd3f6fc60f5f51b246cbc2c9c"
+    },
+    {
+     "path": "audit/base_preregistration_chatgpt_v1_AS_RECEIVED.json",
+     "sha256": "f173036cbf0c1f3a2446e2e1692db2c1ffbec4f2dc4d377a18e1ba6a955120a6"
+    },
+    {
+     "path": "audit/corpus_hash_verification.csv",
+     "sha256": "9ee5e4e57d69600535adbef574d288874b6b1569af19947663aa42ac0e66622e"
+    },
+    {
+     "path": "audit/corpus_manifest.csv",
+     "sha256": "cf744c13a6f35a26237ed17565b6d144cb4f03307fd88f0f962c0d354d9dc1d6"
+    },
+    {
+     "path": "audit/coverage_report.csv",
+     "sha256": "ae53673a319a2ca6570066d33065875b3b96c64fafb847ff6fedb5ff2424fab2"
+    },
+    {
+     "path": "audit/exclusions.csv",
+     "sha256": "f75bf11946a00c39b5978e95f027b2236cd79c30746558748acce1e5f2cd1df3"
+    },
+    {
+     "path": "audit/execution_state.json",
+     "sha256": "0bc46a9b5af6db0117492819e62c8b1e751f7749881c54cae71667b29a0c4db5"
+    },
+    {
+     "path": "audit/exploratory_notes.md",
+     "sha256": "e3165ace032fa8192c2b7c875826f1749ac3415e37ecd34696bf7659ed2b61fd"
+    },
+    {
+     "path": "audit/normalization_log.csv",
+     "sha256": "829e5dc7e89ad5c0b9b372ba5f30aa666aa864b69fa58df3d906bc484a0f5adb"
+    },
+    {
+     "path": "audit/preregistration_shared.json",
+     "sha256": "01c6608a5de4e86c2c46faa3e7dcde97c73e16ca6e0d741f62f44eff9f40e218"
+    },
+    {
+     "path": "audit/preregistration_shared.sha256",
+     "sha256": "25b8fdc48b295f7ae71f8fefa2a4165b2627ead1dc79728993f853e7dab9747c"
+    },
+    {
+     "path": "audit/requirements.txt",
+     "sha256": "06960830ccfc7decf23c1d2f233f1be463d24a08b5ee95dfd320e3f41aebcea5"
+    },
+    {
+     "path": "audit/statistical_results.csv",
+     "sha256": "7880b789a9c019d59a4a4f97a65ee345b0f624f1df247363beb0d9262bdd7c00"
+    },
+    {
+     "path": "audit/statistical_results_axis1.csv",
+     "sha256": "54a46794ce6cfb0c1d520d8ee3e26f6ecb91d2f5b12a71fa4e917f895d4756fe"
+    },
+    {
+     "path": "audit/verdicts_partA.csv",
+     "sha256": "f2959bf1a393046b59caffa5ebb72b63d8a87e831a084e8782ed30f964ed6fe9"
+    },
+    {
+     "path": "code/a4_select.py",
+     "sha256": "af3cf8b646cabb44508c98a86aa4c97bf86958f54bec4364ae687c6b6eb9ed8d"
+    },
+    {
+     "path": "code/annot_io.py",
+     "sha256": "da8c02063b7b36c5951f5c79d35357cc9b96ca8dd0f52220a55d3f7b5ffc971e"
+    },
+    {
+     "path": "code/b1_apply.py",
+     "sha256": "0ffdab73deed4f352aedc7919ce39b0ad14d591e97bff3cc092f2bf5c2b67431"
+    },
+    {
+     "path": "code/b1_codes/r0004_Awl.py",
+     "sha256": "21e54249ce8f4e0051153883d78dc60ebf74eb094e30eb6a2831091ed7297aae"
+    },
+    {
+     "path": "code/b1_index.py",
+     "sha256": "b7b90773314c8c11fdee152e6be339783b5e1020087ef1e43a9d33abc357c78d"
+    },
+    {
+     "path": "code/b1_sheets.py",
+     "sha256": "cc88bf048cf536657373b5e81081082169b3031136455f3b023f75091cc7824a"
+    },
+    {
+     "path": "code/b1_stats.py",
+     "sha256": "db2be58a38b92b3b619164c44422b23f9cd529fa40c81c4f7570a3fa35595962"
+    },
+    {
+     "path": "code/b1c_code.py",
+     "sha256": "02a46d822ba939561bacba45d84a070e4c877407daa2bdf995f0cb0c0b888fec"
+    },
+    {
+     "path": "code/b1c_sheets.py",
+     "sha256": "30b35871b15bc3008f6a032f42dfbb095d3a1261dc45c28573cbce20a23e5095"
+    },
+    {
+     "path": "code/build_corpora.py",
+     "sha256": "44e89d3b7f524ecd7bd4cc0cf8b4f8428ce550a5399cf5d494f984b51881fc91"
+    },
+    {
+     "path": "code/common.py",
+     "sha256": "707db9ff436efe201493a883f3ae1f79900ce19d663593600db18d2d41151ce2"
+    },
+    {
+     "path": "code/coverage.py",
+     "sha256": "90470bb55c021f4455776ecb5272471e79500f0c2a766a4b1bac729b715e1e29"
+    },
+    {
+     "path": "code/dedup_A2.py",
+     "sha256": "ab22562507830ec0e797f8a28ae5b9acc258d065bb056bf58b4600803cc3a90a"
+    },
+    {
+     "path": "code/holm_partA.py",
+     "sha256": "43b2e3e4f5fa07ab7748972afd41f09fdb8b7b70a0d70a667406d9a078e4518f"
+    },
+    {
+     "path": "code/morph.py",
+     "sha256": "3a4eb8590b6615fae0c7386d3ee481ec4dcc9a05b3e113e4499adf18b9007100"
+    },
+    {
+     "path": "code/power_partA.py",
+     "sha256": "b846f3c1d22424d6b0fb32a6ac115c19a01ea56911f91027d7f5a1c17c5520a3"
+    },
+    {
+     "path": "code/retrieve.py",
+     "sha256": "bc9b09666c92fcaa48090812d425acb122ae57cb866fc338933e1bf74604ed41"
+    },
+    {
+     "path": "code/retrieve_A2.py",
+     "sha256": "91524975d4057e090d9ba47c95bd2fa39c5226fd06fb75e54d5268ffb9962b41"
+    },
+    {
+     "path": "code/retrieve_A3.py",
+     "sha256": "b590aac9322df0d4ff8d795fcb1ac3757fde4e55f38df5f9935eb71ce218cfb4"
+    },
+    {
+     "path": "code/run_all.py",
+     "sha256": "45bf3cf32f7d9e6b19e0ddd7f971613efef57dc755134caa50c9099bd263538a"
+    },
+    {
+     "path": "code/s2_gate.py",
+     "sha256": "e898cd50e2b0d6b8f120b9375eb1726055099c88e9985d3bae26bedb46f227f7"
+    },
+    {
+     "path": "code/stats_util.py",
+     "sha256": "124a6be1d5421207742d51ad5b6070b1c1cc743dff0d7b82b3c2768a1cd30f4d"
+    },
+    {
+     "path": "code/test_A1.py",
+     "sha256": "72a16224ec869360ff0ae8123eb429a2974329a05344d46c94248b3f2c98392b"
+    },
+    {
+     "path": "code/test_A2.py",
+     "sha256": "f8d10106a349809bf918e1f124ee994b3484ff5fa5d19312029ee901d6f028be"
+    },
+    {
+     "path": "code/test_A3.py",
+     "sha256": "e5a5b04272a575b95b3541ab7dfa6d056f10ff59babfd3a444f3ff45bf47d16a"
+    },
+    {
+     "path": "code/test_A4.py",
+     "sha256": "5c2daf26a10b22ea5db4ef5df41e2d3f8a06623aa2784c985ab219e1712f8091"
+    },
+    {
+     "path": "code/test_A5.py",
+     "sha256": "a3734f98482ca97ddc648083c5f7e1ddbb711c7c86849639fa650b9d0ed1e51e"
+    },
+    {
+     "path": "code/test_A6.py",
+     "sha256": "7ef79d1e4aa313312c11eed5391c1cd9dac4ffaccde736e9961f78320501cd32"
+    },
+    {
+     "path": "code/verify_freeze.py",
+     "sha256": "12a53d8ce9700771ff009450f4ec937c3cd3c89567f9dacbb73940e0788e1859"
+    },
+    {
+     "path": "code/write_state.py",
+     "sha256": "dab62fc40729890f080b72b9a445e79a69ef3e5ccd243a895927653fd80d3701"
+    },
+    {
+     "path": "work/B1/b1c/Afl_JAHILI.tsv",
+     "sha256": "1d078d607d1dcd63d286e1122f238c45a3c1244fa3b65af189c0980123520a46"
+    },
+    {
+     "path": "work/B1/b1c/Afl_NAHJ.tsv",
+     "sha256": "63873cd7ec0b19d0a5f82450042e5f177a814ae90ed4c913b1161a93b5cdd264"
+    },
+    {
+     "path": "work/B1/b1c/Afl_QURAN.tsv",
+     "sha256": "ce91808fadbbd1e6f4a40003ef53f70e49bd79e53fe1c986e49291df761860d2"
+    },
+    {
+     "path": "work/B1/b1c/Twq_JAHILI.tsv",
+     "sha256": "4aa6ed5b9b7ae95e476db1b535a3de7676819821b4cd9f0594c8f79e104fbd75"
+    },
+    {
+     "path": "work/B1/b1c/Twq_NAHJ.tsv",
+     "sha256": "07d7c0cdf2a09322dc91c37308dfbd418eec8b9b4f9655dc7c6bf0411d328e89"
+    },
+    {
+     "path": "work/B1/b1c/Twq_QURAN.tsv",
+     "sha256": "b094553d3f6b794680acd469e4bdf2d4d869b08661378ff850dadfb0ef430b21"
+    },
+    {
+     "path": "work/B1/b1c/hwy_JAHILI.tsv",
+     "sha256": "02e71987f88d98745f700a49c13753a97b6b0e4d165b63f4db7ac1b8703a17ac"
+    },
+    {
+     "path": "work/B1/b1c/hwy_NAHJ.tsv",
+     "sha256": "34f251198b5809e5eb782ebae0276bb999ce117d5e3112bbbcebf22222d16ba6"
+    },
+    {
+     "path": "work/B1/b1c/hwy_QURAN.tsv",
+     "sha256": "368d1b51a2614289dba69d5fd7f68f365b2275b480d3549205a3b6d4e85a4fb5"
+    },
+    {
+     "path": "work/B1/b1c/njm_JAHILI.tsv",
+     "sha256": "d6866057186fc8a8158ca948c3a6b739d74209f739d30b5529b64b14b80e0e98"
+    },
+    {
+     "path": "work/B1/b1c/njm_NAHJ.tsv",
+     "sha256": "fe2447b9387e1a5cfa233dbbf6ec46bb25a87adccf4c870fa713140f7215ec68"
+    },
+    {
+     "path": "work/B1/b1c/njm_QURAN.tsv",
+     "sha256": "927e9231a38e80c69a9fb490f4f03025128be288f3336c721d458f244d71bb0d"
+    },
+    {
+     "path": "work/B1/b1c/shhb_JAHILI.tsv",
+     "sha256": "465519017e29a94938c5c765b98ed6264df6eb23814cf69f9bbf7aef05e3afe2"
+    },
+    {
+     "path": "work/B1/b1c/shhb_NAHJ.tsv",
+     "sha256": "9e5b8ee99b02962959c2440f52f9126b7f20f523f708fa5f4df5fe45b4421ee3"
+    },
+    {
+     "path": "work/B1/b1c/shhb_QURAN.tsv",
+     "sha256": "adbb8633e0c3f6b649f05ce7d5f731b6b6f77ed8a40a9e416bd63ca86444256c"
+    },
+    {
+     "path": "work/B1/b1c/wsE_JAHILI.tsv",
+     "sha256": "4a61d2d8341a8c84a8bd8250da32322e2169d34754525a117b2c290453f216ff"
+    },
+    {
+     "path": "work/B1/b1c/wsE_NAHJ.tsv",
+     "sha256": "fee3477e423f724c3ca891b92a5ae3db0598d2e85710759ff4dce17bc750e0ec"
+    },
+    {
+     "path": "work/B1/b1c/wsE_QURAN.tsv",
+     "sha256": "e3052606b9cfab6af21e72805c23f24eda679b4abad3f071fbff8db52093a932"
+    },
+    {
+     "path": "work/B1/labels/0004_Awl_JAHILI.csv",
+     "sha256": "0ee60d9a6df162430bffc37a01e5afd2d5a3fb49eeb1ca6ca28de74aa7c39a06"
+    },
+    {
+     "path": "work/B1/labels/0004_Awl_NAHJ.csv",
+     "sha256": "39cae7643619de4b5616bd90af5d9f86b1637175d6781e6f3b0cd1024170e3c1"
+    },
+    {
+     "path": "work/B1/labels/0004_Awl_QURAN.csv",
+     "sha256": "98b4ea2d5250335b194bc81c08c54cd8eef199c171be74024eab6ef01c8f6784"
+    },
+    {
+     "path": "work/B1/root_order_inventory.json",
+     "sha256": "54b9c1276677b5bbfd90ae48c6c7f44c70eb934a43cba19c6525ad5d925ce5b0"
+    },
+    {
+     "path": "work/B1/sheets/0001_Zfr_QURAN.tsv",
+     "sha256": "681df2d8e37f91858a3f0ba4d0f8ad80ab8456364df3173553cfb8b0b34428ca"
+    },
+    {
+     "path": "work/B1/sheets/0002_dmE_QURAN.tsv",
+     "sha256": "e0a4089e8daf4865940aada8aea97a877a0a45ee18689e76aa48bc157bb11056"
+    },
+    {
+     "path": "work/B1/sheets/0003_kft_QURAN.tsv",
+     "sha256": "96471c8b76ed9f89d43338327ef3b490384932c16b61d09ac255948a8a1974cf"
+    },
+    {
+     "path": "work/B1/sheets/0004_Awl_JAHILI.tsv",
+     "sha256": "2f56df6ac3c4a3e6be3f28a00f27482bb41380975e74d1d901977490e45377ef"
+    },
+    {
+     "path": "work/B1/sheets/0004_Awl_NAHJ.tsv",
+     "sha256": "bdef48d614668e5f0381ad5fed9d74a07f0f5863674697e48522cda5beea9377"
+    },
+    {
+     "path": "work/B1/sheets/0004_Awl_QURAN.tsv",
+     "sha256": "42b845d4121c9e2539e9cf8119310fe99f1da6d336c9ea1eacc3d79460bed289"
+    },
+    {
+     "path": "work/B1/sheets/0005_Trw_QURAN.tsv",
+     "sha256": "40307cd4e56a966f8679a1e02dbdfc042112d0c5628898c84538474a9dafb61b"
+    },
+    {
+     "path": "work/B1/sheets/0006_rbb_JAHILI.tsv",
+     "sha256": "cbd78f13a0028232b57b32c0d57f2edff32e81d6cf433920f28e65ce56db41f7"
+    },
+    {
+     "path": "work/B1/sheets/0006_rbb_NAHJ.tsv",
+     "sha256": "0b96e5734f1ebdedcb7bb5a233050e99922221cc319e2f8f9e2771b2211a46e5"
+    },
+    {
+     "path": "work/B1/sheets/0006_rbb_QURAN.tsv",
+     "sha256": "e2c16b3d672039716a483a16de0ef6770637f1a2ab9787c7b09bd680f384ec1e"
+    },
+    {
+     "path": "work/B1/sheets/0007_sbg_QURAN.tsv",
+     "sha256": "ef06bd88edec39226a6afd2254071dced086387a2ecade354e102b5e77c03374"
+    },
+    {
+     "path": "work/B1/sheets/0008_SbH_JAHILI.tsv",
+     "sha256": "9021bbeb0da8302cf6772ec7c7fb04c3ab5615c84873fdb2e6ea6d4838eca57d"
+    },
+    {
+     "path": "work/B1/sheets/0008_SbH_NAHJ.tsv",
+     "sha256": "76e1cc44f36851350ae4e0b68f9655ed32fc92e89eefd7619d70f6ecbadfa0da"
+    },
+    {
+     "path": "work/B1/sheets/0008_SbH_QURAN.tsv",
+     "sha256": "d5155386e578bf72a0b3ecbdee529cef348d202b858511aa2597e588190ac6d5"
+    },
+    {
+     "path": "work/B1/sheets/0009_shkl_QURAN.tsv",
+     "sha256": "e40c84724b94cab4aebebdb89f72f9612759291d9e87487453c31a4bd5c55aeb"
+    },
+    {
+     "path": "work/B1/sheets/0010_nshr_JAHILI.tsv",
+     "sha256": "3fce93cbcd9ae0d96922a6979b3fd7a8af92da1f3672a72cea3626db1a14ce5b"
+    },
+    {
+     "path": "work/B1/sheets/0010_nshr_NAHJ.tsv",
+     "sha256": "1b957b145c2598caafeb971b78227217501d5d1dc06c1a48dafb41230c4c1b1e"
+    },
+    {
+     "path": "work/B1/sheets/0010_nshr_QURAN.tsv",
+     "sha256": "925de4f4a582fd7e0649e74eaf8da3163e09bbf7e50b162f32395a635f00d9f4"
+    },
+    {
+     "path": "work/B1/sheets/0011_HDD_QURAN.tsv",
+     "sha256": "f61a712125bb2e3d96005a0bda52ce29a5668616086b2fd9c71b3e297ee0afd0"
+    },
+    {
+     "path": "work/B1/sheets/0012_xrb_QURAN.tsv",
+     "sha256": "1ad6a828eda85e2b1341b95bba819ea951fbda1fd449f6273a8ee05fe8497f83"
+    },
+    {
+     "path": "work/B1/sheets/0013_jbb_QURAN.tsv",
+     "sha256": "9dd19d676676a1c31dfe9bf9f6a2857f405546138dbe834aecd9a8eb72a1de98"
+    },
+    {
+     "path": "work/B1/sheets/0014_wly_JAHILI.tsv",
+     "sha256": "a7ba0e3cee36ab594d5867a9fb4009f52857f00152f0a8697c0509a7b3d303c9"
+    },
+    {
+     "path": "work/B1/sheets/0014_wly_NAHJ.tsv",
+     "sha256": "7f612e1eabc285f0dfcedf278523c303fbf76e9492496610f22be26e9a8e3d01"
+    },
+    {
+     "path": "work/B1/sheets/0014_wly_QURAN.tsv",
+     "sha256": "58211a942534ea2edb5ab7b1e96ee37edde455dee530cef934a4bc57042bd4ee"
+    },
+    {
+     "path": "work/B1/sheets/0015_hshm_QURAN.tsv",
+     "sha256": "f4c09048dd48eca800e7c47d99c7ca1bd09d0b616e2fbc2bb4fe249471c6cf2a"
+    },
+    {
+     "path": "work/B1/sheets/0016_glw_JAHILI.tsv",
+     "sha256": "185c6139a345de7feee09b8e4d9b4f686ee9d24978f8ca4ec14663722c29710f"
+    },
+    {
+     "path": "work/B1/sheets/0016_glw_QURAN.tsv",
+     "sha256": "3c69a289622ecf264b1fd546f892dc63e38a1cfaefc371e0428b7c8bca1b5dbf"
+    },
+    {
+     "path": "work/B1/sheets/0017_jwr_JAHILI.tsv",
+     "sha256": "a11d0a91bc0c6d3d311a3dc0eb5341bf30ecf89c8d6459d76c438e17d8b461b4"
+    },
+    {
+     "path": "work/B1/sheets/0017_jwr_NAHJ.tsv",
+     "sha256": "50ccae4c2ac24003bf93f9883ffda838d3dd26556d757bf6531bfcd7d8906676"
+    },
+    {
+     "path": "work/B1/sheets/0017_jwr_QURAN.tsv",
+     "sha256": "3eb55ea1319945789f60fd2586bc2ff89e253152e6dff250b4b804a20b6f173e"
+    },
+    {
+     "path": "work/B1/sheets/0018_Hrd_QURAN.tsv",
+     "sha256": "00cae9a9124fa1668a7e9436a04d635c234379e547daa5627d80e8b47043e649"
+    },
+    {
+     "path": "work/B1/sheets/0019_rjj_QURAN.tsv",
+     "sha256": "96471c8b76ed9f89d43338327ef3b490384932c16b61d09ac255948a8a1974cf"
+    },
+    {
+     "path": "work/B1/sheets/0020_kfl_JAHILI.tsv",
+     "sha256": "e4ba0a20b7fbfd1747ba5337cc8e1839eed162081fe7d6b1f93498f3ad32859f"
+    },
+    {
+     "path": "work/B1/sheets/0020_kfl_NAHJ.tsv",
+     "sha256": "7aca664c81e40b8853e43763fdeadc9f2289e1747f60f4265ef4368e97824d97"
+    },
+    {
+     "path": "work/B1/sheets/0020_kfl_QURAN.tsv",
+     "sha256": "6d81022c6e1e1121b1505737e36ad6fe4f26c5b0dae6f5a28d3954809c9b86ad"
+    },
+    {
+     "path": "work/B1/sheets/0021_whj_QURAN.tsv",
+     "sha256": "96471c8b76ed9f89d43338327ef3b490384932c16b61d09ac255948a8a1974cf"
+    },
+    {
+     "path": "work/B1/sheets/0022_nzg_QURAN.tsv",
+     "sha256": "97d4d8992d776984fd0604c0d50b797e217d509141289cdab9f1e6f9b78f39ba"
+    },
+    {
+     "path": "work/B1/sheets/0023_Hqb_QURAN.tsv",
+     "sha256": "3c044f3f9e41692e96c2af1464cafae93a4e5be24ee2bb74cabee3325b6de8a3"
+    },
+    {
+     "path": "work/B1/sheets/0024_drr_JAHILI.tsv",
+     "sha256": "7804001536ef6e6722f9c708b779803bd9c55a3d6a094c6fe8f03da1dedb273a"
+    },
+    {
+     "path": "work/B1/sheets/0024_drr_NAHJ.tsv",
+     "sha256": "625444108cecc7b1d5d86395257dabce17eae60e8439e3034733797ed795c9da"
+    },
+    {
+     "path": "work/B1/sheets/0024_drr_QURAN.tsv",
+     "sha256": "6765b5c3b84e8b8c8673700d3be9b45ac82705fec657aae89c31f178085662e7"
+    },
+    {
+     "path": "work/B1/sheets/0025_shrH_QURAN.tsv",
+     "sha256": "cd0e152fab4c96465be87c3b3c3d4e157055ee031606cdbbaf178244e729ea66"
+    },
+    {
+     "path": "work/B1/sheets/0026_dhmm_JAHILI.tsv",
+     "sha256": "3846a4e01721bb867dbcd79e440336043b21084b353c2f5b698a7a0c836c1c05"
+    },
+    {
+     "path": "work/B1/sheets/0026_dhmm_NAHJ.tsv",
+     "sha256": "6d703b02feeac2509573aa5833270d6a166fcc9e4f8846e916a502e70c78cf6a"
+    },
+    {
+     "path": "work/B1/sheets/0026_dhmm_QURAN.tsv",
+     "sha256": "2b0ca7a9a5437049fa33a7b93b14e69aaa7af0417ae8d21c54604e6f1638b434"
+    },
+    {
+     "path": "work/B1/sheets/0027_qsr_QURAN.tsv",
+     "sha256": "96471c8b76ed9f89d43338327ef3b490384932c16b61d09ac255948a8a1974cf"
+    },
+    {
+     "path": "work/B1/sheets/0028_nfl_QURAN.tsv",
+     "sha256": "4728ebfad05af06f7e0f3cbe093eee279ef01be1d4a4c82d90b7beac1147f901"
+    },
+    {
+     "path": "work/B1/sheets/0029_smm_JAHILI.tsv",
+     "sha256": "d8b983dacef65cfa83f0017911bd6de048ac08b7d43862791448ae7a85b5de8b"
+    },
+    {
+     "path": "work/B1/sheets/0029_smm_NAHJ.tsv",
+     "sha256": "2d07dd897a578d7db65ff5fa6433245c4d5bd10cb4a916153d978eb815774fe1"
+    },
+    {
+     "path": "work/B1/sheets/0029_smm_QURAN.tsv",
+     "sha256": "f67525e0d8e7e7fba1e5f27670cbe5c34d42e97f3d11db0e77591c91281bb2dd"
+    },
+    {
+     "path": "work/B1/sheets/0030_Hbl_JAHILI.tsv",
+     "sha256": "355f45fcbc8cebf68ab4216afb10babbdf5b96205c08e5b7721f1a23d8a3ded3"
+    },
+    {
+     "path": "work/B1/sheets/0030_Hbl_NAHJ.tsv",
+     "sha256": "477607615c960145427b200698fc89bc528bda3ffcfbc71125df985b5674db1c"
+    },
+    {
+     "path": "work/B1/sheets/0030_Hbl_QURAN.tsv",
+     "sha256": "470a7a69c73fb1ea5f042a567ab23be9b4fa3a251539619b225d48f7a7cf71e4"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0004_Awl_JAHILI.tsv",
+     "sha256": "bca0bf51cb0f341e3b941c0e1fd0e30364c43c5a33b42163d26d47bbbcabf781"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0004_Awl_NAHJ.tsv",
+     "sha256": "0e0223e3ac9db2ce3ed69a4dc1be8d4d798030796cff72cf0c2bf45b275b6c34"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0006_rbb_JAHILI.tsv",
+     "sha256": "cf6871ca2ff5e931440b168776b0a88bf3edc7baaf79bd6bb1646d51801ba5c4"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0006_rbb_NAHJ.tsv",
+     "sha256": "dbe5a02c18896934de7a9ebbfab8a3fe25bc8dd29623b9bce99aeb8792309df9"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0008_SbH_JAHILI.tsv",
+     "sha256": "6c9229ca5b580c26ee8d4be26f8605f81dc07866c2c96b9748f8aa7edf83aa63"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0008_SbH_NAHJ.tsv",
+     "sha256": "1ceaeef028e7709c6c614d5189d52cf37d61ae35c7a1a95d7d7be6d9ae066f0b"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0010_nshr_JAHILI.tsv",
+     "sha256": "6ac0679a58e164f7caf7a754d29210a6f9d09d9791cf9ce9621f892eeb3a3437"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0010_nshr_NAHJ.tsv",
+     "sha256": "57a0d9c82039b50d83fd1783a638cf9458656fac8c45443dc55bdc77c928950c"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0014_wly_JAHILI.tsv",
+     "sha256": "b403af38f36309806d961ae0c538c5a5e29df36a6fdd073348d2599014ab37c4"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0014_wly_NAHJ.tsv",
+     "sha256": "f48d69962e8011b695e7a8913263828d066ae9628ae58f2032bb846c0f0d0fe3"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0016_glw_JAHILI.tsv",
+     "sha256": "aec8f918e18cf45522758a5f1240b918a20591177065718b6ac7322120598dda"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0017_jwr_JAHILI.tsv",
+     "sha256": "37e2239d1d9be0fe5d2f5569cfcb23c36622c050262fd698d634d912e451007f"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0017_jwr_NAHJ.tsv",
+     "sha256": "2b4c48d3bb88843293fd8dc6dec4a782635aff345f5d130516cb5f254cfe108c"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0020_kfl_JAHILI.tsv",
+     "sha256": "1f401be644fad21df4a3f419c7dac4d9942f0c4a1fc8b95967c9e098e08dc23e"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0020_kfl_NAHJ.tsv",
+     "sha256": "acb3f21f7151b748763d968d2a1bb6ea3ba87dff6e359cc4f3ee67eb90f115af"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0024_drr_JAHILI.tsv",
+     "sha256": "aec118f378dc1d91cc14dc4196b9c1f9e3e72860005af8d73db1881f9fc5c546"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0024_drr_NAHJ.tsv",
+     "sha256": "b092d98406646db7ec7586ba9e698e3417cc3d8033c648869911d7f4a6f74720"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0026_dhmm_JAHILI.tsv",
+     "sha256": "7d9ecda473c61c00f294d1e3285ab29ad2ab7f7e92e72865ebe7715aa1a25495"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0026_dhmm_NAHJ.tsv",
+     "sha256": "ef3f059b4571d80898836e8c4326347345b7b9a31da5863b05519bbd151ce90f"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0029_smm_JAHILI.tsv",
+     "sha256": "56c56c2b9b7fea66513e2594e499bd1e4a344ecc799bfd1a50eb7941f5b447ed"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0029_smm_NAHJ.tsv",
+     "sha256": "368f092e1e1a57643254593ef1b44a3210961e69fa688e34b50db09a7e31a432"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0030_Hbl_JAHILI.tsv",
+     "sha256": "08611c4c559aeaaaec586c3e903f3c4aa7e54faa13bebfaf4a40daeeef028150"
+    },
+    {
+     "path": "work/B1/sheets/BLIND_0030_Hbl_NAHJ.tsv",
+     "sha256": "31794ceddca3016845b5afd189c3c8d40bf406acc27f590bf3eaf71e7b03f608"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0004_Awl_JAHILI.tsv",
+     "sha256": "2040d7af60ce247c3556cdc9d792b7251e90132447e3d7c090e89ec615c320a1"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0004_Awl_NAHJ.tsv",
+     "sha256": "17e380b15b4bae3fbdec9ab6dfc4f20f1b41040f07c33b599952257b6966f7e5"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0006_rbb_JAHILI.tsv",
+     "sha256": "268a4a9249615be26cb94418c29c0acc807d6dd159564ab9057e80c782e6943a"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0006_rbb_NAHJ.tsv",
+     "sha256": "45ec7bd6079b4c49e336d96a5075982ab6c13d7647ca38c7691375edcf2c3bd0"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0008_SbH_JAHILI.tsv",
+     "sha256": "e8113fcbb017dbe027c7aaab7041c025cc5a51cba59fd4109fd7a605e5010b71"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0008_SbH_NAHJ.tsv",
+     "sha256": "d2c23c503141101b39cf181a33a2f2b18287d654a6c022ee64e302e6989e049b"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0010_nshr_JAHILI.tsv",
+     "sha256": "7e491ef1e5a745b2be1345f5b3251191f8328f18bfc5119c44ff30836ebc4ce7"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0010_nshr_NAHJ.tsv",
+     "sha256": "727a052e314dea857cd442346b94d6e6d3b8a8d66d2681a0e0cb35f046131253"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0014_wly_JAHILI.tsv",
+     "sha256": "74b94817bf5e7ff6d8f3ddb30093bab3e08d03462db4925768e36687ce39ce25"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0014_wly_NAHJ.tsv",
+     "sha256": "4205af138692f0d3e89d350d84eb467e313e3e1bfdab289317901add26234186"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0016_glw_JAHILI.tsv",
+     "sha256": "57f1a46f3ef45419cb6504f3e1e7319701e8d8f74fd3f7e291ce43560f881440"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0017_jwr_JAHILI.tsv",
+     "sha256": "7cd426ddd7248a1e9b07cf178700b28d43a8d398692cfdbc687a3112c3106320"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0017_jwr_NAHJ.tsv",
+     "sha256": "9709589a6b74ac61668f103b5c97ff33c57415f496da0fdc59662ed5d827d79b"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0020_kfl_JAHILI.tsv",
+     "sha256": "9cafb4f0e85c4a6545cc091250e151f16a675ef82d9f6466d4dd9709970973a9"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0020_kfl_NAHJ.tsv",
+     "sha256": "7e3252e2213789fe6bdf9041bd1e5d91a5fd983bea3396a98dba08d12e02081e"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0024_drr_JAHILI.tsv",
+     "sha256": "dd56347ebc5250d5f37149e11180096a9f5c81255190bdaca0647b004cfb1bc1"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0024_drr_NAHJ.tsv",
+     "sha256": "0e63ba05bfe791fe79007d335dba6a3e57f84cbfae145f1487313cd6687082cb"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0026_dhmm_JAHILI.tsv",
+     "sha256": "41696045b2d31e207604969470642f3636d0d70206abf991d3c021b6d9e81f76"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0026_dhmm_NAHJ.tsv",
+     "sha256": "c443d8df787bd57a1a6cd89f7b8882e3e57c4cacaf9fe6ed74afd986bdb0c511"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0029_smm_JAHILI.tsv",
+     "sha256": "6f4a6b8690cc479cfb8b60214db8af9d1d513bf2984aee24ea4196d9b494460e"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0029_smm_NAHJ.tsv",
+     "sha256": "199f10402ff4f6d767aafc9ff36745ae24e5a16ddb060283b25a5296e5513991"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0030_Hbl_JAHILI.tsv",
+     "sha256": "a3eb681f6ac997939d918b149434465b5aba99812d27e14625d515e77bc36c31"
+    },
+    {
+     "path": "work/B1/sheets/keys/KEY_0030_Hbl_NAHJ.tsv",
+     "sha256": "f024261443f636b9234e41d84bf035ad9b0b64dbd9eb90db1f0ed2c4989c0fd4"
+    },
+    {
+     "path": "work/axes_status.json",
+     "sha256": "e6ee67fe83db2c18589339ab2b56168f3318b0450b53373cedf0cf96ceb200d1"
+    },
+    {
+     "path": "work/gate_S2.json",
+     "sha256": "31bb9de01ce3545246897663122fed35a6505de401fda1117f47e0e3461aa264"
+    },
+    {
+     "path": "work/results.json",
+     "sha256": "5d7843106ed6ae8cb738b3133d9e03d05ff7a3e040195d930d947876b37d8b00"
+    }
+   ],
+   "received_utc": "2026-12-01T21:46Z",
+   "zip": "axis1_batch1_20261201.zip",
+   "zip_sha256": "e190b6d3cc56fc508df39dbaa508b148c5e717d4d3d580752d9d73dab69d3150"
+  }
+ ]
+}
