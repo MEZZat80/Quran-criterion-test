@@ -20,6 +20,8 @@ Repository: https://github.com/MEZZat80/Quran-criterion-test
 5. Execute Part A, then Axes 1 to 6 in order. After every batch, save `execution_state.json` and commit to your branch.
 6. Finish with the Stage 4 report and its SHA-256.
 
+Optional implementation aids are listed in `TOOLS.md`; they never change a registered test or gate.
+
 If you cannot push to GitHub from your environment, give the researcher a zip of `results/<name>/` after each axis. The maintainer commits it unchanged to your branch, with its hash.
 
 ## Sealed results while execution is running
