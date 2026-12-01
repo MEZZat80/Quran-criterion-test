@@ -1,0 +1,24 @@
+{
+  "executor": "chatgpt",
+  "protocol_version": "3.1",
+  "stage": 1,
+  "status": "STOPPED_DEPENDENCY_PREFLIGHT",
+  "shared_registration_sha256": "01c6608a5de4e86c2c46faa3e7dcde97c73e16ca6e0d741f62f44eff9f40e218",
+  "input_hash_gate_passed": true,
+  "analysis_started": false,
+  "completed_tests": [],
+  "stage4_complete": false,
+  "blocker": {
+    "rule": "preregistration_shared.json S2_unified_analyzer",
+    "required_package": "camel-tools==1.6.0",
+    "required_database": "calima-msa-r13",
+    "observed_package_present": false,
+    "database_status": "not checked because the required package is absent",
+    "reason": "First registered test A1 requires the unified analyzer for cross-corpus root extraction. No substitute is authorized.",
+    "resolution": "Provide a working environment containing CAMeL Tools 1.6.0 and calima-msa-r13, or supply installable package/database artifacts. Hash installed bytes and pass the registered root-accuracy audit before dependent comparisons."
+  },
+  "next_step": "Resume at dependency preflight, then original A1 in registered order; do not repeat Stage 0.",
+  "sealed_results": true,
+  "other_executor_results_read": false,
+  "updated_at_utc": "2026-12-01T21:59:30.274752+00:00"
+}
