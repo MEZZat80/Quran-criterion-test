@@ -57990,6 +57990,63 @@
    "received_utc": "2026-12-02T16:48Z",
    "zip": "notes_lessons_20261202.zip",
    "zip_sha256": "03574bee590b8683be34c0d83b38b8aa4babddd571af8ad84f005d96a753ce6d"
+  },
+  {
+   "label": "MD3_MD4_A4",
+   "received": "2026-12-02",
+   "zip_sha256": "4147a34b6f2a9e4ad04b93c41ccea9388096470c6dd9a25c3c54891face64caf",
+   "reported_sha256": "4147a34b6f2a9e4ad04b93c41ccea9388096470c6dd9a25c3c54891face64caf",
+   "match": true
+  },
+  {
+   "label": "axis1_batch11",
+   "received": "2026-12-02",
+   "zip_sha256": "004a32661aa11d4eab1ca655fb6cbd6e0a0f41509866f9b6ef2cc1ed66cde052",
+   "reported_sha256": "004a32661aa11d4eab1ca655fb6cbd6e0a0f41509866f9b6ef2cc1ed66cde052",
+   "match": true
+  },
+  {
+   "label": "axis2_MD4_fullverse_audit",
+   "received": "2026-12-02",
+   "zip_sha256": "a3e10aae71e4035db82d4a0c9a67f3b0cab7912b6ee0a138d1f1d1277e1eab96",
+   "reported_sha256": "a3e10aae71e4035db82d4a0c9a67f3b0cab7912b6ee0a138d1f1d1277e1eab96",
+   "match": true
+  },
+  {
+   "label": "axis1_batch12a",
+   "received": "2026-12-02",
+   "zip_sha256": "496ec0d9c6973645cedff2ea0b56bc3814217b412218556aeb4aee6b365ed1ca",
+   "reported_sha256": "496ec0d9c6973645cedff2ea0b56bc3814217b412218556aeb4aee6b365ed1ca",
+   "match": true
+  },
+  {
+   "label": "axis1_batch12b",
+   "received": "2026-12-02",
+   "zip_sha256": "cd352c79bc3426a4f986bb3581d06316a350b16bc5e36b9f9e7e69b33bc9e64c",
+   "reported_sha256": "cd352c79bc3426a4f986bb3581d06316a350b16bc5e36b9f9e7e69b33bc9e64c",
+   "match": true
+  },
+  {
+   "label": "axis1_batch12c",
+   "received": "2026-12-02",
+   "zip_sha256": "04c63f02a81e7b624651ed33b4604e248c144b0108fd27789d9bf2efa42140c2",
+   "reported_sha256": "04c63f02a81e7b624651ed33b4604e248c144b0108fd27789d9bf2efa42140c2",
+   "match": true
+  },
+  {
+   "label": "axis1_batch12d",
+   "received": "2026-12-02",
+   "zip_sha256": "df225514a15fa8a5bd7ba0b7d9555b0e2a5ec187fbd6cf310d686f57e0d6982d",
+   "reported_sha256": "df225514a15fa8a5bd7ba0b7d9555b0e2a5ec187fbd6cf310d686f57e0d6982d",
+   "match": true,
+   "note": "Executor reports ~3 minutes of coding for this batch (D35); flagged for second-coder audit."
+  },
+  {
+   "label": "axis1_S9a",
+   "received": "2026-12-02",
+   "zip_sha256": "f096fe62e1b20b8836603e4fa37ad3c83c9f98a9ab741e0c46d9baf49e040451",
+   "reported_sha256": "f096fe62e1b20b8836603e4fa37ad3c83c9f98a9ab741e0c46d9baf49e040451",
+   "match": true
   }
  ]
 }
