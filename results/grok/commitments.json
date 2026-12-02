@@ -56926,6 +56926,1070 @@
    "received_utc": "2026-12-02T16:36Z",
    "zip": "axis2_MD2_interim_20261202.zip",
    "zip_sha256": "3fcd81d1852d965d8192d9eba26a97af673944b5e50b26d82b22ee4f14134d5b"
+  },
+  {
+   "contains_key_files": false,
+   "executor_reported_sha256": "03574bee590b8683be34c0d83b38b8aa4babddd571af8ad84f005d96a753ce6d",
+   "file_count": 263,
+   "files": [
+    {
+     "path": "audit/B1_root_inventory.csv",
+     "sha256": "e9d684c7ffb7020a2622a21834e24ad12792ad130c228945bcad8892ab970467"
+    },
+    {
+     "path": "audit/B2_audit_found_stories.csv",
+     "sha256": "dbaec1ed4c7be3b7693de21c2fcaa8331e39044c900ba4e79c47ea969747ae37"
+    },
+    {
+     "path": "audit/B2_codebook.md",
+     "sha256": "70fa6b0d6dd2c51b739c342ba017bc7b8d9e9346418c6f8abe6b9196ecbf6390"
+    },
+    {
+     "path": "audit/B2_story_inventory.csv",
+     "sha256": "571c1bf39564eafc122f2bf59eab61c80d7bf2a2386c0b8eb3b26fb95224defc"
+    },
+    {
+     "path": "audit/B2_story_inventory_pre_audit.csv",
+     "sha256": "67a345a25f3e05e7267a0eac24591ce474b5aee159c5eb5c5838abe0ce1af815"
+    },
+    {
+     "path": "audit/B2_verse_audit_log.csv",
+     "sha256": "a7a3331595b7122c306df84500d3c101a26b6b39c525e288a04b1565694ee675"
+    },
+    {
+     "path": "audit/B4_codebook.md",
+     "sha256": "4d5edac0d433e8ed848530c2fe8d838f1a37104176e407646c8c0f08902d7cc8"
+    },
+    {
+     "path": "audit/B4_codebook.md.sha256",
+     "sha256": "457976befbe822b72133180d2e213f74483a372c816ae091454a6d13d51c5b2b"
+    },
+    {
+     "path": "audit/MD1_central_sense_and_axis1_priority.md",
+     "sha256": "762f01ec60ddf74c18ef33d673f5ef8e1a3853934a9fdee7af639263d07fee88"
+    },
+    {
+     "path": "audit/MD1_central_sense_and_axis1_priority.md.sha256",
+     "sha256": "9284d262e5db436272fbba02b8b11f0eb4d035eb3a4431df8ed8fc5109afed20"
+    },
+    {
+     "path": "audit/MD2_axis2_questions.md",
+     "sha256": "a18fef1ee8765e4a20bd1e0341ab592dd456bda088012673e39861779dcb8f15"
+    },
+    {
+     "path": "audit/MD2_axis2_questions.md.sha256",
+     "sha256": "7be9d0586796ba523e7a96a61764e89784b7ab05db2ac6e6c9a625e74f05e23a"
+    },
+    {
+     "path": "audit/annotation_codebook.md",
+     "sha256": "6ac08fe938b8d98ac76d526d76eb9e702af020291800769998e2f8aa558166f4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0004_Awl_JAHILI.tsv",
+     "sha256": "bca0bf51cb0f341e3b941c0e1fd0e30364c43c5a33b42163d26d47bbbcabf781"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0004_Awl_NAHJ.tsv",
+     "sha256": "0e0223e3ac9db2ce3ed69a4dc1be8d4d798030796cff72cf0c2bf45b275b6c34"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0006_rbb_JAHILI.tsv",
+     "sha256": "cf6871ca2ff5e931440b168776b0a88bf3edc7baaf79bd6bb1646d51801ba5c4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0006_rbb_NAHJ.tsv",
+     "sha256": "dbe5a02c18896934de7a9ebbfab8a3fe25bc8dd29623b9bce99aeb8792309df9"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0008_SbH_JAHILI.tsv",
+     "sha256": "6c9229ca5b580c26ee8d4be26f8605f81dc07866c2c96b9748f8aa7edf83aa63"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0008_SbH_NAHJ.tsv",
+     "sha256": "1ceaeef028e7709c6c614d5189d52cf37d61ae35c7a1a95d7d7be6d9ae066f0b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0010_nshr_JAHILI.tsv",
+     "sha256": "6ac0679a58e164f7caf7a754d29210a6f9d09d9791cf9ce9621f892eeb3a3437"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0010_nshr_NAHJ.tsv",
+     "sha256": "57a0d9c82039b50d83fd1783a638cf9458656fac8c45443dc55bdc77c928950c"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0014_wly_JAHILI.tsv",
+     "sha256": "b403af38f36309806d961ae0c538c5a5e29df36a6fdd073348d2599014ab37c4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0014_wly_NAHJ.tsv",
+     "sha256": "f48d69962e8011b695e7a8913263828d066ae9628ae58f2032bb846c0f0d0fe3"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0016_glw_JAHILI.tsv",
+     "sha256": "aec8f918e18cf45522758a5f1240b918a20591177065718b6ac7322120598dda"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0017_jwr_JAHILI.tsv",
+     "sha256": "37e2239d1d9be0fe5d2f5569cfcb23c36622c050262fd698d634d912e451007f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0017_jwr_NAHJ.tsv",
+     "sha256": "2b4c48d3bb88843293fd8dc6dec4a782635aff345f5d130516cb5f254cfe108c"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0020_kfl_JAHILI.tsv",
+     "sha256": "1f401be644fad21df4a3f419c7dac4d9942f0c4a1fc8b95967c9e098e08dc23e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0020_kfl_NAHJ.tsv",
+     "sha256": "acb3f21f7151b748763d968d2a1bb6ea3ba87dff6e359cc4f3ee67eb90f115af"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0024_drr_JAHILI.tsv",
+     "sha256": "aec118f378dc1d91cc14dc4196b9c1f9e3e72860005af8d73db1881f9fc5c546"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0024_drr_NAHJ.tsv",
+     "sha256": "b092d98406646db7ec7586ba9e698e3417cc3d8033c648869911d7f4a6f74720"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0026_dhmm_JAHILI.tsv",
+     "sha256": "7d9ecda473c61c00f294d1e3285ab29ad2ab7f7e92e72865ebe7715aa1a25495"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0026_dhmm_NAHJ.tsv",
+     "sha256": "ef3f059b4571d80898836e8c4326347345b7b9a31da5863b05519bbd151ce90f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0029_smm_JAHILI.tsv",
+     "sha256": "56c56c2b9b7fea66513e2594e499bd1e4a344ecc799bfd1a50eb7941f5b447ed"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0029_smm_NAHJ.tsv",
+     "sha256": "368f092e1e1a57643254593ef1b44a3210961e69fa688e34b50db09a7e31a432"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0030_Hbl_JAHILI.tsv",
+     "sha256": "08611c4c559aeaaaec586c3e903f3c4aa7e54faa13bebfaf4a40daeeef028150"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0030_Hbl_NAHJ.tsv",
+     "sha256": "31794ceddca3016845b5afd189c3c8d40bf406acc27f590bf3eaf71e7b03f608"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0031_Eyr_JAHILI.tsv",
+     "sha256": "7336460b141e6913b8087e74470db74473eeebac35a4b00274098a60b119def4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0031_Eyr_NAHJ.tsv",
+     "sha256": "8409f513e1b249a765c4445d1148769e8fb43beb060d76024f1a8f24bec9f21c"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0034_lHq_JAHILI.tsv",
+     "sha256": "d7ab1b0dda223f592d3476437c24c5b99aa6da2be09aed6ffedca98a59a5e917"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0034_lHq_NAHJ.tsv",
+     "sha256": "b7b8cd7c028247ef1da2f709a91d9ced328b3a09b2325f848f8d3d6f3b2cad4f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0037_nshA_JAHILI.tsv",
+     "sha256": "66255d58320ef39197eb1d0a7f02486f631b034b9501a5a4795c831980b1e8a1"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0037_nshA_NAHJ.tsv",
+     "sha256": "a76fd247f434086d960277eade8b9c8cbca0b2786f82fe91ef99632bca827df6"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0039_gny_JAHILI.tsv",
+     "sha256": "27815770afa2ea2f86fd4b80e122ef00568014b6c9ffbacd253e7c4805df0c20"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0039_gny_NAHJ.tsv",
+     "sha256": "0522e5801487c9a211b0aea56277a10dae42c573515620c3c9d7e8e35e2fef51"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0041_xwn_JAHILI.tsv",
+     "sha256": "312cfad00b455c32d9ffceef70edfbd8503210bd20f1d5da6a512e1519686e97"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0041_xwn_NAHJ.tsv",
+     "sha256": "cb97f785836bcdae2d23ba5190553f111605f2742f7fad4a58379321de2b8809"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0042_Axr_JAHILI.tsv",
+     "sha256": "06b17b11c215f3ae8e2ed914004779bfc3613932028ff7af2e20ebbfc5a177a5"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0042_Axr_NAHJ.tsv",
+     "sha256": "71d2b9143515670a76b8a8f37c1c89700bdd5c87f84db1680c9c2af6870ad947"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0045_Twf_JAHILI.tsv",
+     "sha256": "ec7831640057e8aa444aa2d8ce998f3ffddc763935774ffbcc702e6ebbb4a84d"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0045_Twf_NAHJ.tsv",
+     "sha256": "a8df26e75a7af26bf863bec50fbef0458d4c41c1df9bcfa035fca7c9fc4d3281"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0046_blg_JAHILI.tsv",
+     "sha256": "6101903f64023bee01b0f8df481ffda6bbdb44ec81c668749f8a94820c08f4c4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0046_blg_NAHJ.tsv",
+     "sha256": "4e1020aa15e9aeb3b8693c7fd67c123047cd5986b4a0f42d8a584b1201d1cd13"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0048_krh_JAHILI.tsv",
+     "sha256": "838e4d4c726dd044169be7d7e437ff48fac87a86351b454bce3ee85f800f9c6e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0048_krh_NAHJ.tsv",
+     "sha256": "e77859477604aae4199669e3f2e2b75c5bcd9fade802cc897ad01a945ffc069f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0049_shkr_JAHILI.tsv",
+     "sha256": "e87975c14e3b08af6f5ed41a3ea0af7638e0a4de2ee30290790a1cf43c0741f7"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0049_shkr_NAHJ.tsv",
+     "sha256": "d02eeacb8798f307f60ec31b4a28ed2516ef63a557c8251b81c4aeb9c5f7a749"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0050_wTr_JAHILI.tsv",
+     "sha256": "e806b1aae1ecd4aebe60f24ab85002f71f9485f692e624aeb9e91058d589584e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0051_wsE_JAHILI.tsv",
+     "sha256": "6fc802703bb92b66d4bad3f9d05b83eab6523f630c9e3fd532387fc0376117c1"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0051_wsE_NAHJ.tsv",
+     "sha256": "e45d47940847402880377c6eb14bfe01423cde4dd0e68d557541f002e3b63513"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0056_fsd_JAHILI.tsv",
+     "sha256": "47b98229902d69df00b75273ef7b0c83383608d7c0243c35824626f3abcb64ad"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0056_fsd_NAHJ.tsv",
+     "sha256": "c37158b644f4f52bfad1603c56880a6673d74d8cf137810806df17d3f9519d07"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0058_kvr_JAHILI.tsv",
+     "sha256": "e329a7dff1f81846468ac9f73dc601b41f691e366c859119bdbfdbff2200e9fc"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0058_kvr_NAHJ.tsv",
+     "sha256": "d58781767112915e069d0cd354ba172f8040884c8c46b9d90548c0f8289425a8"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0059_Emy_JAHILI.tsv",
+     "sha256": "d4f263b54ba2f51568d539f85c224117a03c1506a343889a6b8db80e61a408d0"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0059_Emy_NAHJ.tsv",
+     "sha256": "e1b7d5601453da5d7495e7fce4f95c4d1a219762e65c0276dd315f62076fccaf"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0060_ndw_JAHILI.tsv",
+     "sha256": "2c041c8c811fc6e9c35a940d92114708da77b6eea79dc727667dbff630c47b5e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0060_ndw_NAHJ.tsv",
+     "sha256": "19b2ddbd6e4ae4c6de91a19460b225f1e999ec7a53d74e5dfea923f883027c81"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0061_Eml_JAHILI.tsv",
+     "sha256": "0877809dc3a73dda3d6dfc34e37330431169480e0dfc661e25e540fd6546066e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0061_Eml_NAHJ.tsv",
+     "sha256": "14aadf6fd6fa913566a2fbf7236dfc2c47795d40e4781c759143e1fb7f67e58f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0062_lwH_JAHILI.tsv",
+     "sha256": "164e2f4f361885ba232366c82819b837b4103f5aa298d97e7b876db9feac0e64"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0066_jzy_JAHILI.tsv",
+     "sha256": "d2d74a293067a0539a3a0bd8cf397e38f1cdc5f03b050df862db1746c1741d5b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0066_jzy_NAHJ.tsv",
+     "sha256": "a5c81b0c3e4798f8d5f3062db3b47b8cf8fe320d44035edef70c7fae269bf4c5"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0067_fqr_JAHILI.tsv",
+     "sha256": "b8247619bd08c49b8953c57db51acac24adbeee7ada05e33b4de33e23031ac41"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0067_fqr_NAHJ.tsv",
+     "sha256": "d8223e9443d7f8fdc07f3e98e460611997645e346d84d388f124b5c148669781"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0068_Ayd_JAHILI.tsv",
+     "sha256": "4c73d5262ce62ce7ac8f3ba83dc83bbd3ae628a8436ec935bac3a9836b7a4976"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0068_Ayd_NAHJ.tsv",
+     "sha256": "c3a3c27eb742193974b723dff1ad82376db074770deacb30db112a75585235a2"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0069_jhl_JAHILI.tsv",
+     "sha256": "93600c381f7026f1669ea8ee2603822d407173a2b84df34c368cecbb8bab670a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0069_jhl_NAHJ.tsv",
+     "sha256": "65b0feba8aebdcb7e5897cff139eddff95a5f47c2c8bf826ed2f079f17f7b70a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0070_wEy_JAHILI.tsv",
+     "sha256": "1a7ea366889c27e736bc9fb73a2a45b8406afe74e2126ee61d30c6b2c909947e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0070_wEy_NAHJ.tsv",
+     "sha256": "6115e50c32cfaf9f7b0f44564f29ef1a62578492febe646d6d743268bcac09c8"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0073_glZ_NAHJ.tsv",
+     "sha256": "6f2d1ccba122e23b26e09e4fa5d11a832a4165e2f8ad77b73a07e5259e188486"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0077_qbD_JAHILI.tsv",
+     "sha256": "917aabc0b6e7d61cf3824cebc412b9bc2c4ea2150ab0202d0197c6364213bfe1"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0077_qbD_NAHJ.tsv",
+     "sha256": "ef9ac9a0976d5ca8dc5b1ab1d2dfa893d3abe7346c102c3a78c573d088fb8670"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0078_nbt_JAHILI.tsv",
+     "sha256": "abefa4faf9157a1063d63fd00e16e1fd2f23f811f3aef7e3cbb3eb878218689a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0078_nbt_NAHJ.tsv",
+     "sha256": "cea22ca36d7ac3b3664d336e097a8f9d91f27785923a2daaedf76c3496b3c461"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0079_nqdh_JAHILI.tsv",
+     "sha256": "7342c6282525a4614aa1d218f1aa6566d8640c8ce23b71f1359190e8c10acc42"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0081_Eyl_JAHILI.tsv",
+     "sha256": "ec18069d800de0ce18c9f728796f61f2fb5e77b12d2feb4e8a14b946aa8d8a02"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0081_Eyl_NAHJ.tsv",
+     "sha256": "df70104be02cf162fbc3bc5172504ca62ba69c67e9974c7b03c158dc13e2bb5f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0082_Emr_JAHILI.tsv",
+     "sha256": "d12963befa9e9aa06693421ba7353a4d5d3c369aec3f550d1d458ccbd62376e0"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0082_Emr_NAHJ.tsv",
+     "sha256": "6f67da3b489560b79f8bcd7e48089718607b366f0dccc285e21c0d1248451be1"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0084_bgy_JAHILI.tsv",
+     "sha256": "fced8c96111965d244eff1ab8a7522d3510f121336bc35f3eefddfb3fbc1de38"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0084_bgy_NAHJ.tsv",
+     "sha256": "4a137ff817ba6006b7bc3f6a4943c2b512da40b611d25949a07d066b063fc2c3"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0091_End_JAHILI.tsv",
+     "sha256": "c847715a0f7c01b16783281e1463eb144ebee2732b27b56081750d1009e44670"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0091_End_NAHJ.tsv",
+     "sha256": "3433f57f2b830cefeb5e5d349f1e5b78a11f2df2e713d87834ee1900c7d56deb"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0092_Aml_JAHILI.tsv",
+     "sha256": "16b06f157330406f79205f3a3642cf3f54b52b2177dd12823199221e24f3f8b4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0092_Aml_NAHJ.tsv",
+     "sha256": "31510ad56ccedbd5ed9f93b3914c560f853d640383bb1e079a801317bafbeb01"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0095_Hyn_JAHILI.tsv",
+     "sha256": "2bee3be72f464d5c19ab33d89267e9d77f0ad0b2cfd09282f9843cb44f296ebb"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0095_Hyn_NAHJ.tsv",
+     "sha256": "f14d9cdc66cbc29ee40cbfe97563d4676ca96c068918e73ccc0c30ee7d3225c8"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0096_qbl_JAHILI.tsv",
+     "sha256": "33ac61dfc9ad67f9e0ebe6c97db7934782b1f9a9a78a15c11eb05c5a5c5dbe4e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0096_qbl_NAHJ.tsv",
+     "sha256": "2c295380a0d33f0d016334133a98720655769dc2f58c6fedbe8bb26a3e84e302"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0097_dmw_JAHILI.tsv",
+     "sha256": "ce437fc4f667079f8a1eeda3d19b51a50ed0369ffa3f3fcf489b5889ca5c3963"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0097_dmw_NAHJ.tsv",
+     "sha256": "0779ff6b8e0d48806b3d85336ff0fbff6c7e1ca3d497e2bb4a350eebefc1876d"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0103_rwd_JAHILI.tsv",
+     "sha256": "335dc3e8df1ee1d9206af3796113db17f713870da8b238c11c2efd496f198320"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0103_rwd_NAHJ.tsv",
+     "sha256": "7271987644efc06660cc13d4ddd16a3e351be9ffaca70da0c96ddd8c47abef8f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0104_Ekf_JAHILI.tsv",
+     "sha256": "1c3d9399b08e8b5e8e8c3e7a375e5d5f22b02bac0f976d218b46979c7e62a96e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0106_xyb_JAHILI.tsv",
+     "sha256": "2c9ad0ad9165cce4b2ed9c3932f1399680da35d261a1e740f6d9007de8d3cc95"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0106_xyb_NAHJ.tsv",
+     "sha256": "4b383fc0a486c35badc295c618108c1ed1ebf2def5f37867d0273062ea0143d1"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0109_Eysh_JAHILI.tsv",
+     "sha256": "6cb1b7a2c86b478ef45e4cae07e2a4723c3bb19dc9c54a51e90e0786db327e93"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0109_Eysh_NAHJ.tsv",
+     "sha256": "1e1169532368f9bba1e95a914ac956642c35b13e4cb7e4a9735ece85869369f1"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0110_Sff_NAHJ.tsv",
+     "sha256": "3bc8391ba1bcac7a5d2cd722d07d06a3e99f47fb509f38665f7531cf39682cfd"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0111_HwT_JAHILI.tsv",
+     "sha256": "c3fbcb87c2a76d191e3e3db2c18b21d20bfa7e375ec26beafc58a6f1a9af059c"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0111_HwT_NAHJ.tsv",
+     "sha256": "4429046555ed11d59fa749692271fc2f27f6fa87d93586c9f5136356a6f07035"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0112_xwl_JAHILI.tsv",
+     "sha256": "70a23a55a7af053d8939126474b42da3b79c656722b455c136091fb3c21d4a1d"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0112_xwl_NAHJ.tsv",
+     "sha256": "f8c9c1e48cd5869321cf3399a0804d8dfe45ddcff1aeef2f5f25c7b6e4f5f2a1"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0113_shrk_JAHILI.tsv",
+     "sha256": "bd8acac398383ee9efd17bd786d3b54d043452b1004c1e4539490aecf294f0c9"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0113_shrk_NAHJ.tsv",
+     "sha256": "2693cfcfeb1bb62f780a6fa5623fb863ecef176a791af305a114a4c6dbc37f38"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0116_whn_JAHILI.tsv",
+     "sha256": "5853dfa0e730ba01e187fc32237cfcdb9932a0d116a2026276a0ba5dabd1408a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0116_whn_NAHJ.tsv",
+     "sha256": "ae2ae7382b7e410e5f63bc68fa77c1d56de9931004358f37491f8cfa89cebddf"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0117_lyn_JAHILI.tsv",
+     "sha256": "2559e2d630daa34e7eb9f9f3d8497712c767fe23a1140c5c302d043922b130fe"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0117_lyn_NAHJ.tsv",
+     "sha256": "248502471abb4b885aa14a104d51da077bf095443e57d9a2eb3615ebf8c288d6"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0118_Amm_JAHILI.tsv",
+     "sha256": "7cf2254d065e4a71aed86b1de5891b04623b8cc3cd0a30fd45dcbf547bc82ec4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0118_Amm_NAHJ.tsv",
+     "sha256": "668a187b952ed553cf39fa7a09efd650259b1763005e0c267c771aac2914d9c0"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0124_rdA_JAHILI.tsv",
+     "sha256": "f28875c7a408862544abe26f58720e86befeac6bf9157350aa78b49df8b213b9"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0124_rdA_NAHJ.tsv",
+     "sha256": "e6dc32a28bce35959dd55914e9434944e55f2b386f133f98461639b1ef7c6b12"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0125_Ewm_JAHILI.tsv",
+     "sha256": "2f101154a7fe746458df8de31fdc70d32f5c8701f427739542d197f742588ce8"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0125_Ewm_NAHJ.tsv",
+     "sha256": "a491e621a28c529790aaee8734b8b486dcf1a235d85cb7036136c246eaa5de4d"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0127_gyZ_JAHILI.tsv",
+     "sha256": "bd71c69a504e678dd01599fa16e20444e9d40886b1fd5ae983e5f72d7e225760"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0127_gyZ_NAHJ.tsv",
+     "sha256": "8e9be013532cfbf1dd8f5a6ac6642aeb5500d9e2d0d29f848a6b0f7ac2f04230"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0129_SHf_JAHILI.tsv",
+     "sha256": "c83a74e07a33111c7e8cde4d7914429a23a14f7e934631590c0e07db862a8583"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0130_Awb_JAHILI.tsv",
+     "sha256": "103e296238638559c6c4e3a250d140bf9072338434a7b67994104d672b5231bb"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0130_Awb_NAHJ.tsv",
+     "sha256": "ca4bbd0327fb07c2859dd4a75a52be98b2bdcebea719ea2f341654f2fe8ab3bc"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0135_dwm_JAHILI.tsv",
+     "sha256": "cc87b0bedbc490ee3f158dc3847f6d496579bd3bc5dbe021d05067a28ea4da9f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0135_dwm_NAHJ.tsv",
+     "sha256": "a8e61904c52435332edba58e9f05d277814f3c8b64931e7239ce013bf05313d2"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0138_blw_JAHILI.tsv",
+     "sha256": "00453b1ad90bd6161e25518f584611f2daf66991f7c87a5b61b8c957b015454f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0138_blw_NAHJ.tsv",
+     "sha256": "4e540ddb1438704edb5d7677b8abc7dbfba5883962671fb021350aa3b0cb65a7"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0139_sHb_JAHILI.tsv",
+     "sha256": "425180cb86765ff5f17336d5bf449d570e683bde0d8b7b6a8c4dd743360f5dfb"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0139_sHb_NAHJ.tsv",
+     "sha256": "5e508a62c7897cddf60a176f29af0d82cb6fe91b8180588c01caff49c7850e8a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0142_wvq_JAHILI.tsv",
+     "sha256": "4bdbac2e7c60e55c33b72087db1850f1b8e6f620f6bef840ff65593203fc99a4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0142_wvq_NAHJ.tsv",
+     "sha256": "d1d9d9f6fda6448428e1d072d6444c0116c187391c4660ce7d42374ada22fe83"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0143_fxr_JAHILI.tsv",
+     "sha256": "d4c6c26c57ac118b8ec14a49f5a8b1d0a559706e9da8f13261beda82e9600184"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0143_fxr_NAHJ.tsv",
+     "sha256": "55d5b32bd34faf1e632e7601daa1dc87d3882ab3d8907f02a67868878ae575b0"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0144_dfE_JAHILI.tsv",
+     "sha256": "452f659a097024c0dffb6952920d26b0049fd228597607562a56e937e0c11afa"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0144_dfE_NAHJ.tsv",
+     "sha256": "fd4d3456907728fcf5eabd564cb8a476b4e1c80953ac3d1fd4ae5554f0f25d40"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0145_gll_JAHILI.tsv",
+     "sha256": "f29829ed239984274b5b1df14ed94660132512b1cd20100db75ee08c24df8d4d"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0145_gll_NAHJ.tsv",
+     "sha256": "78aa4f024eceea3307573c233db0104a2968950cb3f4907393100ae020b4a376"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0146_jlw_JAHILI.tsv",
+     "sha256": "abd7ddaac9d7c9e6696dacfa31d929d41e2f764a0bf82d7052fd480980f1cb30"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0146_jlw_NAHJ.tsv",
+     "sha256": "3c341d11a2c241aa7c5db908e0811a5d37eb3e5c222b6cb34f97b64ff0fe02dd"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0150_xlf_JAHILI.tsv",
+     "sha256": "6ac1653a7d073280af502c86dca6f1bc8a350ecaa6062090abe1cd6f6a8eefac"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0150_xlf_NAHJ.tsv",
+     "sha256": "10b9fd9e7a7a86a46b824a6dec3a468db1d862a6279674d912eecf8f69ec9806"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0157_Add_JAHILI.tsv",
+     "sha256": "d6b547be86280ebec34fbbd0c08696a38e1755e5640b22de847dcca3b2a2aa4a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0157_Add_NAHJ.tsv",
+     "sha256": "0d455c5b54c5727e4681b52694974a2033f62d76d38606c961c291d21924cd23"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0159_bEd_JAHILI.tsv",
+     "sha256": "95e053cfaebf39010a61d62a039f9098b7b365b82d81ebf57c05023a4eba5029"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0159_bEd_NAHJ.tsv",
+     "sha256": "7f6dfdbfb8a194aceaa7a4aa4f3528570911e44a938ddca74d2cdde7a420a2cd"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0161_shhd_JAHILI.tsv",
+     "sha256": "107ff339ee25e147c9d8cf9c5c2396de1811f517dbce0fc814a01a3d6ba67a28"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0161_shhd_NAHJ.tsv",
+     "sha256": "c455dcabfbb98a67af9bdda35a2510ac313519c86c8e2d8ce764f0b462716c5d"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0165_Erj_JAHILI.tsv",
+     "sha256": "16090c3260d4915e18b0a779f80353767b522308141e391e1366519bc30a2bcd"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0165_Erj_NAHJ.tsv",
+     "sha256": "cb1f9501bd8c8c95b16e7e7373be74af10de867b656c27d830cdabe51d880288"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0170_gyb_JAHILI.tsv",
+     "sha256": "16a84611fe74c04e7b0818892b5c1f40b1f0fe16dda85119b0213870e0e9008b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0170_gyb_NAHJ.tsv",
+     "sha256": "8c024bb9573a67eebcfb6973d7e515c472c246e9641d41384be00773c9fc1181"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0174_myd_NAHJ.tsv",
+     "sha256": "bfb67b3eb641a843c414c61f180f353e08a57f68b14ca7c008da516f44420c62"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0175_fyD_JAHILI.tsv",
+     "sha256": "9faa27bd42010abc488e851ea7bfc19b350bef84fff7d2437752a4461c31853b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0175_fyD_NAHJ.tsv",
+     "sha256": "2595fc9fe10ce3f2d7e41484513c71d0991a42038328ca3e141d9624eaad9720"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0176_Ejb_JAHILI.tsv",
+     "sha256": "7d17af701973a3b22648b8b6291ff01357c4494fe079582b534c37f9166ab296"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0176_Ejb_NAHJ.tsv",
+     "sha256": "4e340f8b522b21972411445e37913c2e4d46539692ce0dc91106c8ad117aaf35"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0177_Zll_JAHILI.tsv",
+     "sha256": "d57072f8964094dd0f80ced538b2e82cda7ba052095ef483609c0198febe2ed5"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0177_Zll_NAHJ.tsv",
+     "sha256": "327f94b10ad9d5ebb67c22dd5dd7f3a3bbeca7e6e2d1c8d2b63cdd8bfe61c58a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0180_wqf_JAHILI.tsv",
+     "sha256": "3a13ae5170f763e8ea5cb4aa5b26ebd1bd00e9143d8305719afa97897e336e4b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0180_wqf_NAHJ.tsv",
+     "sha256": "cb6a18cc78bc7656627b905a1fe40cbbc9fbdcc9981c7a3404fe62ebf218f1fd"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0184_Eqd_JAHILI.tsv",
+     "sha256": "e13ead6f8c3cd9fa6ee11ddacfaf552f10a11ed0a0726ec69fb2b14a714da769"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0184_Eqd_NAHJ.tsv",
+     "sha256": "6667a1f5def1b0119965b2703610f360a9e7078bab128fdd26ca7f376e1574f9"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0188_rmy_JAHILI.tsv",
+     "sha256": "597f2da3725c84a677abae3296f6cbf58d1abcfba2e1bb82a7e07314c2886c8b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0188_rmy_NAHJ.tsv",
+     "sha256": "c09115be7c7a7938680258356431d4d8053bbfb351649bb356780eb7f081dd41"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0189_ldhdh_JAHILI.tsv",
+     "sha256": "1c984d266c360d7ea6191951749fb55dfc70c2283928bb87c40c6ff59e30fcd6"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0189_ldhdh_NAHJ.tsv",
+     "sha256": "c605ef02cbcbc2955c4fb1cd9614099a3ebe1b6924da7b5342e1d9b501cccb9b"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0191_DwA_JAHILI.tsv",
+     "sha256": "de4e4ff4b8b1a16e72ad81cf7e314c09c2bfdd98d3a0437d7fc8c7c894622caa"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0191_DwA_NAHJ.tsv",
+     "sha256": "443fb119b8f5ce63cdf86c45205f89511b2ddb79fc31be502943ecfe6d080470"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0192_EDD_JAHILI.tsv",
+     "sha256": "f3705f687d61823b3489b4e77c81362ee2ae4d89c17b20f2f529ffe27ea025aa"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0192_EDD_NAHJ.tsv",
+     "sha256": "f01a0686183cf48700372143d5e7f20ffd5ae8072d27b6d273de67c2f454bc51"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0196_rjw_JAHILI.tsv",
+     "sha256": "5f36978e6f92aa5194d994db97ea3e82ca7bc1a0b6f232b939543a524dff69fa"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0196_rjw_NAHJ.tsv",
+     "sha256": "8a56f8c9336c09f273267579ada6e8c8a864123cd43dcb675bfafbc3b7952931"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0197_wqE_JAHILI.tsv",
+     "sha256": "98f81e0e81d5c4fc71e93dd243b24df0a47eccce48e2b308bef34be107bb3cda"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0197_wqE_NAHJ.tsv",
+     "sha256": "9eece88c415fe9e29b7000b743167651d90917754cf74fb2ea2d9a4043a65046"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0200_fAy_JAHILI.tsv",
+     "sha256": "dde31637beb11b5a3399558c8c4e02c19d8dabfdbb6c19240aca0a79f8cc6bb9"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0200_fAy_NAHJ.tsv",
+     "sha256": "2d2779d74a1e9a15927b28ef80308569c1aa9aafa4839b3449ff7e714a68168f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0205_kwkb_JAHILI.tsv",
+     "sha256": "1c60874c71058f4a71da06b5f3dafe4c297f60896b4ac54b8905ce9047810bd0"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0207_bdw_JAHILI.tsv",
+     "sha256": "71b27bd685815fd8266f74a4abcc9abac98ec3f12a7359c4f968f177c885dbf9"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0207_bdw_NAHJ.tsv",
+     "sha256": "e91c5ba0e2c32921cc53b5e94b5d3568e9b62e57fceb70c3a9ecd1870be4008d"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0208_xSm_JAHILI.tsv",
+     "sha256": "28f53cf03057ae5fbe3b11c06ddb7dd18b5402463b714a68f9b6fb07416d908f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0208_xSm_NAHJ.tsv",
+     "sha256": "52eb7ffb54ddd9ec2f15383030231fbe516c59bbec1f98ae5ca7b48ca29a0148"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0209_xshE_NAHJ.tsv",
+     "sha256": "9184b2705f583cc5e196cb798ac3eabb33aaa91fcbb91ce9941b60080db8e312"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0210_gwy_JAHILI.tsv",
+     "sha256": "ecc4ce6ae33c6f5a3121b08a52e1c6b73228672428a4949522fcf4af6105a2b6"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0210_gwy_NAHJ.tsv",
+     "sha256": "a1e305eddb5d21a7e4290e2be9d6843c00811c3b3f240c9144a8cb87c426de40"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0216_srq_JAHILI.tsv",
+     "sha256": "d9a0123e29af7e17b587b52348dfed61e3c003f4e6890744c51c9b40657c6fc7"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0217_bAs_JAHILI.tsv",
+     "sha256": "a9b51f1fae499dea520dd652897f3331a644117e0cd7531d85c46bfe978ac7a3"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0217_bAs_NAHJ.tsv",
+     "sha256": "a33a36990f16ca1d55b8346cb7f1d3d2e8fa7dad21bf0f2eb8e24117962299a5"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0218_xwr_JAHILI.tsv",
+     "sha256": "c238a9c8a01f6d16393850fc10f9cf372efdf5ac07c04cad7fa01bee23fdaaca"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0218_xwr_NAHJ.tsv",
+     "sha256": "f0bbe6e1c1db0c70670ccb41a2ae4773df3dde8a8a9a9353acd181bae9a6cd9f"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0221_Sdd_JAHILI.tsv",
+     "sha256": "8a4c7946ed108da6db3e95507b5b057be26bd4d92303f6c8370daab03374bd78"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0221_Sdd_NAHJ.tsv",
+     "sha256": "b28f08f41767eef2af19b0621ecf7fe31f357ccfc14a8fcc6a1426ffa7ad5afa"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0222_vwy_JAHILI.tsv",
+     "sha256": "09ae65e625fa9372a3e28b777397705e8714c61786082f0afc2f22a57d5d516e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0223_dll_JAHILI.tsv",
+     "sha256": "aead575b3bdae487415232f700820d59b4443bdf4a6e5f1dcd82bcacf2866f13"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0223_dll_NAHJ.tsv",
+     "sha256": "1374ad6bba39af24d726fe8c54a74189b122f81fc588ae1a81a100c65888c8b4"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0225_rAy_JAHILI.tsv",
+     "sha256": "bf148a04ffca101364726662b3ae0436d4697a2048f1182854762fb159a4fb68"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0225_rAy_NAHJ.tsv",
+     "sha256": "91a51afb629f89ffd4fd23abe7eb404d7e14d03298e432f2c6c1499646516074"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0226_wHy_JAHILI.tsv",
+     "sha256": "7126d3b30d6a5b3899439ee12d70ad2dcce00324733063168b4917caec6745db"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0226_wHy_NAHJ.tsv",
+     "sha256": "a6a328aed64df4cbdc96338a9f23c5c5c866053a1ab84daf0bf190f22491739a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0227_jHd_JAHILI.tsv",
+     "sha256": "f98fc09d830a526334f79cfcadba684c518f2666bbf398b8e5d339efacb6a5f8"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0227_jHd_NAHJ.tsv",
+     "sha256": "b779f7c6f9ca98581deb18fcba35f43779d191e8b7ba36970fc0ce2ea5c9a09a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0228_Alf_JAHILI.tsv",
+     "sha256": "281bb7c04798381cd6fdc519c7ea5fe8072e51d28de22a298974f81a8caad584"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0228_Alf_NAHJ.tsv",
+     "sha256": "0f815898a1b3eea8e20623968092677baecedca55d21571d030b7658fd218d83"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0230_Elm_JAHILI.tsv",
+     "sha256": "45e5388c532654a9b9dfe7a8c3763fb66ceb52fc1654a7abec6961dbca565d1a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0230_Elm_NAHJ.tsv",
+     "sha256": "2c66740b121952df86482303b28aea0c6891db2cebeb410fdf7317d369f8c305"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0231_wlj_JAHILI.tsv",
+     "sha256": "f12d118012fef87c2876538435d522a65eb8396a3d7bd9602409022f119cf265"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0231_wlj_NAHJ.tsv",
+     "sha256": "2ab5a7bd1d5fdd761010a367ca4313ae26318672acb8189c1488f12b56035ac7"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0232_sqT_JAHILI.tsv",
+     "sha256": "67b5b15b1263fd73d7d313546a48c65082d00605774481392651dc2b6a33742a"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0232_sqT_NAHJ.tsv",
+     "sha256": "ba9a7619636cdced66bfd3414094ac87d6438beffccb41034a0301daad1886ed"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0233_Hmd_JAHILI.tsv",
+     "sha256": "fb083cb7e0f404093e5192d02a8284684724b37a2cc0a1581333c95be6175686"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0233_Hmd_NAHJ.tsv",
+     "sha256": "a84f0a534303c6d6292fc5861ccd8b8e602675c394e9dfcc5aa77ab02bbc1fe3"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0234_Arb_JAHILI.tsv",
+     "sha256": "2ba843fe8f2ac901d38718b4aa54d2bc9e0d9d8bf930bb29cd971d239dbbf2a6"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0243_sfl_JAHILI.tsv",
+     "sha256": "1af51ae59ba9ecd17fdc2d18532e034be8a8e0dc49867ff8f97a8086c15b13af"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0243_sfl_NAHJ.tsv",
+     "sha256": "d0a92c3d3df96a6eb52fcddf82935573493fbd427ecbc1d7c88c8e415db4b893"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0248_Drr_JAHILI.tsv",
+     "sha256": "e3fc3c09d5357132e73dfeb608ff09f7a284a0f300b3b19e31e6d648268c4e8e"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0248_Drr_NAHJ.tsv",
+     "sha256": "6a2b089eabf2571b71e4faebae28edd05ca2e0b570b96a51331a944c94ca8c27"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0250_wzr_JAHILI.tsv",
+     "sha256": "2c7f5bd221427f0a3220778d59e599482c51814f27a308121d338baf934e8850"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/BLIND_0250_wzr_NAHJ.tsv",
+     "sha256": "7943561ef6546ccb01dc0fc5dca352915c31c0a40f4bfa932108e25d12d8b792"
+    },
+    {
+     "path": "audit/annotations/B1_blind_for_coder2/README.md",
+     "sha256": "b1f2730f03095bbe3417575cfb8a4b21d48bd7151a9ee5794ebb7e9a45a3ea43"
+    },
+    {
+     "path": "audit/annotations/B1_descriptive_QAC_only.csv",
+     "sha256": "74f6db5eef4ccaacfe5381c94bb67ab548d81e0a129a009bb3ed8791029510ff"
+    },
+    {
+     "path": "audit/annotations/B1c_coder1.csv",
+     "sha256": "b8055aee0d830ee544978390f2306948b0bd4a3d72f4488228e8814f36976276"
+    },
+    {
+     "path": "audit/annotations/B2_blind_for_coder2.csv",
+     "sha256": "64a314b48551d99489b9560c96ec5ce50598209a9b8b9043c6065832e8f4b18e"
+    },
+    {
+     "path": "audit/annotations/B2_differences_coder1.csv",
+     "sha256": "1c0a0cbfa36dcdb89159580366a7551c2af96ddedacad9a712156a533b0445b8"
+    },
+    {
+     "path": "audit/annotations/B2_retellings_coder1.csv",
+     "sha256": "039832f8adfe6b1ba8d1bc64f530cf00a3f41237e2f9302066c336045a83fdb8"
+    },
+    {
+     "path": "audit/annotations/B3a_blind_for_coder2.csv",
+     "sha256": "3a87cb651c7e5fed550bda26c39da0d57774cbf1c6c01b010e0ca13d0b1cb6fe"
+    },
+    {
+     "path": "audit/annotations/B3a_coder1.csv",
+     "sha256": "7789583f6bd30abcf0b74c7cce39061071938031b42aec2e647a3d2686703e54"
+    },
+    {
+     "path": "audit/annotations/B3b_blind_for_coder2.csv",
+     "sha256": "600e5d488d250d5e84ae896fc7f764f08986e4f194c7f381360927d298c7f6c3"
+    },
+    {
+     "path": "audit/annotations/B3b_coder1.csv",
+     "sha256": "479d3adb73bc78e89ef0c3c23ad79d46794bf4f9a68a66abb1c7e70cb0815099"
+    },
+    {
+     "path": "audit/annotations/B4_blind_for_coder2.csv",
+     "sha256": "c189b776dcbf423027f216d96987a9bf6abb66cfce89785b30f094eedda94216"
+    },
+    {
+     "path": "audit/annotations/B4_coder1.csv",
+     "sha256": "1fa07fc290e85c69dbb30042aebb03c1693545be0a2e2b9193d121553d2116ab"
+    },
+    {
+     "path": "audit/annotations/S2_root_audit_tokens.csv",
+     "sha256": "253139c56d6e43f6c386bca2626038c8ab555a1448e9303a259b7e848c49c38b"
+    },
+    {
+     "path": "audit/annotations/S3_hadith_extraction_audit_BLIND.csv",
+     "sha256": "45f13d7d4d61e9856daaf52e2c4d34882856c4842d97296ef53344288b77fdfc"
+    },
+    {
+     "path": "audit/annotations/S3_hadith_extraction_audit_coder1.csv",
+     "sha256": "742b6f0d24dc9451ca91d48aed1c6be2f053006ca6ee57f50f4236451910e41a"
+    },
+    {
+     "path": "audit/annotations_blind.csv",
+     "sha256": "d1bffc75363bd656e5df56d9db2ef8e6158e068c64745e7df061fa6de6df9954"
+    },
+    {
+     "path": "audit/annotations_raw.csv",
+     "sha256": "3db0f45999facce2782fe033af1d99098497750dd3f6fc60f5f51b246cbc2c9c"
+    },
+    {
+     "path": "audit/base_preregistration_chatgpt_v1_AS_RECEIVED.json",
+     "sha256": "f173036cbf0c1f3a2446e2e1692db2c1ffbec4f2dc4d377a18e1ba6a955120a6"
+    },
+    {
+     "path": "audit/corpus_hash_verification.csv",
+     "sha256": "9ee5e4e57d69600535adbef574d288874b6b1569af19947663aa42ac0e66622e"
+    },
+    {
+     "path": "audit/corpus_manifest.csv",
+     "sha256": "cf744c13a6f35a26237ed17565b6d144cb4f03307fd88f0f962c0d354d9dc1d6"
+    },
+    {
+     "path": "audit/coverage_report.csv",
+     "sha256": "ae53673a319a2ca6570066d33065875b3b96c64fafb847ff6fedb5ff2424fab2"
+    },
+    {
+     "path": "audit/deviations.md",
+     "sha256": "a30b02402849bb9738857744896393fcfc99af392d44dafa1864fa7ec4a30a6b"
+    },
+    {
+     "path": "audit/exclusions.csv",
+     "sha256": "f75bf11946a00c39b5978e95f027b2236cd79c30746558748acce1e5f2cd1df3"
+    },
+    {
+     "path": "audit/execution_state.json",
+     "sha256": "00c98c142b0229dcca01056940aa7939d2ab72d143be452285ee29005d9d10aa"
+    },
+    {
+     "path": "audit/exploratory_notes.md",
+     "sha256": "ccca43d45c3e161d546001130a687fe0f929be239434709e6014f2705af9d1f4"
+    },
+    {
+     "path": "audit/lessons_for_next_phase.md",
+     "sha256": "ab5d07ae14897f46630fd696e4ddca1487214309616e01caded6f329c0834cc9"
+    },
+    {
+     "path": "audit/normalization_log.csv",
+     "sha256": "829e5dc7e89ad5c0b9b372ba5f30aa666aa864b69fa58df3d906bc484a0f5adb"
+    },
+    {
+     "path": "audit/preregistration_shared.json",
+     "sha256": "01c6608a5de4e86c2c46faa3e7dcde97c73e16ca6e0d741f62f44eff9f40e218"
+    },
+    {
+     "path": "audit/preregistration_shared.sha256",
+     "sha256": "25b8fdc48b295f7ae71f8fefa2a4165b2627ead1dc79728993f853e7dab9747c"
+    },
+    {
+     "path": "audit/requirements.txt",
+     "sha256": "06960830ccfc7decf23c1d2f233f1be463d24a08b5ee95dfd320e3f41aebcea5"
+    },
+    {
+     "path": "audit/statistical_results.csv",
+     "sha256": "7880b789a9c019d59a4a4f97a65ee345b0f624f1df247363beb0d9262bdd7c00"
+    },
+    {
+     "path": "audit/statistical_results_axis1.csv",
+     "sha256": "bbf26db89f254d7ccd17a1864ae620f72df8e76c61db7274ffb01e7ba4dad9c1"
+    },
+    {
+     "path": "audit/statistical_results_axis2.csv",
+     "sha256": "37959cff0919e4f633303f174a648ff8e2120d309495f452cff9cff094844b79"
+    },
+    {
+     "path": "audit/statistical_results_axis3.csv",
+     "sha256": "eb1695c638353323dffd5dee14da999830ed8e80694ac50f2cbc1049cb762ecb"
+    },
+    {
+     "path": "audit/statistical_results_axis4.csv",
+     "sha256": "5633570e9de965a67fa50e92284a2d2096bdb6d50c59c67aa669dd4335dd38bd"
+    },
+    {
+     "path": "audit/statistical_results_axis5.csv",
+     "sha256": "2ed9dfbe80e64ffd2a9aff13040fffecf754e0127dc600c49ac95daa9dccbfcc"
+    },
+    {
+     "path": "audit/statistical_results_axis6.csv",
+     "sha256": "194c32445dd79d579764005d9c8d8f666e23b22d9f7b56dc15983080eb88ede2"
+    },
+    {
+     "path": "audit/verdicts_partA.csv",
+     "sha256": "f2959bf1a393046b59caffa5ebb72b63d8a87e831a084e8782ed30f964ed6fe9"
+    }
+   ],
+   "matches": true,
+   "note": "Exploratory lessons file; maintainer reads it only after all executors' Stage 4 reports are committed.",
+   "received_utc": "2026-12-02T16:48Z",
+   "zip": "notes_lessons_20261202.zip",
+   "zip_sha256": "03574bee590b8683be34c0d83b38b8aa4babddd571af8ad84f005d96a753ce6d"
   }
  ]
 }
