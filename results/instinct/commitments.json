@@ -79,6 +79,25 @@
     "batch6_b2_block2/exceptions_staged.json": "25d6955de04615dda4f445b7e8707d1675f057b906c6bd005be13f11738baca6"
    },
    "note": "B2 block 2 (ranks 11-20): 7 entities, 7 families frozen; Yusuf/Yaqub single-surah group. Deviation: exception-code file not hashed before pair coding."
+  },
+  {
+   "label": "batch7_B2_block3",
+   "received": "2026-12-02",
+   "zip_sha256": "ec6eb95110c9ecd78e8a607220764b3963d288fea2b31c81e7b8933bdd97ec0d",
+   "reported_sha256": "ec6eb95110c9ecd78e8a607220764b3963d288fea2b31c81e7b8933bdd97ec0d",
+   "match": true,
+   "files": {
+    "batch7_b2_block3/exceptions_frozen.json": "3c20eb1153d095f531aee5c0ecfe1fcec38ad5af6c9ebedf6b40c495390878e9",
+    "batch7_b2_block3/pairs_b3.py": "1637383cf12d51572fe7320e9269e5b6ef26d721dd39342f619af89c7d0ecf32",
+    "batch7_b2_block3/notes_block3.md": "2eac4c270f929342bed646539a1a3e82fe782d0cd279e0afc00db009d7b4bd95",
+    "batch7_b2_block3/block3_families_frozen.json": "4252a5ef2497eccedba5f8e7167b24e6b1ced173798abb64d931565fa64987b5",
+    "batch7_b2_block3/B2_block3_pairs_coder1.csv": "13453d1b4aa4b780fb666a337b3ae47cac36857ebc17ac85af658850387bbab7",
+    "batch7_b2_block3/dimensions_frozen.json": "9a03397aad2b201cbbc10be42245d52c886b76faee8caf05902301e654efa31e",
+    "batch7_b2_block3/dims_b3.py": "c883e93fc78b30b46cf2cc00a04083ca3308536dfa8015a75ad96d4369008f2d",
+    "batch7_b2_block3/coverage.json": "11fd42ab191497b84a276643353440807e95f4e9a7d903d8e2eafe17e580091b",
+    "batch7_b2_block3/B2_block3_propositions_coder1.csv": "c873a269c18ecfecca497ab4e7caf58e7fa204ef7f3ced89b6df5367a2de66c8"
+   },
+   "note": "B2 block 3 (ranks 21-30): 6 entities, 3 families coded; families, dimensions, hashed exceptions, then coding; no deviation reported."
   }
  ]
 }
