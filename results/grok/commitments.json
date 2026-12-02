@@ -54738,7 +54738,8 @@
      "sha256": "595402cb2aad6a54d7918e6149dd545384137748fe409a5247f4100cd7c39e77"
     }
    ],
-   "matches": false,
+   "matches": null,
+   "mismatch_note": "Reported string has 63 hex characters (one 'a' missing after position 16); every other character equals the received file's hash. Likely a copy error in the relayed message. Pending confirmation from the executor's own .sha256 file.",
    "received_utc": "2026-12-02T16:35Z",
    "zip": "axis1_batch10_20261202.zip",
    "zip_sha256": "c4f926a1b71a7cbca9df61c43bafd43c8c65f9e382ce55c65bb113ceca1352d2"
