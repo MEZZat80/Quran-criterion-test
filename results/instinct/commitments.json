@@ -41,6 +41,25 @@
     "results/batch2/A4_lam_check.md": "eaf1c7c75923c4c8a3e304866a9c15f27b54bc61f0d462927745d2bf14330ba3"
    },
    "note": "A4 lam check (MD3), B2 entity list in MD4 order (59 entities). No B2 result."
+  },
+  {
+   "label": "batch5_B2_block1",
+   "received": "2026-12-02",
+   "zip_sha256": "4b47ce6553a2ee8f952fd8a66a9aa9ab31f69ab3fa54d6624a44880aca51693f",
+   "reported_sha256": "4b47ce6553a2ee8f952fd8a66a9aa9ab31f69ab3fa54d6624a44880aca51693f",
+   "match": true,
+   "files": {
+    "batch5_b2_block1/B2_block1_propositions_coder1.csv": "3cd0a485701851f3bba159889878da9bb739469da11364ad6b0d9e23e07d93d8",
+    "batch5_b2_block1/code_b1.py": "954cbe03e6143dc96ac87a9ee02d932c65b87895f37e0b37353cd8efecf1e53f",
+    "batch5_b2_block1/B2_block1_pairs_coder1.csv": "6ae401a2636e3c678f85b91791c6c2f3162e1e0e1b665df96bec17e0314ee5fd",
+    "batch5_b2_block1/deviations_block1.md": "47729ed10f7223c9b361ba4d2bfcdddfa24c518d4ac0d1d644dee3a363447aab",
+    "batch5_b2_block1/coverage.json": "081560e814b5ff53ea430fdd5e5361b0c5fffceee549d6c3381a67b7d8e7b3d2",
+    "batch5_b2_block1/block1_families_frozen.json": "40346e6c371f7822a126fd63f26c830f12a72bbb66b52b996471fa4ff7a492af",
+    "B2_entity_inclusion_rule_all59.csv": "bef93a44ba3b8ec82b924132868101c9496aedaaa3336cad62b4f4babbba1d2d",
+    "B2_entity_inclusion_rule_all59.md": "be3bca8468550d6d5d4a723af2d0e4147780ca917c2b72b5a68dc6cd5aaf564f",
+    "A4_matrix_size_estimate.json": "659533386b7d9623a56ca9fa8a494b5465788806df51fb9384bc7856fab1d553"
+   },
+   "note": "B2 block 1 (MD8, ranks 1-10): 8 entities, 9 families frozen before coding; exclusion rule applied to all 59. Quran side only; control side and coder 2 pending."
   }
  ]
 }
