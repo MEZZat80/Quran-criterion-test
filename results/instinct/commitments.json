@@ -60,6 +60,25 @@
     "A4_matrix_size_estimate.json": "659533386b7d9623a56ca9fa8a494b5465788806df51fb9384bc7856fab1d553"
    },
    "note": "B2 block 1 (MD8, ranks 1-10): 8 entities, 9 families frozen before coding; exclusion rule applied to all 59. Quran side only; control side and coder 2 pending."
+  },
+  {
+   "label": "batch6_B2_block2",
+   "received": "2026-12-02",
+   "zip_sha256": "43cf47fd15fea87b26945c9b8e0e3a27b3129775e98d72d68ab26ab339127e0d",
+   "reported_sha256": "43cf47fd15fea87b26945c9b8e0e3a27b3129775e98d72d68ab26ab339127e0d",
+   "match": true,
+   "files": {
+    "batch6_b2_block2/B2_block2_propositions_coder1.csv": "bf0c6fc3e0085f8db8839dcd22eceefd5475805e4eea67ad31794fa4ff97a8f3",
+    "batch6_b2_block2/block2_families_frozen.json": "3e93fb2a38f49b25b0bcfce8948460915d2b2b7d5a237a19f33b373b9fdd9a7f",
+    "batch6_b2_block2/dims_b2.py": "8c1c1e1b9d0fa2479479f9e1d710f6135c808dd8738e87ee8835139aca9749bd",
+    "batch6_b2_block2/deviations_block2.md": "74ddcebd5d389dc23792e60174af3fbfeea76c434a0f8a14e8de68ca8fbe00b8",
+    "batch6_b2_block2/pairs_b2.py": "b24e624c4bac7052dfe949f35f6f2070a06da9cc06c8bacd9bb6d4425b565852",
+    "batch6_b2_block2/dimensions_frozen.json": "1af548f025fe49ff91321a42a6abad7f8b95e2193312e9b93ea5b8d584801b85",
+    "batch6_b2_block2/B2_block2_pairs_coder1.csv": "0af3e4ec085d34fece38048eff4badcaf6abe8ae37b2d33a005036a72ece7610",
+    "batch6_b2_block2/coverage.json": "2e369191f39ed91c3ca45b0d71e7b0d70d6b55b5152ecbc2248a93454392d678",
+    "batch6_b2_block2/exceptions_staged.json": "25d6955de04615dda4f445b7e8707d1675f057b906c6bd005be13f11738baca6"
+   },
+   "note": "B2 block 2 (ranks 11-20): 7 entities, 7 families frozen; Yusuf/Yaqub single-surah group. Deviation: exception-code file not hashed before pair coding."
   }
  ]
 }
