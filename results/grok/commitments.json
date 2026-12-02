@@ -58047,6 +58047,36 @@
    "zip_sha256": "f096fe62e1b20b8836603e4fa37ad3c83c9f98a9ab741e0c46d9baf49e040451",
    "reported_sha256": "f096fe62e1b20b8836603e4fa37ad3c83c9f98a9ab741e0c46d9baf49e040451",
    "match": true
+  },
+  {
+   "label": "S9_blind_pack",
+   "received": "2026-12-02",
+   "zip_sha256": "43db3eb32dd2d6dc912fd1b5440d67f9a674a1049b4eb136aaa2dfc0c747c629",
+   "reported_sha256": "43db3eb32dd2d6dc912fd1b5440d67f9a674a1049b4eb136aaa2dfc0c747c629",
+   "match": true,
+   "note": "Blind pack for the new S9 session: 239 sheets, 128 roots (ranks 1-290), 26132 lines; checked: id/context only, no keys or code."
+  },
+  {
+   "label": "axis1_batch13a",
+   "received": "2026-12-02",
+   "zip_sha256": "e4c7627b39f6e4628450d09fcc023b4e073fc0bb79ebf44c8054e31403702306",
+   "reported_sha256": "e4c7627b39f6e4628450d09fcc023b4e073fc0bb79ebf44c8054e31403702306",
+   "match": true
+  },
+  {
+   "label": "axis1_batch13b",
+   "received": "2026-12-02",
+   "zip_sha256": "af3576cea4afcd85d4173060bc8150715bd5f6c75264e6979f377a42c43f9cb8",
+   "reported_sha256": "af3576cea4afcd85d4173060bc8150715bd5f6c75264e6979f377a42c43f9cb8",
+   "match": true,
+   "note": "Root نفس; flagged for full coder-2 review."
+  },
+  {
+   "label": "axis1_batch13c",
+   "received": "2026-12-02",
+   "zip_sha256": "a5057b74d5436e891ae20fc0cae2fd4b6e85a590547cb17369b950510558da7c",
+   "reported_sha256": "a5057b74d5436e891ae20fc0cae2fd4b6e85a590547cb17369b950510558da7c",
+   "match": true
   }
  ]
 }
