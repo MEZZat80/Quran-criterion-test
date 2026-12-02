@@ -1,0 +1,733 @@
+{
+ "executor": "claude-2 (self-name in files: claude-exec)",
+ "final_stage4_report": {
+  "file": "claude-exec/stage4_report.md",
+  "sha256": "634ed9b39d1350b48ce0bd97781ca2883191ec3e999949be7ee3c74d66dea72a",
+  "zip": "results_claude-exec_final.zip"
+ },
+ "note": "Commitments only. Contents stay sealed until every executor's final Stage 4 report and its SHA-256 are committed (R5).",
+ "registration_sha256_in_submission": "01c6608a5de4e86c2c46faa3e7dcde97c73e16ca6e0d741f62f44eff9f40e218 (matches)",
+ "sealed": true,
+ "submissions": [
+  {
+   "file_count": 74,
+   "files": [
+    {
+     "path": "claude-exec/A1_result.json",
+     "sha256": "b040894c57e4b49137e414a0de3c60112c9bd32abb74f306b0d49829f1472955"
+    },
+    {
+     "path": "claude-exec/A2_result.json",
+     "sha256": "06073eb823a78ce9a0d4daebfbdd536c3f120f95e54012656427c7d06fa3adc6"
+    },
+    {
+     "path": "claude-exec/A4_result.json",
+     "sha256": "540da3d19e3087631a63bc3df79df0a23345c07730079d5fa51bd2c21fd47025"
+    },
+    {
+     "path": "claude-exec/A5_result.json",
+     "sha256": "01ffa91d4bd6ba140c43125ed594b681f1fdd336189bf7a4d4b94ccc573440f6"
+    },
+    {
+     "path": "claude-exec/B1c_census.csv",
+     "sha256": "4d6e54c72f527abde4db7d1f876e0f5df825726c1bac9b1f2113d75fc1822f94"
+    },
+    {
+     "path": "claude-exec/B1c_result.json",
+     "sha256": "0790fce02cf067b8d9b467e2e15295f7717e19f9ee5a2d84c85a51a2837935a5"
+    },
+    {
+     "path": "claude-exec/B2_mentions.csv",
+     "sha256": "921a796a2be546e41970ea4664dc8d86fcd7b032d320fd95bc9a609711fc9679"
+    },
+    {
+     "path": "claude-exec/B2_pairs.csv",
+     "sha256": "3ded80ac917b5333fc3f3583e4ad6d7cdd7a5134b855651362a50baa23ac24ea"
+    },
+    {
+     "path": "claude-exec/B2_passages.csv",
+     "sha256": "fde4957a7f6c97b5ea8ee9c6bf3130aaea12bc1140526622d647f732ca70400c"
+    },
+    {
+     "path": "claude-exec/B2_result.json",
+     "sha256": "31bb5eb9f4f1b7320a11f60736d1549aa8c1587d9ce2c652ba119bc78a18e87d"
+    },
+    {
+     "path": "claude-exec/COMMITMENTS.txt",
+     "sha256": "26347a15fd272060392ccb17a70b66816466954f8d10245715e29a7328119109"
+    },
+    {
+     "path": "claude-exec/README.md",
+     "sha256": "76d11c49aab10eae6bdf811429705089bb3accde16b7ba0a81ed44a34d40c6e3"
+    },
+    {
+     "path": "claude-exec/S2_gate_result.json",
+     "sha256": "e2d090fb7aaaebd1cb9c8452312158bcc7063a747d7f304d0a4f45e29d6eca57"
+    },
+    {
+     "path": "claude-exec/S2_gate_tokens.csv",
+     "sha256": "5706344d66a48e29f91643dfe7bd8ca56b2ccb36334be5ddb60624201069cfce"
+    },
+    {
+     "path": "claude-exec/a4_frozen.csv",
+     "sha256": "c3b23ccbe71b0319d44d0fe47e98b3f480fe4169b3a402d1f29c388cc071c4f5"
+    },
+    {
+     "path": "claude-exec/annotation_codebook.md",
+     "sha256": "970539aa3c26651105ad9c908c954867f7adbdab1ea740491798b43fd95c8fe5"
+    },
+    {
+     "path": "claude-exec/annotations_blind.csv",
+     "sha256": "431e821ab6cdc2e10661c0e3d3d48cd2ad2d68a407be90970905d0a7a9e01fe6"
+    },
+    {
+     "path": "claude-exec/annotations_blind_key.csv",
+     "sha256": "10dd475699ae6b76e3473fe0438c0f4134fc3727623dd8662539fda37f312b9b"
+    },
+    {
+     "path": "claude-exec/annotations_raw.csv",
+     "sha256": "d0fb0194f4a359ec300b9a426377fd13387abeb976b003ac0c581952f8ffee27"
+    },
+    {
+     "path": "claude-exec/axis1_declaration.md",
+     "sha256": "e7914fd9e7258fc39cdb44d00621284786ea90f38c6c1808fab6ef027a5dab4a"
+    },
+    {
+     "path": "claude-exec/axis1_quran_inventory_summary.json",
+     "sha256": "ef4e5911be197c793a7c947e1e2260a1d36747d4bf1f5925892ca2b6a18dba1a"
+    },
+    {
+     "path": "claude-exec/axis1_quran_root_inventory.csv",
+     "sha256": "d38881e6e7401653743d5f997de48ce9e5d8ac88fee665eb4ac5471c8a646aeb"
+    },
+    {
+     "path": "claude-exec/axis2_declaration.md",
+     "sha256": "81dcae52c9e2d9b7d66af8600c42a733bd97218ac39848d4626ef474436c4a1a"
+    },
+    {
+     "path": "claude-exec/b1c_declaration.md",
+     "sha256": "db3d47a962e5e8bb1f21685a30625db9fd7abad4b92f0909195c6cb7edc76140"
+    },
+    {
+     "path": "claude-exec/code/a1_analyze.py",
+     "sha256": "730c9da6a8f80e10c71f809fd23abafad2680452b4550e15f28af17aca3a166d"
+    },
+    {
+     "path": "claude-exec/code/a1_codes.py",
+     "sha256": "1df5f4176dbc2915c3ad9ecc530563b7e5ac79d2d125b81bdc8ed4be0357dff9"
+    },
+    {
+     "path": "claude-exec/code/a1_extract.py",
+     "sha256": "11ee0c12cb71a01fa42f24da53605a2c395a99230458192fb41db8e49d8579a4"
+    },
+    {
+     "path": "claude-exec/code/a2_analyze.py",
+     "sha256": "ccc1e7237032acfe42e34ea718a26364cf8ec5fa73b8b1b52908147fe356d607"
+    },
+    {
+     "path": "claude-exec/code/a2_codes.py",
+     "sha256": "4fe47b6ce1bb4297b3e38d8bdc3c5873679589e2f4a935b017eb4007b6afc3c9"
+    },
+    {
+     "path": "claude-exec/code/a2_extract.py",
+     "sha256": "1aacaa8bc3e6955becab124c6cfc1b734c750d167ce1cf2a5f7242f9919c7cd9"
+    },
+    {
+     "path": "claude-exec/code/a3_codes.py",
+     "sha256": "09be7a57062706ae73155177dd1a06a20dc86c654b7cef9af2c086c46d1ffb5c"
+    },
+    {
+     "path": "claude-exec/code/a3_extract.py",
+     "sha256": "393326b186693cfcf8617228305b3e3bedce9e15fb15c6cc62f8695c75dace92"
+    },
+    {
+     "path": "claude-exec/code/a4_analyze.py",
+     "sha256": "0f5b7a5f6e9575af22294f40a889f9dfd7838159a2b09a3e0a234bc4190d5539"
+    },
+    {
+     "path": "claude-exec/code/a4_build.py",
+     "sha256": "bfadcce5bb369439f0e3d9f602b3a022c4f875c70ad12904af332460fdebf8c4"
+    },
+    {
+     "path": "claude-exec/code/a4_codes.py",
+     "sha256": "034b4312523efa8ad70e368a1111a37437ef12c8529bf7c4314ac50f400c48cd"
+    },
+    {
+     "path": "claude-exec/code/a4_extract.py",
+     "sha256": "3a0c2249361335ac254700e7dfda0e96c676a970ffaae4536c03110759ab1c56"
+    },
+    {
+     "path": "claude-exec/code/a4_freeze.py",
+     "sha256": "31693607492a59204b527758711f5c932438439b55b6a7307e4fbb8844f65ffd"
+    },
+    {
+     "path": "claude-exec/code/a4_lex.py",
+     "sha256": "02c281ee40da73c91eeae37170eae8b6a609c48e0b95dcc14ee4177b0f9a8249"
+    },
+    {
+     "path": "claude-exec/code/a5.py",
+     "sha256": "b187bd56dbc893e1e752be5876e02efefaf4df5fb0d33e0c89441b68b9388d6b"
+    },
+    {
+     "path": "claude-exec/code/a6_codes.py",
+     "sha256": "06a7d2aeb5f9562f8d04b1185e2733e3fedd0bac5035b149a2407a82498ff5a2"
+    },
+    {
+     "path": "claude-exec/code/a6_extract.py",
+     "sha256": "3b41bbcdf5fca36f0a8b82645e291891fb9b43fe1b45ccb05fcdcf32aa24766b"
+    },
+    {
+     "path": "claude-exec/code/ax1_gate_eval.py",
+     "sha256": "eb2bcfe296749adf83713cb076823488702170ea953673c0cda4a5b0d1551752"
+    },
+    {
+     "path": "claude-exec/code/ax1_gate_gold.py",
+     "sha256": "f7efbe8a33cc950c454d0e3c3d0c57393850bae776a9e2694fe2d28edf9ce7b6"
+    },
+    {
+     "path": "claude-exec/code/ax1_gate_sample.py",
+     "sha256": "ccc150e061fbc56e181f00b311f8c7f90db5c344e6ba6e21107017b1d8b02b1e"
+    },
+    {
+     "path": "claude-exec/code/ax1_inventory.py",
+     "sha256": "8c4665da7ff677b3de253245516e79dac65282c3625b2f81ae6e7bdf67a2d39b"
+    },
+    {
+     "path": "claude-exec/code/ax1_quran_inventory.py",
+     "sha256": "7b59f2be63a440f7af64b352484ffe9bbeabc606012cc581ba657ed43589883f"
+    },
+    {
+     "path": "claude-exec/code/b1c_analyze.py",
+     "sha256": "75898457b1025505f837a545e9fccfffba1ee468cc70f80a562dc94ff22a7e34"
+    },
+    {
+     "path": "claude-exec/code/b1c_codes.py",
+     "sha256": "77b0d303f7eaacad8b54522d7edbfefd6a22bc89162594f0537191c0ae9969d1"
+    },
+    {
+     "path": "claude-exec/code/b1c_extract.py",
+     "sha256": "0009ff5ae5a83c1e84654475b39edbd289432823139653cc33f0a870ba4ff907"
+    },
+    {
+     "path": "claude-exec/code/b2_analyze.py",
+     "sha256": "2ee8369eb22179bff7d6f7cdf81134b25f506d5a9693224d773bb90d6164f11a"
+    },
+    {
+     "path": "claude-exec/code/b2_check.py",
+     "sha256": "ec510781dd2d99f13baa38b25503958d775a1877d40b88436aa6c9ae72624005"
+    },
+    {
+     "path": "claude-exec/code/b2_codes.py",
+     "sha256": "71fe31f6cb87752cf41134b539f57f2169585853771241657372ca5d89aa092b"
+    },
+    {
+     "path": "claude-exec/code/b2_passages.py",
+     "sha256": "6cac8d64c30c5e1d94927508910ba3a4b2d580248f14b6f815692c542f47c345"
+    },
+    {
+     "path": "claude-exec/code/b2_show.py",
+     "sha256": "4f29a6123e8873c6eec551953e91ae0d6a781b485d2fd889306e610003db8a04"
+    },
+    {
+     "path": "claude-exec/code/camel_roots.py",
+     "sha256": "c5b3289d5ef219661ba2db1b8b5314540cd8fb3550c4ee67e90296cd1808a10e"
+    },
+    {
+     "path": "claude-exec/code/common.py",
+     "sha256": "dd39cca44e1cdf120e3c55c52010efa900247f368d777e21480c37cd62867049"
+    },
+    {
+     "path": "claude-exec/code/finalize_partA.py",
+     "sha256": "9d1e598e7acf0b6588e88ac49b33f2237d2b93ebb012b7dc40d6023ea5ed4ab2"
+    },
+    {
+     "path": "claude-exec/code/prep.py",
+     "sha256": "db2bc7455693d66c6f8bb617021c20a45ff4facc627907aa2c7e6687bcedc101"
+    },
+    {
+     "path": "claude-exec/code/run_all.py",
+     "sha256": "593fee91e58ad141d1f608d6ac955d54793f791ed3bd2167904137b668f7da10"
+    },
+    {
+     "path": "claude-exec/code/stats.py",
+     "sha256": "b37d4ba98a223e3404fc41f1db7d3cd45676967f267379decbbc04c25800a4c6"
+    },
+    {
+     "path": "claude-exec/code/verify_freeze.py",
+     "sha256": "e97008ef66a651ed4509a3ebc4628072dd002d8c203576081663a49d5f6cd1d1"
+    },
+    {
+     "path": "claude-exec/code/write_annotations.py",
+     "sha256": "a68c3be962b70cf23ff4167d99a5d623adeaa02b21119ef00e24e893a32d6ccf"
+    },
+    {
+     "path": "claude-exec/corpus_manifest.csv",
+     "sha256": "f10ec73d0c07b9b4019b52117379cd51c5f47927ae9d495344e94f229a28caa5"
+    },
+    {
+     "path": "claude-exec/coverage_report.csv",
+     "sha256": "da9e3e2bdff9091fcde36f84e59e5e4245da36e44b8f1ce38b404c6e1b389319"
+    },
+    {
+     "path": "claude-exec/exclusions.csv",
+     "sha256": "a5a429d064ab4c9c7dbb244bc880bcd5f2594c2ed2cf86b63ecc703c971aad67"
+    },
+    {
+     "path": "claude-exec/execution_state.json",
+     "sha256": "4db9866a8c536acc08bf7ae0d750e8d537f87ffc9fa6aeb0cd00a7764d578ab2"
+    },
+    {
+     "path": "claude-exec/exploratory_notes.md",
+     "sha256": "2915944cef5bcf70f24ff316194c9db6fdf0342ca7f48b869729c1285bc9041e"
+    },
+    {
+     "path": "claude-exec/holm_FA.csv",
+     "sha256": "5d7089939d243174445cbf6cc322e0e5d364715a1a495a8b384a482d8fc9e028"
+    },
+    {
+     "path": "claude-exec/normalization_log.csv",
+     "sha256": "69b2d67bbecb015a23a6698a107bc15b2172c5c50a745d561ed5e68bcffb93b9"
+    },
+    {
+     "path": "claude-exec/preregistration_shared.json",
+     "sha256": "01c6608a5de4e86c2c46faa3e7dcde97c73e16ca6e0d741f62f44eff9f40e218"
+    },
+    {
+     "path": "claude-exec/preregistration_shared.sha256",
+     "sha256": "25b8fdc48b295f7ae71f8fefa2a4165b2627ead1dc79728993f853e7dab9747c"
+    },
+    {
+     "path": "claude-exec/requirements.txt",
+     "sha256": "ed90de87faffba4e93047b55ecff974c7b009049903909e4342592bcecb8c504"
+    },
+    {
+     "path": "claude-exec/s3_hadith_extraction_audit.csv",
+     "sha256": "a795986663ebb3b0d325bb39337a29d747772fecbe4157adb0e285045d8843ca"
+    },
+    {
+     "path": "claude-exec/statistical_results.csv",
+     "sha256": "44fd66ea65a88cdcfca24d88a446cd6bda7f62b5d75268588c8329c89fd816e4"
+    }
+   ],
+   "received_utc": "2026-12-02T00:58Z",
+   "zip": "results_claude-exec_axis2.zip",
+   "zip_sha256": "3f0fd9f52becce9d5b8b95305ce922aad8b4db48d5df988914c1a0de98222c28"
+  },
+  {
+   "file_count": 102,
+   "files": [
+    {
+     "path": "claude-exec/A1_result.json",
+     "sha256": "b040894c57e4b49137e414a0de3c60112c9bd32abb74f306b0d49829f1472955"
+    },
+    {
+     "path": "claude-exec/A2_result.json",
+     "sha256": "06073eb823a78ce9a0d4daebfbdd536c3f120f95e54012656427c7d06fa3adc6"
+    },
+    {
+     "path": "claude-exec/A4_result.json",
+     "sha256": "540da3d19e3087631a63bc3df79df0a23345c07730079d5fa51bd2c21fd47025"
+    },
+    {
+     "path": "claude-exec/A5_result.json",
+     "sha256": "01ffa91d4bd6ba140c43125ed594b681f1fdd336189bf7a4d4b94ccc573440f6"
+    },
+    {
+     "path": "claude-exec/B1c_census.csv",
+     "sha256": "4d6e54c72f527abde4db7d1f876e0f5df825726c1bac9b1f2113d75fc1822f94"
+    },
+    {
+     "path": "claude-exec/B1c_result.json",
+     "sha256": "0790fce02cf067b8d9b467e2e15295f7717e19f9ee5a2d84c85a51a2837935a5"
+    },
+    {
+     "path": "claude-exec/B2_mentions.csv",
+     "sha256": "921a796a2be546e41970ea4664dc8d86fcd7b032d320fd95bc9a609711fc9679"
+    },
+    {
+     "path": "claude-exec/B2_pairs.csv",
+     "sha256": "3ded80ac917b5333fc3f3583e4ad6d7cdd7a5134b855651362a50baa23ac24ea"
+    },
+    {
+     "path": "claude-exec/B2_passages.csv",
+     "sha256": "fde4957a7f6c97b5ea8ee9c6bf3130aaea12bc1140526622d647f732ca70400c"
+    },
+    {
+     "path": "claude-exec/B2_result.json",
+     "sha256": "31bb5eb9f4f1b7320a11f60736d1549aa8c1587d9ce2c652ba119bc78a18e87d"
+    },
+    {
+     "path": "claude-exec/B3a_result.json",
+     "sha256": "5a391b5010349429d7c19255210b4606af5a34257081757d816f10b271275962"
+    },
+    {
+     "path": "claude-exec/B3b_pairs.csv",
+     "sha256": "c9282ca87c243b78a954dc21f48dbd09dee5983377c0c185c92e6769e54afa5b"
+    },
+    {
+     "path": "claude-exec/B3b_result.json",
+     "sha256": "29800b71313dc00787430b4fb95389b08dbd47fc80c8e08e9b3d20e3fee370f0"
+    },
+    {
+     "path": "claude-exec/B4_items.csv",
+     "sha256": "7bb8b38aaa5a8d2580b39609d17c95a9d79b180706f2b63156bfdf42ae4f558c"
+    },
+    {
+     "path": "claude-exec/B4_result.json",
+     "sha256": "a01de6453966d3f93bf659f11e6d7bbc8a05524a2d1da850b1c6b60885a19769"
+    },
+    {
+     "path": "claude-exec/B5_distances.csv",
+     "sha256": "83694fbf052cb43a5678c4f8d6162e88e38a1af7a760509ba04a46b9a044402a"
+    },
+    {
+     "path": "claude-exec/B5_result.json",
+     "sha256": "d9f3c6317dc474bab130c8ff31056ed4d722b3bcef3409ae2adbf105803165e7"
+    },
+    {
+     "path": "claude-exec/B6_result.json",
+     "sha256": "a3e22690e6a9bac8c38be604cdeb55cf7ed71133dc18fa212811f02a08173c24"
+    },
+    {
+     "path": "claude-exec/COMMITMENTS.txt",
+     "sha256": "3562af48547077f8f684bde2b0a835437ac74b5ff44f599dcac860266129f6c4"
+    },
+    {
+     "path": "claude-exec/README.md",
+     "sha256": "952562790ea0368405abda3319e4f9cb5a8f4b7888f774b72797d164ee1a9655"
+    },
+    {
+     "path": "claude-exec/S2_gate_result.json",
+     "sha256": "e2d090fb7aaaebd1cb9c8452312158bcc7063a747d7f304d0a4f45e29d6eca57"
+    },
+    {
+     "path": "claude-exec/S2_gate_tokens.csv",
+     "sha256": "5706344d66a48e29f91643dfe7bd8ca56b2ccb36334be5ddb60624201069cfce"
+    },
+    {
+     "path": "claude-exec/a4_frozen.csv",
+     "sha256": "c3b23ccbe71b0319d44d0fe47e98b3f480fe4169b3a402d1f29c388cc071c4f5"
+    },
+    {
+     "path": "claude-exec/annotation_codebook.md",
+     "sha256": "b324020c34acf46d779e44a6ab9639827f9424403c807e0858619fb54ba15783"
+    },
+    {
+     "path": "claude-exec/annotations_blind.csv",
+     "sha256": "fa237a11f05395c0919642e94028b2123d2193e596c37d17bec33c01ffe22c2d"
+    },
+    {
+     "path": "claude-exec/annotations_blind_key.csv",
+     "sha256": "cc654685113ed38ae37da7114da17fb0ab9d5bbde37c36dc269d1825a74b0972"
+    },
+    {
+     "path": "claude-exec/annotations_raw.csv",
+     "sha256": "8e5be0a5d879bdc18cd7fdb646403e6c6931f2b29578b4f4942dac45425f7d5f"
+    },
+    {
+     "path": "claude-exec/axis1_declaration.md",
+     "sha256": "e7914fd9e7258fc39cdb44d00621284786ea90f38c6c1808fab6ef027a5dab4a"
+    },
+    {
+     "path": "claude-exec/axis1_quran_inventory_summary.json",
+     "sha256": "ef4e5911be197c793a7c947e1e2260a1d36747d4bf1f5925892ca2b6a18dba1a"
+    },
+    {
+     "path": "claude-exec/axis1_quran_root_inventory.csv",
+     "sha256": "d38881e6e7401653743d5f997de48ce9e5d8ac88fee665eb4ac5471c8a646aeb"
+    },
+    {
+     "path": "claude-exec/axis2_declaration.md",
+     "sha256": "81dcae52c9e2d9b7d66af8600c42a733bd97218ac39848d4626ef474436c4a1a"
+    },
+    {
+     "path": "claude-exec/axis3_declaration.md",
+     "sha256": "3087e51a938c739e3e317ebe6ee8b40c85b6f6e96b198a3d3362d0d3cdadfa87"
+    },
+    {
+     "path": "claude-exec/axis4_declaration.md",
+     "sha256": "f7a96439d6c343762adfadbba06c75e96289abb2bffe7543a4bd57c100febae5"
+    },
+    {
+     "path": "claude-exec/axis5_declaration.md",
+     "sha256": "ffe56d681ae5f0230dee4f4f8ce597c12c8d7edd7f2f0fe0693456aa494aec03"
+    },
+    {
+     "path": "claude-exec/b1c_declaration.md",
+     "sha256": "db3d47a962e5e8bb1f21685a30625db9fd7abad4b92f0909195c6cb7edc76140"
+    },
+    {
+     "path": "claude-exec/b3b_coding/b3b_works.json",
+     "sha256": "89380e57ab58f74d0160e7bc6822915e071824fc06b480c6a3366425f6896048"
+    },
+    {
+     "path": "claude-exec/b3b_coding/direct_true.txt",
+     "sha256": "89671ace091bc94f4db9866cf0df0bb85e1eaf8b40b23b5e5e977f90e664f080"
+    },
+    {
+     "path": "claude-exec/b3b_coding/tags_begin.txt",
+     "sha256": "302690ce1fa6e14f2805bebe982b4c45a1b409a8aeb84f741807f5a8fc617664"
+    },
+    {
+     "path": "claude-exec/b3b_coding/tags_end.txt",
+     "sha256": "ab8fb448818fa8222e95cef02db4a1cea67bfdcc84a05bb78bd6925f6ad40538"
+    },
+    {
+     "path": "claude-exec/code/a1_analyze.py",
+     "sha256": "730c9da6a8f80e10c71f809fd23abafad2680452b4550e15f28af17aca3a166d"
+    },
+    {
+     "path": "claude-exec/code/a1_codes.py",
+     "sha256": "1df5f4176dbc2915c3ad9ecc530563b7e5ac79d2d125b81bdc8ed4be0357dff9"
+    },
+    {
+     "path": "claude-exec/code/a1_extract.py",
+     "sha256": "11ee0c12cb71a01fa42f24da53605a2c395a99230458192fb41db8e49d8579a4"
+    },
+    {
+     "path": "claude-exec/code/a2_analyze.py",
+     "sha256": "ccc1e7237032acfe42e34ea718a26364cf8ec5fa73b8b1b52908147fe356d607"
+    },
+    {
+     "path": "claude-exec/code/a2_codes.py",
+     "sha256": "4fe47b6ce1bb4297b3e38d8bdc3c5873679589e2f4a935b017eb4007b6afc3c9"
+    },
+    {
+     "path": "claude-exec/code/a2_extract.py",
+     "sha256": "1aacaa8bc3e6955becab124c6cfc1b734c750d167ce1cf2a5f7242f9919c7cd9"
+    },
+    {
+     "path": "claude-exec/code/a3_codes.py",
+     "sha256": "09be7a57062706ae73155177dd1a06a20dc86c654b7cef9af2c086c46d1ffb5c"
+    },
+    {
+     "path": "claude-exec/code/a3_extract.py",
+     "sha256": "393326b186693cfcf8617228305b3e3bedce9e15fb15c6cc62f8695c75dace92"
+    },
+    {
+     "path": "claude-exec/code/a4_analyze.py",
+     "sha256": "0f5b7a5f6e9575af22294f40a889f9dfd7838159a2b09a3e0a234bc4190d5539"
+    },
+    {
+     "path": "claude-exec/code/a4_build.py",
+     "sha256": "bfadcce5bb369439f0e3d9f602b3a022c4f875c70ad12904af332460fdebf8c4"
+    },
+    {
+     "path": "claude-exec/code/a4_codes.py",
+     "sha256": "034b4312523efa8ad70e368a1111a37437ef12c8529bf7c4314ac50f400c48cd"
+    },
+    {
+     "path": "claude-exec/code/a4_extract.py",
+     "sha256": "3a0c2249361335ac254700e7dfda0e96c676a970ffaae4536c03110759ab1c56"
+    },
+    {
+     "path": "claude-exec/code/a4_freeze.py",
+     "sha256": "31693607492a59204b527758711f5c932438439b55b6a7307e4fbb8844f65ffd"
+    },
+    {
+     "path": "claude-exec/code/a4_lex.py",
+     "sha256": "02c281ee40da73c91eeae37170eae8b6a609c48e0b95dcc14ee4177b0f9a8249"
+    },
+    {
+     "path": "claude-exec/code/a5.py",
+     "sha256": "b187bd56dbc893e1e752be5876e02efefaf4df5fb0d33e0c89441b68b9388d6b"
+    },
+    {
+     "path": "claude-exec/code/a6_codes.py",
+     "sha256": "06a7d2aeb5f9562f8d04b1185e2733e3fedd0bac5035b149a2407a82498ff5a2"
+    },
+    {
+     "path": "claude-exec/code/a6_extract.py",
+     "sha256": "3b41bbcdf5fca36f0a8b82645e291891fb9b43fe1b45ccb05fcdcf32aa24766b"
+    },
+    {
+     "path": "claude-exec/code/ax1_gate_eval.py",
+     "sha256": "eb2bcfe296749adf83713cb076823488702170ea953673c0cda4a5b0d1551752"
+    },
+    {
+     "path": "claude-exec/code/ax1_gate_gold.py",
+     "sha256": "f7efbe8a33cc950c454d0e3c3d0c57393850bae776a9e2694fe2d28edf9ce7b6"
+    },
+    {
+     "path": "claude-exec/code/ax1_gate_sample.py",
+     "sha256": "ccc150e061fbc56e181f00b311f8c7f90db5c344e6ba6e21107017b1d8b02b1e"
+    },
+    {
+     "path": "claude-exec/code/ax1_inventory.py",
+     "sha256": "8c4665da7ff677b3de253245516e79dac65282c3625b2f81ae6e7bdf67a2d39b"
+    },
+    {
+     "path": "claude-exec/code/ax1_quran_inventory.py",
+     "sha256": "7b59f2be63a440f7af64b352484ffe9bbeabc606012cc581ba657ed43589883f"
+    },
+    {
+     "path": "claude-exec/code/b1c_analyze.py",
+     "sha256": "75898457b1025505f837a545e9fccfffba1ee468cc70f80a562dc94ff22a7e34"
+    },
+    {
+     "path": "claude-exec/code/b1c_codes.py",
+     "sha256": "77b0d303f7eaacad8b54522d7edbfefd6a22bc89162594f0537191c0ae9969d1"
+    },
+    {
+     "path": "claude-exec/code/b1c_extract.py",
+     "sha256": "0009ff5ae5a83c1e84654475b39edbd289432823139653cc33f0a870ba4ff907"
+    },
+    {
+     "path": "claude-exec/code/b2_analyze.py",
+     "sha256": "2ee8369eb22179bff7d6f7cdf81134b25f506d5a9693224d773bb90d6164f11a"
+    },
+    {
+     "path": "claude-exec/code/b2_check.py",
+     "sha256": "ec510781dd2d99f13baa38b25503958d775a1877d40b88436aa6c9ae72624005"
+    },
+    {
+     "path": "claude-exec/code/b2_codes.py",
+     "sha256": "71fe31f6cb87752cf41134b539f57f2169585853771241657372ca5d89aa092b"
+    },
+    {
+     "path": "claude-exec/code/b2_passages.py",
+     "sha256": "6cac8d64c30c5e1d94927508910ba3a4b2d580248f14b6f815692c542f47c345"
+    },
+    {
+     "path": "claude-exec/code/b2_show.py",
+     "sha256": "4f29a6123e8873c6eec551953e91ae0d6a781b485d2fd889306e610003db8a04"
+    },
+    {
+     "path": "claude-exec/code/b3_annotations.py",
+     "sha256": "8eea303e66d11e65ad32017ee7bd8a6c77ea9b13ea85bc088cd0a09c0a1bf2e6"
+    },
+    {
+     "path": "claude-exec/code/b3a_analyze.py",
+     "sha256": "6e0e164276e11c3b587ace17f29b02bea2ff3c0977d2f02d7f116bf8b9df16f0"
+    },
+    {
+     "path": "claude-exec/code/b3a_codes.py",
+     "sha256": "7f3b22374eaa38a9e5f26724041d04cddf55fb0cb7655752a34d0f192011bac8"
+    },
+    {
+     "path": "claude-exec/code/b3b_analyze.py",
+     "sha256": "1e28a2e42e9227c5045f7c118183f135a046c6102b3439768d5793bcac040368"
+    },
+    {
+     "path": "claude-exec/code/b3b_passages.py",
+     "sha256": "1784e46273768e8d263c564b1e9ddb415f241c380ddde3ee3b1e25b47fdcabf8"
+    },
+    {
+     "path": "claude-exec/code/b3b_show.py",
+     "sha256": "0fd905648c4a2d813b1af0e8b335bcf2d3d442f5dbf3e548e86c472e3db4cbcf"
+    },
+    {
+     "path": "claude-exec/code/b4_analyze.py",
+     "sha256": "2514d38ea653438285195242ded347478f2959613b844cf751a37317aa2edf1d"
+    },
+    {
+     "path": "claude-exec/code/b4_annotations.py",
+     "sha256": "f34a138df320c40a241a36379a78288d8e7d79fd7eabe38cd12fd1f3d55cf317"
+    },
+    {
+     "path": "claude-exec/code/b4_codes.py",
+     "sha256": "05c73fb97faa2b696002c7d6a1ba16e8a4051ffddfb06ac64ffbaf4c1a6971c0"
+    },
+    {
+     "path": "claude-exec/code/b4_extract.py",
+     "sha256": "cfd39a2c16fbd1c38f4a097abf7b413210272286e257d6630cefa5d6f27e0b6b"
+    },
+    {
+     "path": "claude-exec/code/b5_analyze.py",
+     "sha256": "97df33467033c8650948b43aa7e5e6f9d0eb9692b3ba59a3dfa039c7a7d68b50"
+    },
+    {
+     "path": "claude-exec/code/b6_check.py",
+     "sha256": "6469b949b4ecd06e0227c9c30bf8a46a67fa41a0e02aef54d9f6ea544a6c8f9b"
+    },
+    {
+     "path": "claude-exec/code/camel_roots.py",
+     "sha256": "c5b3289d5ef219661ba2db1b8b5314540cd8fb3550c4ee67e90296cd1808a10e"
+    },
+    {
+     "path": "claude-exec/code/common.py",
+     "sha256": "dd39cca44e1cdf120e3c55c52010efa900247f368d777e21480c37cd62867049"
+    },
+    {
+     "path": "claude-exec/code/finalize_partA.py",
+     "sha256": "9d1e598e7acf0b6588e88ac49b33f2237d2b93ebb012b7dc40d6023ea5ed4ab2"
+    },
+    {
+     "path": "claude-exec/code/prep.py",
+     "sha256": "db2bc7455693d66c6f8bb617021c20a45ff4facc627907aa2c7e6687bcedc101"
+    },
+    {
+     "path": "claude-exec/code/run_all.py",
+     "sha256": "593fee91e58ad141d1f608d6ac955d54793f791ed3bd2167904137b668f7da10"
+    },
+    {
+     "path": "claude-exec/code/stats.py",
+     "sha256": "b37d4ba98a223e3404fc41f1db7d3cd45676967f267379decbbc04c25800a4c6"
+    },
+    {
+     "path": "claude-exec/code/verify_freeze.py",
+     "sha256": "e97008ef66a651ed4509a3ebc4628072dd002d8c203576081663a49d5f6cd1d1"
+    },
+    {
+     "path": "claude-exec/code/write_annotations.py",
+     "sha256": "a68c3be962b70cf23ff4167d99a5d623adeaa02b21119ef00e24e893a32d6ccf"
+    },
+    {
+     "path": "claude-exec/corpus_manifest.csv",
+     "sha256": "f10ec73d0c07b9b4019b52117379cd51c5f47927ae9d495344e94f229a28caa5"
+    },
+    {
+     "path": "claude-exec/coverage_report.csv",
+     "sha256": "2ca205dd3a901c38bf375cacd8c7a141ecfe25d1b256d7d4f6b19f380c5e620a"
+    },
+    {
+     "path": "claude-exec/exclusions.csv",
+     "sha256": "a5a429d064ab4c9c7dbb244bc880bcd5f2594c2ed2cf86b63ecc703c971aad67"
+    },
+    {
+     "path": "claude-exec/execution_state.json",
+     "sha256": "4f9305e6f8e34e610ddbdba3c0cf331858c820b8d1139014786c9039a12c98a1"
+    },
+    {
+     "path": "claude-exec/exploratory_notes.md",
+     "sha256": "75555abfb2b842def52ceff01c14b9377f11394a464d88799ec2eeccaa782ea1"
+    },
+    {
+     "path": "claude-exec/holm_FA.csv",
+     "sha256": "5d7089939d243174445cbf6cc322e0e5d364715a1a495a8b384a482d8fc9e028"
+    },
+    {
+     "path": "claude-exec/normalization_log.csv",
+     "sha256": "69b2d67bbecb015a23a6698a107bc15b2172c5c50a745d561ed5e68bcffb93b9"
+    },
+    {
+     "path": "claude-exec/preregistration_shared.json",
+     "sha256": "01c6608a5de4e86c2c46faa3e7dcde97c73e16ca6e0d741f62f44eff9f40e218"
+    },
+    {
+     "path": "claude-exec/preregistration_shared.sha256",
+     "sha256": "25b8fdc48b295f7ae71f8fefa2a4165b2627ead1dc79728993f853e7dab9747c"
+    },
+    {
+     "path": "claude-exec/requirements.txt",
+     "sha256": "ed90de87faffba4e93047b55ecff974c7b009049903909e4342592bcecb8c504"
+    },
+    {
+     "path": "claude-exec/s3_hadith_extraction_audit.csv",
+     "sha256": "a795986663ebb3b0d325bb39337a29d747772fecbe4157adb0e285045d8843ca"
+    },
+    {
+     "path": "claude-exec/stage4_report.md",
+     "sha256": "634ed9b39d1350b48ce0bd97781ca2883191ec3e999949be7ee3c74d66dea72a"
+    },
+    {
+     "path": "claude-exec/statistical_results.csv",
+     "sha256": "2ff58b2cd6871e7e8fcc701dbd75d07e8c1fe3c0f6b85e9950f94ecb7c56ba34"
+    }
+   ],
+   "received_utc": "2026-12-02T00:58Z",
+   "zip": "results_claude-exec_final.zip",
+   "zip_sha256": "d46e7111e91f74c96e9b0303a6debd45e98ee5240a4b331fdf366a83382daf83"
+  }
+ ]
+}
