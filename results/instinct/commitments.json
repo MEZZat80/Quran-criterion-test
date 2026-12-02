@@ -13,6 +13,34 @@
     "results/batch3/A7_matrix_coder1.csv": "ae097a65735002cb5176df7ffbf718dac45a90242699c05a77d4890d84578547"
    },
    "note": "A7 control rows only, primary + sensitivity. Single coder, aware of hypothesis, preliminary. Quran rows pending MD6. B2 Hebrew/Greek: not evaluable (executor capacity), per MD5. B2 and B3b not started."
+  },
+  {
+   "label": "batch3_full_A7_with_quran",
+   "received": "2026-12-02",
+   "zip_sha256": "a6245403855cf646d5e8ed63bb4f0453ecb7dbd0b20f6ea8642ca786270f44a9",
+   "reported_sha256": "a6245403855cf646d5e8ed63bb4f0453ecb7dbd0b20f6ea8642ca786270f44a9",
+   "match": true,
+   "files": {
+    "results/batch3/batch3_note.md": "aeabc866fa3381ba6f491a1464a50b9b0f22907288614d7e0bfd4ed0d114d69f",
+    "results/batch3/A7_matrix_coder1.csv": "ae097a65735002cb5176df7ffbf718dac45a90242699c05a77d4890d84578547",
+    "results/batch3_quran/deviations_batch3_quran.md": "0a694047e163d309b8751a3e75d5df318e778f6d13d57357bdf34f45ee6ba3db",
+    "results/batch3_quran/A7_quran_rows_coder1.csv": "94fcf20aedb567416b73628c26f84785fadb430a9436499dca56bfad6ed53a96"
+   },
+   "note": "A7 Quran rows (Q4:82, Q2:23) by MD6 in a separate file, deviation logged. Control files byte-identical to batch3."
+  },
+  {
+   "label": "batch4_B2_setup",
+   "received": "2026-12-02",
+   "zip_sha256": "906f876d4aa3abdc3f62887ecc252d83ca9956559ec718fdfe820bf84e0cf54a",
+   "reported_sha256": "906f876d4aa3abdc3f62887ecc252d83ca9956559ec718fdfe820bf84e0cf54a",
+   "match": true,
+   "files": {
+    "results/batch4_b2/b2_candidate_entity_families_hashed_order.csv": "1ab723778de0d6488c531e6ffacfb7a936f0a54ee864f193c871ff6f2e21763b",
+    "results/batch4_b2/B2_status.md": "983c8e9f908b82fb0de7214b74bd804fa8477e1506fbb7620d79e300ae1a3525",
+    "results/batch4_b2/A4_lam_check.md": "eaf1c7c75923c4c8a3e304866a9c15f27b54bc61f0d462927745d2bf14330ba3",
+    "results/batch2/A4_lam_check.md": "eaf1c7c75923c4c8a3e304866a9c15f27b54bc61f0d462927745d2bf14330ba3"
+   },
+   "note": "A4 lam check (MD3), B2 entity list in MD4 order (59 entities). No B2 result."
   }
  ]
 }
