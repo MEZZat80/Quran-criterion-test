@@ -1,0 +1,18 @@
+{
+ "executor": "Claude-instinct",
+ "rule": "Contents are sealed (R5): only hashes live here; the zip is kept in the maintainer's private Drive folder until every executor's Stage 4 report is committed.",
+ "submissions": [
+  {
+   "label": "batch3_A7",
+   "received": "2026-12-02",
+   "zip_sha256": "86e7149274d7a7ea0026a793f714dfc3fe0b1a223dbafdd3f1fdc1aba2c0862c",
+   "reported_sha256": "86e7149274d7a7ea0026a793f714dfc3fe0b1a223dbafdd3f1fdc1aba2c0862c",
+   "match": true,
+   "files": {
+    "results/batch3/batch3_note.md": "aeabc866fa3381ba6f491a1464a50b9b0f22907288614d7e0bfd4ed0d114d69f",
+    "results/batch3/A7_matrix_coder1.csv": "ae097a65735002cb5176df7ffbf718dac45a90242699c05a77d4890d84578547"
+   },
+   "note": "A7 control rows only, primary + sensitivity. Single coder, aware of hypothesis, preliminary. Quran rows pending MD6. B2 Hebrew/Greek: not evaluable (executor capacity), per MD5. B2 and B3b not started."
+  }
+ ]
+}
