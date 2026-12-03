@@ -98,6 +98,25 @@
     "batch7_b2_block3/B2_block3_propositions_coder1.csv": "c873a269c18ecfecca497ab4e7caf58e7fa204ef7f3ced89b6df5367a2de66c8"
    },
    "note": "B2 block 3 (ranks 21-30): 6 entities, 3 families coded; families, dimensions, hashed exceptions, then coding; no deviation reported."
+  },
+  {
+   "label": "batch9_B2_block5",
+   "received": "2026-12-03",
+   "zip_sha256": "52780a44bacc229c26624d1e8c1b2188f2517066159ba4566505a8928c1da0ea",
+   "reported_sha256": "52780a44bacc229c26624d1e8c1b2188f2517066159ba4566505a8928c1da0ea",
+   "match": true,
+   "files": {
+    "results/batch9_b2_block5/exceptions_frozen.json": "174f9299ce189be84d5a44b52d83b60d035eb7f0a6f6641f69526d71cefd6bea",
+    "results/batch9_b2_block5/block5_families_frozen.json": "b247b8c804312a4891034d8dc36d06d610b809de9a8623e4634aef9376c46862",
+    "results/batch9_b2_block5/pairs_b5.py": "52e562e8cf51380fbdce4d4f6a902c5248e453edad5afbace6524ee650301a77",
+    "results/batch9_b2_block5/B2_block5_pairs_coder1.csv": "e1945bbce0fd78e30fbbad3ded44690629ead5a9b218712facc283b1289da977",
+    "results/batch9_b2_block5/dimensions_frozen.json": "df8d68df18d4783bc866220fe6dfba9ef8fe8bb7249268e5fb8a2e874699f3e2",
+    "results/batch9_b2_block5/deviations_block5.md": "bf31720fd0907d93307a26a7d28cabc323258b7de217e2dd82570329129be817",
+    "results/batch9_b2_block5/coverage.json": "aa69c8e2c1fc047f2206fe5cec44b9e4cc9eff36fdc0d4557773d8a42569f54a",
+    "results/batch9_b2_block5/B2_block5_propositions_coder1.csv": "439ceab7870eed88bd0c8c23243f745264af17f58fe742409c561073175993b8",
+    "results/batch9_b2_block5/dims_b5.py": "cd1f7f5a0750271a15c7444c219ddaa2b95e23717735eb20c1382d8a974ec115"
+   },
+   "note": "B2 block 5 (ranks 41-50): new families Tubba and Ibrahim (3 event groups, declared overlaps). Executor disclosed workspace wipe between blocks 4 and 5: frozen files rebuilt, hashes matched except block-2 dimensions file (original sealed in batch6 zip, which prevails). Executor stays on registration state at 22952f3. Block 4 zip (batch8) not yet received by maintainer."
   }
  ]
 }
