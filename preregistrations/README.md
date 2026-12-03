@@ -25,3 +25,11 @@ Next file in this folder: `preregistration_shared.json`, the common execution re
 | `data_freeze_manifest.json` | listed inside `preregistration_shared.json` |
 
 Built by `src/build_shared_registration.py`; corpora fixed by `scripts/fetch_frozen_corpora.sh` and `src/build_freeze_manifest.py`. Executor instructions: `EXECUTORS.md`.
+
+## Aggregation layer (committed 2026-12-03, before any 3.1 result is unsealed)
+
+| File | SHA-256 |
+|---|---|
+| `aggregation_layer/aggregation_preregistration_ar.md` | `4a7fc88b0f111baf699547acadc56b66db6804a5b2e33ecb64b6edb149200732` |
+
+Written by the repository maintainer (this project's Claude, not an executor). It fixes in advance how each axis's sealed result will be converted into a likelihood-ratio weight and combined into one source-question ledger: symmetric conversion rule (Sellke–Bayarri–Berger bound for registered successes, its reciprocal for registered failures, 1 for inconclusive), contemporary controls as the governing comparison, Axis 6 excluded from the sum to avoid double counting, the least favourable executor's weight per axis, and prior-sensitivity reporting. It sits outside protocol 3.1 and does not modify it. Part of the Al-Mekkawi inferential framework (المنهج الاستدلالي المكاوي); borrowed tools are credited inside the file.
