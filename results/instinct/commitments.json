@@ -364,6 +364,20 @@
       ],
       "received": "2026-12-06",
       "note": "audit complete 114/114; 11 new families (view A), +AYYUB in view B; no new family coded yet"
+    },
+    {
+      "label": "batch23_newfam_block1",
+      "sha256": "1e36fa39aee5fce6d701c5076f887b395d62ce74bc7ea365566ab278b8b014cb",
+      "inputs_frozen_sha256": "5b5c2a553217b167c1c73eb39a37b37251d31e1055f12886513d43f7a8d10127",
+      "dimensions_sha256": "3bfbfb412f943540abf2bd172344661e177c4832e70c9fbd1a3a064f6890ff39",
+      "propositions_sha256": "68cfde507f83d5955f7bb7abd4597699f8337f8ad2404737e96a0a448d2b7d0e",
+      "exceptions_sha256": "54bcccce0bc5410f84ee6bde81405c67476b39a7b4067bd7e530c1bb43ce5ab4",
+      "families": [
+        "JINN_LISTENING",
+        "FEAR_OF_FIGHTING",
+        "CHRISTIANS_EYES_OVERFLOW"
+      ],
+      "received": "2026-12-06"
     }
   ]
 }
