@@ -231,6 +231,26 @@
       ],
       "received": "2026-12-06",
       "note": "key freeze applied; first 35 entries unchanged"
+    },
+    {
+      "label": "batch16_audit_block6",
+      "sha256": "f62f057cbb282cf8a718b16fc3e475c165ac4912bc1ac026f307a24c82e3d2f2",
+      "candidates_frozen_sha256": "266d6a1b4e24a94ca69b1505a2df9f49a353072ba039623e1b58f485e91fa993",
+      "cumulative_log_blocks1_6_sha256": "cb16a21fe8bbe40e8ffa54604153435c61566c4d2f80444f895a7c244b632698",
+      "surahs": [
+        1,
+        66,
+        51,
+        19,
+        27,
+        22,
+        25,
+        108,
+        39,
+        105
+      ],
+      "received": "2026-12-06",
+      "note": "first script run loaded block-4 log by mistake; caught before zip build, rerun on block-5 log; first hashes never sent or used (disclosed)"
     }
   ]
 }
