@@ -419,6 +419,23 @@
         "BADR"
       ],
       "received": "2026-12-06"
+    },
+    {
+      "label": "batch27_AYYUB_viewB",
+      "sha256": "a47cdc29fb660e93ec376d00640ccd649f66a0f89de60e73799c18fa0b10ed6e",
+      "inputs_frozen_sha256": "ea12f166ea14780400369e6cfd1603261958d7925d8ba4576ae162f7131e645f",
+      "dimensions_sha256": "cdfb672007669212d3423030dc0bc5c30e50638d7ffa2c027860ff6a9aa09970",
+      "propositions_sha256": "c73a4e8431d51f2a001604b4c62d00a0ace66e436fa767eb471512901ee136e4",
+      "exceptions_sha256": "a8d07d1a76761d9bd2691757d78fe11d3f81b20a64b09f8a0732b8baad97c583",
+      "received": "2026-12-06",
+      "note": "sensitivity only; verses also inside frozen F26"
+    },
+    {
+      "label": "batch28_closing_summary_new_families",
+      "sha256": "6324ee7b2641732ccae66d2757236c0f35a45d5d3c7b1a23f2dd42d0ffe0ab85",
+      "closing_summary_md_sha256": "d3170745a02a82ee1c5f5f7d4d382f8cf50c31ba40861426d1997c02a5927192",
+      "received": "2026-12-06",
+      "note": "summary hash recomputed by maintainer from inside the zip: match"
     }
   ]
 }
