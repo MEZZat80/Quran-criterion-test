@@ -270,6 +270,25 @@
         4
       ],
       "received": "2026-12-06"
+    },
+    {
+      "label": "batch18_audit_block8",
+      "sha256": "d84873b611dd4b1bdf64ea556460f82519616b8799e609f039e0803d87bcf7b0",
+      "candidates_frozen_sha256": "53b564c90b62951235fa4653836020c1c017fa90cfd4396a58831a4b57e9085a",
+      "cumulative_log_blocks1_8_sha256": "dae3839efeb3d5eaf2c402e96aa1d066963412f5e04aa189a32fba9295fb90c2",
+      "surahs": [
+        107,
+        29,
+        112,
+        62,
+        14,
+        52,
+        16,
+        73,
+        58,
+        80
+      ],
+      "received": "2026-12-06"
     }
   ]
 }
