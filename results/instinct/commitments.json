@@ -171,6 +171,26 @@
       ],
       "received": "2026-12-06",
       "note": "unnamed-stories audit block 2; a discarded draft candidates file preceded reading surah 6 (disclosed in notes)"
+    },
+    {
+      "label": "batch13_audit_block3",
+      "sha256": "f2b51a499aafcb767432df8e7af58341fc1fe30b66536296bdb63d3e73f0ef84",
+      "candidates_frozen_sha256": "35c109387ff24b7a25eeca86c781ce677627e6bf6d1e5dcd1c42b065c337b2bd",
+      "cumulative_log_blocks1_3_sha256": "ea1e3bcb1da6502cd42e10eee869cf5a4bf970db91937752cd59ea9a93c92e1a",
+      "surahs": [
+        60,
+        9,
+        70,
+        79,
+        94,
+        84,
+        82,
+        18,
+        49,
+        78
+      ],
+      "received": "2026-12-06",
+      "note": "MD13 applied; blocks 1-2 backfilled (8 entries)"
     }
   ]
 }
