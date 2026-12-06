@@ -308,6 +308,26 @@
         47
       ],
       "received": "2026-12-06"
+    },
+    {
+      "label": "batch20_audit_block10_plus_MD14_backfill",
+      "sha256": "9bc1a65bc7a4f05b00cffec6e7100e54e34daa230ed8014df023db982047bd49",
+      "md14_flagged_log_blocks1_9_sha256": "ffbed1be03ed4e4a2c6a83d079c5e8798abd8a383af713fc52b97664a439e370",
+      "candidates_frozen_sha256": "19cd2a570c6492c9e4a25957042ee4dc265fcd184c95e36a22bb335965c481fc",
+      "cumulative_log_blocks1_10_sha256": "1901945baa6d7d974a9ba8ee830233cc61a6c09e6f9e81e165b0596c58366c83",
+      "surahs": [
+        45,
+        63,
+        38,
+        59,
+        96,
+        32,
+        37,
+        90,
+        98,
+        77
+      ],
+      "received": "2026-12-06"
     }
   ]
 }
