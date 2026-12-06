@@ -349,6 +349,21 @@
       ],
       "received": "2026-12-06",
       "note": "frozen coded families corrected to 25 (F26 AYYUB was missing from executor check scripts); blocks 6-10 notes said 24"
+    },
+    {
+      "label": "batch22_audit_block12_plus_final_grouping",
+      "sha256": "5c223eed51cfedf43b469899c89dae1f75ffb65c08a416cfc96711afb4835510",
+      "candidates_frozen_sha256": "e537d44bcbea1b894f9c220e86abca953a254349100c55cc62bc4935029a6ecf",
+      "cumulative_log_blocks1_12_sha256": "077972658797f7b8dd296fab3122d337541ce277fcb7b4845c79a46d233cbf10",
+      "final_grouping_frozen_sha256": "ff082918a5231dafd9d5a8e33e89d117aa65e773754300bca22041a131d9e4ce",
+      "surahs": [
+        74,
+        55,
+        88,
+        17
+      ],
+      "received": "2026-12-06",
+      "note": "audit complete 114/114; 11 new families (view A), +AYYUB in view B; no new family coded yet"
     }
   ]
 }
