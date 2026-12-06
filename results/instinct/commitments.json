@@ -251,6 +251,25 @@
       ],
       "received": "2026-12-06",
       "note": "first script run loaded block-4 log by mistake; caught before zip build, rerun on block-5 log; first hashes never sent or used (disclosed)"
+    },
+    {
+      "label": "batch17_audit_block7",
+      "sha256": "f6d99e2083436c10ea16ed0ad04ae713fb4dc86157893c16edd16e2f5f18a6c6",
+      "candidates_frozen_sha256": "565e54c7f51ad89cff6af5df12ad21769d6a8a8f7f49ef34c68fd0f4a8bb680b",
+      "cumulative_log_blocks1_7_sha256": "19d73538635b25939e540428a56178f2eaac987dfacb9e01ffef7df748ed79c9",
+      "surahs": [
+        46,
+        11,
+        101,
+        53,
+        65,
+        104,
+        89,
+        110,
+        113,
+        4
+      ],
+      "received": "2026-12-06"
     }
   ]
 }
