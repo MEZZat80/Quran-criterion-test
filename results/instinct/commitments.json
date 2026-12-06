@@ -1,122 +1,138 @@
 {
- "executor": "Claude-instinct",
- "rule": "Contents are sealed (R5): only hashes live here; the zip is kept in the maintainer's private Drive folder until every executor's Stage 4 report is committed.",
- "submissions": [
-  {
-   "label": "batch3_A7",
-   "received": "2026-12-02",
-   "zip_sha256": "86e7149274d7a7ea0026a793f714dfc3fe0b1a223dbafdd3f1fdc1aba2c0862c",
-   "reported_sha256": "86e7149274d7a7ea0026a793f714dfc3fe0b1a223dbafdd3f1fdc1aba2c0862c",
-   "match": true,
-   "files": {
-    "results/batch3/batch3_note.md": "aeabc866fa3381ba6f491a1464a50b9b0f22907288614d7e0bfd4ed0d114d69f",
-    "results/batch3/A7_matrix_coder1.csv": "ae097a65735002cb5176df7ffbf718dac45a90242699c05a77d4890d84578547"
-   },
-   "note": "A7 control rows only, primary + sensitivity. Single coder, aware of hypothesis, preliminary. Quran rows pending MD6. B2 Hebrew/Greek: not evaluable (executor capacity), per MD5. B2 and B3b not started."
-  },
-  {
-   "label": "batch3_full_A7_with_quran",
-   "received": "2026-12-02",
-   "zip_sha256": "a6245403855cf646d5e8ed63bb4f0453ecb7dbd0b20f6ea8642ca786270f44a9",
-   "reported_sha256": "a6245403855cf646d5e8ed63bb4f0453ecb7dbd0b20f6ea8642ca786270f44a9",
-   "match": true,
-   "files": {
-    "results/batch3/batch3_note.md": "aeabc866fa3381ba6f491a1464a50b9b0f22907288614d7e0bfd4ed0d114d69f",
-    "results/batch3/A7_matrix_coder1.csv": "ae097a65735002cb5176df7ffbf718dac45a90242699c05a77d4890d84578547",
-    "results/batch3_quran/deviations_batch3_quran.md": "0a694047e163d309b8751a3e75d5df318e778f6d13d57357bdf34f45ee6ba3db",
-    "results/batch3_quran/A7_quran_rows_coder1.csv": "94fcf20aedb567416b73628c26f84785fadb430a9436499dca56bfad6ed53a96"
-   },
-   "note": "A7 Quran rows (Q4:82, Q2:23) by MD6 in a separate file, deviation logged. Control files byte-identical to batch3."
-  },
-  {
-   "label": "batch4_B2_setup",
-   "received": "2026-12-02",
-   "zip_sha256": "906f876d4aa3abdc3f62887ecc252d83ca9956559ec718fdfe820bf84e0cf54a",
-   "reported_sha256": "906f876d4aa3abdc3f62887ecc252d83ca9956559ec718fdfe820bf84e0cf54a",
-   "match": true,
-   "files": {
-    "results/batch4_b2/b2_candidate_entity_families_hashed_order.csv": "1ab723778de0d6488c531e6ffacfb7a936f0a54ee864f193c871ff6f2e21763b",
-    "results/batch4_b2/B2_status.md": "983c8e9f908b82fb0de7214b74bd804fa8477e1506fbb7620d79e300ae1a3525",
-    "results/batch4_b2/A4_lam_check.md": "eaf1c7c75923c4c8a3e304866a9c15f27b54bc61f0d462927745d2bf14330ba3",
-    "results/batch2/A4_lam_check.md": "eaf1c7c75923c4c8a3e304866a9c15f27b54bc61f0d462927745d2bf14330ba3"
-   },
-   "note": "A4 lam check (MD3), B2 entity list in MD4 order (59 entities). No B2 result."
-  },
-  {
-   "label": "batch5_B2_block1",
-   "received": "2026-12-02",
-   "zip_sha256": "4b47ce6553a2ee8f952fd8a66a9aa9ab31f69ab3fa54d6624a44880aca51693f",
-   "reported_sha256": "4b47ce6553a2ee8f952fd8a66a9aa9ab31f69ab3fa54d6624a44880aca51693f",
-   "match": true,
-   "files": {
-    "batch5_b2_block1/B2_block1_propositions_coder1.csv": "3cd0a485701851f3bba159889878da9bb739469da11364ad6b0d9e23e07d93d8",
-    "batch5_b2_block1/code_b1.py": "954cbe03e6143dc96ac87a9ee02d932c65b87895f37e0b37353cd8efecf1e53f",
-    "batch5_b2_block1/B2_block1_pairs_coder1.csv": "6ae401a2636e3c678f85b91791c6c2f3162e1e0e1b665df96bec17e0314ee5fd",
-    "batch5_b2_block1/deviations_block1.md": "47729ed10f7223c9b361ba4d2bfcdddfa24c518d4ac0d1d644dee3a363447aab",
-    "batch5_b2_block1/coverage.json": "081560e814b5ff53ea430fdd5e5361b0c5fffceee549d6c3381a67b7d8e7b3d2",
-    "batch5_b2_block1/block1_families_frozen.json": "40346e6c371f7822a126fd63f26c830f12a72bbb66b52b996471fa4ff7a492af",
-    "B2_entity_inclusion_rule_all59.csv": "bef93a44ba3b8ec82b924132868101c9496aedaaa3336cad62b4f4babbba1d2d",
-    "B2_entity_inclusion_rule_all59.md": "be3bca8468550d6d5d4a723af2d0e4147780ca917c2b72b5a68dc6cd5aaf564f",
-    "A4_matrix_size_estimate.json": "659533386b7d9623a56ca9fa8a494b5465788806df51fb9384bc7856fab1d553"
-   },
-   "note": "B2 block 1 (MD8, ranks 1-10): 8 entities, 9 families frozen before coding; exclusion rule applied to all 59. Quran side only; control side and coder 2 pending."
-  },
-  {
-   "label": "batch6_B2_block2",
-   "received": "2026-12-02",
-   "zip_sha256": "43cf47fd15fea87b26945c9b8e0e3a27b3129775e98d72d68ab26ab339127e0d",
-   "reported_sha256": "43cf47fd15fea87b26945c9b8e0e3a27b3129775e98d72d68ab26ab339127e0d",
-   "match": true,
-   "files": {
-    "batch6_b2_block2/B2_block2_propositions_coder1.csv": "bf0c6fc3e0085f8db8839dcd22eceefd5475805e4eea67ad31794fa4ff97a8f3",
-    "batch6_b2_block2/block2_families_frozen.json": "3e93fb2a38f49b25b0bcfce8948460915d2b2b7d5a237a19f33b373b9fdd9a7f",
-    "batch6_b2_block2/dims_b2.py": "8c1c1e1b9d0fa2479479f9e1d710f6135c808dd8738e87ee8835139aca9749bd",
-    "batch6_b2_block2/deviations_block2.md": "74ddcebd5d389dc23792e60174af3fbfeea76c434a0f8a14e8de68ca8fbe00b8",
-    "batch6_b2_block2/pairs_b2.py": "b24e624c4bac7052dfe949f35f6f2070a06da9cc06c8bacd9bb6d4425b565852",
-    "batch6_b2_block2/dimensions_frozen.json": "1af548f025fe49ff91321a42a6abad7f8b95e2193312e9b93ea5b8d584801b85",
-    "batch6_b2_block2/B2_block2_pairs_coder1.csv": "0af3e4ec085d34fece38048eff4badcaf6abe8ae37b2d33a005036a72ece7610",
-    "batch6_b2_block2/coverage.json": "2e369191f39ed91c3ca45b0d71e7b0d70d6b55b5152ecbc2248a93454392d678",
-    "batch6_b2_block2/exceptions_staged.json": "25d6955de04615dda4f445b7e8707d1675f057b906c6bd005be13f11738baca6"
-   },
-   "note": "B2 block 2 (ranks 11-20): 7 entities, 7 families frozen; Yusuf/Yaqub single-surah group. Deviation: exception-code file not hashed before pair coding."
-  },
-  {
-   "label": "batch7_B2_block3",
-   "received": "2026-12-02",
-   "zip_sha256": "ec6eb95110c9ecd78e8a607220764b3963d288fea2b31c81e7b8933bdd97ec0d",
-   "reported_sha256": "ec6eb95110c9ecd78e8a607220764b3963d288fea2b31c81e7b8933bdd97ec0d",
-   "match": true,
-   "files": {
-    "batch7_b2_block3/exceptions_frozen.json": "3c20eb1153d095f531aee5c0ecfe1fcec38ad5af6c9ebedf6b40c495390878e9",
-    "batch7_b2_block3/pairs_b3.py": "1637383cf12d51572fe7320e9269e5b6ef26d721dd39342f619af89c7d0ecf32",
-    "batch7_b2_block3/notes_block3.md": "2eac4c270f929342bed646539a1a3e82fe782d0cd279e0afc00db009d7b4bd95",
-    "batch7_b2_block3/block3_families_frozen.json": "4252a5ef2497eccedba5f8e7167b24e6b1ced173798abb64d931565fa64987b5",
-    "batch7_b2_block3/B2_block3_pairs_coder1.csv": "13453d1b4aa4b780fb666a337b3ae47cac36857ebc17ac85af658850387bbab7",
-    "batch7_b2_block3/dimensions_frozen.json": "9a03397aad2b201cbbc10be42245d52c886b76faee8caf05902301e654efa31e",
-    "batch7_b2_block3/dims_b3.py": "c883e93fc78b30b46cf2cc00a04083ca3308536dfa8015a75ad96d4369008f2d",
-    "batch7_b2_block3/coverage.json": "11fd42ab191497b84a276643353440807e95f4e9a7d903d8e2eafe17e580091b",
-    "batch7_b2_block3/B2_block3_propositions_coder1.csv": "c873a269c18ecfecca497ab4e7caf58e7fa204ef7f3ced89b6df5367a2de66c8"
-   },
-   "note": "B2 block 3 (ranks 21-30): 6 entities, 3 families coded; families, dimensions, hashed exceptions, then coding; no deviation reported."
-  },
-  {
-   "label": "batch9_B2_block5",
-   "received": "2026-12-03",
-   "zip_sha256": "52780a44bacc229c26624d1e8c1b2188f2517066159ba4566505a8928c1da0ea",
-   "reported_sha256": "52780a44bacc229c26624d1e8c1b2188f2517066159ba4566505a8928c1da0ea",
-   "match": true,
-   "files": {
-    "results/batch9_b2_block5/exceptions_frozen.json": "174f9299ce189be84d5a44b52d83b60d035eb7f0a6f6641f69526d71cefd6bea",
-    "results/batch9_b2_block5/block5_families_frozen.json": "b247b8c804312a4891034d8dc36d06d610b809de9a8623e4634aef9376c46862",
-    "results/batch9_b2_block5/pairs_b5.py": "52e562e8cf51380fbdce4d4f6a902c5248e453edad5afbace6524ee650301a77",
-    "results/batch9_b2_block5/B2_block5_pairs_coder1.csv": "e1945bbce0fd78e30fbbad3ded44690629ead5a9b218712facc283b1289da977",
-    "results/batch9_b2_block5/dimensions_frozen.json": "df8d68df18d4783bc866220fe6dfba9ef8fe8bb7249268e5fb8a2e874699f3e2",
-    "results/batch9_b2_block5/deviations_block5.md": "bf31720fd0907d93307a26a7d28cabc323258b7de217e2dd82570329129be817",
-    "results/batch9_b2_block5/coverage.json": "aa69c8e2c1fc047f2206fe5cec44b9e4cc9eff36fdc0d4557773d8a42569f54a",
-    "results/batch9_b2_block5/B2_block5_propositions_coder1.csv": "439ceab7870eed88bd0c8c23243f745264af17f58fe742409c561073175993b8",
-    "results/batch9_b2_block5/dims_b5.py": "cd1f7f5a0750271a15c7444c219ddaa2b95e23717735eb20c1382d8a974ec115"
-   },
-   "note": "B2 block 5 (ranks 41-50): new families Tubba and Ibrahim (3 event groups, declared overlaps). Executor disclosed workspace wipe between blocks 4 and 5: frozen files rebuilt, hashes matched except block-2 dimensions file (original sealed in batch6 zip, which prevails). Executor stays on registration state at 22952f3. Block 4 zip (batch8) not yet received by maintainer."
-  }
- ]
+  "executor": "Claude-instinct",
+  "rule": "Contents are sealed (R5): only hashes live here; the zip is kept in the maintainer's private Drive folder until every executor's Stage 4 report is committed.",
+  "submissions": [
+    {
+      "label": "batch3_A7",
+      "received": "2026-12-02",
+      "zip_sha256": "86e7149274d7a7ea0026a793f714dfc3fe0b1a223dbafdd3f1fdc1aba2c0862c",
+      "reported_sha256": "86e7149274d7a7ea0026a793f714dfc3fe0b1a223dbafdd3f1fdc1aba2c0862c",
+      "match": true,
+      "files": {
+        "results/batch3/batch3_note.md": "aeabc866fa3381ba6f491a1464a50b9b0f22907288614d7e0bfd4ed0d114d69f",
+        "results/batch3/A7_matrix_coder1.csv": "ae097a65735002cb5176df7ffbf718dac45a90242699c05a77d4890d84578547"
+      },
+      "note": "A7 control rows only, primary + sensitivity. Single coder, aware of hypothesis, preliminary. Quran rows pending MD6. B2 Hebrew/Greek: not evaluable (executor capacity), per MD5. B2 and B3b not started."
+    },
+    {
+      "label": "batch3_full_A7_with_quran",
+      "received": "2026-12-02",
+      "zip_sha256": "a6245403855cf646d5e8ed63bb4f0453ecb7dbd0b20f6ea8642ca786270f44a9",
+      "reported_sha256": "a6245403855cf646d5e8ed63bb4f0453ecb7dbd0b20f6ea8642ca786270f44a9",
+      "match": true,
+      "files": {
+        "results/batch3/batch3_note.md": "aeabc866fa3381ba6f491a1464a50b9b0f22907288614d7e0bfd4ed0d114d69f",
+        "results/batch3/A7_matrix_coder1.csv": "ae097a65735002cb5176df7ffbf718dac45a90242699c05a77d4890d84578547",
+        "results/batch3_quran/deviations_batch3_quran.md": "0a694047e163d309b8751a3e75d5df318e778f6d13d57357bdf34f45ee6ba3db",
+        "results/batch3_quran/A7_quran_rows_coder1.csv": "94fcf20aedb567416b73628c26f84785fadb430a9436499dca56bfad6ed53a96"
+      },
+      "note": "A7 Quran rows (Q4:82, Q2:23) by MD6 in a separate file, deviation logged. Control files byte-identical to batch3."
+    },
+    {
+      "label": "batch4_B2_setup",
+      "received": "2026-12-02",
+      "zip_sha256": "906f876d4aa3abdc3f62887ecc252d83ca9956559ec718fdfe820bf84e0cf54a",
+      "reported_sha256": "906f876d4aa3abdc3f62887ecc252d83ca9956559ec718fdfe820bf84e0cf54a",
+      "match": true,
+      "files": {
+        "results/batch4_b2/b2_candidate_entity_families_hashed_order.csv": "1ab723778de0d6488c531e6ffacfb7a936f0a54ee864f193c871ff6f2e21763b",
+        "results/batch4_b2/B2_status.md": "983c8e9f908b82fb0de7214b74bd804fa8477e1506fbb7620d79e300ae1a3525",
+        "results/batch4_b2/A4_lam_check.md": "eaf1c7c75923c4c8a3e304866a9c15f27b54bc61f0d462927745d2bf14330ba3",
+        "results/batch2/A4_lam_check.md": "eaf1c7c75923c4c8a3e304866a9c15f27b54bc61f0d462927745d2bf14330ba3"
+      },
+      "note": "A4 lam check (MD3), B2 entity list in MD4 order (59 entities). No B2 result."
+    },
+    {
+      "label": "batch5_B2_block1",
+      "received": "2026-12-02",
+      "zip_sha256": "4b47ce6553a2ee8f952fd8a66a9aa9ab31f69ab3fa54d6624a44880aca51693f",
+      "reported_sha256": "4b47ce6553a2ee8f952fd8a66a9aa9ab31f69ab3fa54d6624a44880aca51693f",
+      "match": true,
+      "files": {
+        "batch5_b2_block1/B2_block1_propositions_coder1.csv": "3cd0a485701851f3bba159889878da9bb739469da11364ad6b0d9e23e07d93d8",
+        "batch5_b2_block1/code_b1.py": "954cbe03e6143dc96ac87a9ee02d932c65b87895f37e0b37353cd8efecf1e53f",
+        "batch5_b2_block1/B2_block1_pairs_coder1.csv": "6ae401a2636e3c678f85b91791c6c2f3162e1e0e1b665df96bec17e0314ee5fd",
+        "batch5_b2_block1/deviations_block1.md": "47729ed10f7223c9b361ba4d2bfcdddfa24c518d4ac0d1d644dee3a363447aab",
+        "batch5_b2_block1/coverage.json": "081560e814b5ff53ea430fdd5e5361b0c5fffceee549d6c3381a67b7d8e7b3d2",
+        "batch5_b2_block1/block1_families_frozen.json": "40346e6c371f7822a126fd63f26c830f12a72bbb66b52b996471fa4ff7a492af",
+        "B2_entity_inclusion_rule_all59.csv": "bef93a44ba3b8ec82b924132868101c9496aedaaa3336cad62b4f4babbba1d2d",
+        "B2_entity_inclusion_rule_all59.md": "be3bca8468550d6d5d4a723af2d0e4147780ca917c2b72b5a68dc6cd5aaf564f",
+        "A4_matrix_size_estimate.json": "659533386b7d9623a56ca9fa8a494b5465788806df51fb9384bc7856fab1d553"
+      },
+      "note": "B2 block 1 (MD8, ranks 1-10): 8 entities, 9 families frozen before coding; exclusion rule applied to all 59. Quran side only; control side and coder 2 pending."
+    },
+    {
+      "label": "batch6_B2_block2",
+      "received": "2026-12-02",
+      "zip_sha256": "43cf47fd15fea87b26945c9b8e0e3a27b3129775e98d72d68ab26ab339127e0d",
+      "reported_sha256": "43cf47fd15fea87b26945c9b8e0e3a27b3129775e98d72d68ab26ab339127e0d",
+      "match": true,
+      "files": {
+        "batch6_b2_block2/B2_block2_propositions_coder1.csv": "bf0c6fc3e0085f8db8839dcd22eceefd5475805e4eea67ad31794fa4ff97a8f3",
+        "batch6_b2_block2/block2_families_frozen.json": "3e93fb2a38f49b25b0bcfce8948460915d2b2b7d5a237a19f33b373b9fdd9a7f",
+        "batch6_b2_block2/dims_b2.py": "8c1c1e1b9d0fa2479479f9e1d710f6135c808dd8738e87ee8835139aca9749bd",
+        "batch6_b2_block2/deviations_block2.md": "74ddcebd5d389dc23792e60174af3fbfeea76c434a0f8a14e8de68ca8fbe00b8",
+        "batch6_b2_block2/pairs_b2.py": "b24e624c4bac7052dfe949f35f6f2070a06da9cc06c8bacd9bb6d4425b565852",
+        "batch6_b2_block2/dimensions_frozen.json": "1af548f025fe49ff91321a42a6abad7f8b95e2193312e9b93ea5b8d584801b85",
+        "batch6_b2_block2/B2_block2_pairs_coder1.csv": "0af3e4ec085d34fece38048eff4badcaf6abe8ae37b2d33a005036a72ece7610",
+        "batch6_b2_block2/coverage.json": "2e369191f39ed91c3ca45b0d71e7b0d70d6b55b5152ecbc2248a93454392d678",
+        "batch6_b2_block2/exceptions_staged.json": "25d6955de04615dda4f445b7e8707d1675f057b906c6bd005be13f11738baca6"
+      },
+      "note": "B2 block 2 (ranks 11-20): 7 entities, 7 families frozen; Yusuf/Yaqub single-surah group. Deviation: exception-code file not hashed before pair coding."
+    },
+    {
+      "label": "batch7_B2_block3",
+      "received": "2026-12-02",
+      "zip_sha256": "ec6eb95110c9ecd78e8a607220764b3963d288fea2b31c81e7b8933bdd97ec0d",
+      "reported_sha256": "ec6eb95110c9ecd78e8a607220764b3963d288fea2b31c81e7b8933bdd97ec0d",
+      "match": true,
+      "files": {
+        "batch7_b2_block3/exceptions_frozen.json": "3c20eb1153d095f531aee5c0ecfe1fcec38ad5af6c9ebedf6b40c495390878e9",
+        "batch7_b2_block3/pairs_b3.py": "1637383cf12d51572fe7320e9269e5b6ef26d721dd39342f619af89c7d0ecf32",
+        "batch7_b2_block3/notes_block3.md": "2eac4c270f929342bed646539a1a3e82fe782d0cd279e0afc00db009d7b4bd95",
+        "batch7_b2_block3/block3_families_frozen.json": "4252a5ef2497eccedba5f8e7167b24e6b1ced173798abb64d931565fa64987b5",
+        "batch7_b2_block3/B2_block3_pairs_coder1.csv": "13453d1b4aa4b780fb666a337b3ae47cac36857ebc17ac85af658850387bbab7",
+        "batch7_b2_block3/dimensions_frozen.json": "9a03397aad2b201cbbc10be42245d52c886b76faee8caf05902301e654efa31e",
+        "batch7_b2_block3/dims_b3.py": "c883e93fc78b30b46cf2cc00a04083ca3308536dfa8015a75ad96d4369008f2d",
+        "batch7_b2_block3/coverage.json": "11fd42ab191497b84a276643353440807e95f4e9a7d903d8e2eafe17e580091b",
+        "batch7_b2_block3/B2_block3_propositions_coder1.csv": "c873a269c18ecfecca497ab4e7caf58e7fa204ef7f3ced89b6df5367a2de66c8"
+      },
+      "note": "B2 block 3 (ranks 21-30): 6 entities, 3 families coded; families, dimensions, hashed exceptions, then coding; no deviation reported."
+    },
+    {
+      "label": "batch9_B2_block5",
+      "received": "2026-12-03",
+      "zip_sha256": "52780a44bacc229c26624d1e8c1b2188f2517066159ba4566505a8928c1da0ea",
+      "reported_sha256": "52780a44bacc229c26624d1e8c1b2188f2517066159ba4566505a8928c1da0ea",
+      "match": true,
+      "files": {
+        "results/batch9_b2_block5/exceptions_frozen.json": "174f9299ce189be84d5a44b52d83b60d035eb7f0a6f6641f69526d71cefd6bea",
+        "results/batch9_b2_block5/block5_families_frozen.json": "b247b8c804312a4891034d8dc36d06d610b809de9a8623e4634aef9376c46862",
+        "results/batch9_b2_block5/pairs_b5.py": "52e562e8cf51380fbdce4d4f6a902c5248e453edad5afbace6524ee650301a77",
+        "results/batch9_b2_block5/B2_block5_pairs_coder1.csv": "e1945bbce0fd78e30fbbad3ded44690629ead5a9b218712facc283b1289da977",
+        "results/batch9_b2_block5/dimensions_frozen.json": "df8d68df18d4783bc866220fe6dfba9ef8fe8bb7249268e5fb8a2e874699f3e2",
+        "results/batch9_b2_block5/deviations_block5.md": "bf31720fd0907d93307a26a7d28cabc323258b7de217e2dd82570329129be817",
+        "results/batch9_b2_block5/coverage.json": "aa69c8e2c1fc047f2206fe5cec44b9e4cc9eff36fdc0d4557773d8a42569f54a",
+        "results/batch9_b2_block5/B2_block5_propositions_coder1.csv": "439ceab7870eed88bd0c8c23243f745264af17f58fe742409c561073175993b8",
+        "results/batch9_b2_block5/dims_b5.py": "cd1f7f5a0750271a15c7444c219ddaa2b95e23717735eb20c1382d8a974ec115"
+      },
+      "note": "B2 block 5 (ranks 41-50): new families Tubba and Ibrahim (3 event groups, declared overlaps). Executor disclosed workspace wipe between blocks 4 and 5: frozen files rebuilt, hashes matched except block-2 dimensions file (original sealed in batch6 zip, which prevails). Executor stays on registration state at 22952f3. Block 4 zip (batch8) not yet received by maintainer."
+    },
+    {
+      "label": "batch8_B2_block4",
+      "sha256": "5e2f312560ce174e625a2db39363ba88ee7398168eaaa3655aa71692f26738d3",
+      "files": 10,
+      "inner_file_dates": "2026-12-02",
+      "received": "2026-12-06",
+      "note": "delivered after batch9; inner timestamps precede block5, order MD4/MD8 preserved"
+    },
+    {
+      "label": "batch10_B2_block6",
+      "sha256": "050960d9cdd86edb8a4c7797d710838927fd64ed370bccc7023133a9f1d5677a",
+      "files": 10,
+      "inner_file_dates": "2026-12-03",
+      "received": "2026-12-06",
+      "note": "last entity block (ranks 51-59); coding start/end logged per MD9"
+    }
+  ]
 }
