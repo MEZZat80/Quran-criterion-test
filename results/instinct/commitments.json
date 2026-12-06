@@ -406,6 +406,19 @@
         "FATH_CONQUEST"
       ],
       "received": "2026-12-06"
+    },
+    {
+      "label": "batch26_newfam_block4_viewA_end",
+      "sha256": "42677b0ef3d1ed61fea14cdc661ff648268587426af7e09a40815683dd3e7da4",
+      "inputs_frozen_sha256": "c12fb1d47cd943fa160fac4f8226505cb53a0ef0e30bec0b7ed8c01429eae1bd",
+      "dimensions_sha256": "6aa6233e73c0e250e7f70cc0992ac101e62828a610828f162900d5d2b6c85b8a",
+      "propositions_sha256": "0ce62b4bf74a4f237bb9c90f0e7017dcf19821221b9b8619938c2461bb889ba0",
+      "exceptions_sha256": "3dc250bf7928d650056e1a1f51a3f2a707be8ec543cae19abeb76f02ec842b24",
+      "families": [
+        "COVENANT_PROPHETS",
+        "BADR"
+      ],
+      "received": "2026-12-06"
     }
   ]
 }
