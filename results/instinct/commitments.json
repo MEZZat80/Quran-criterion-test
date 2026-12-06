@@ -152,6 +152,25 @@
       ],
       "received": "2026-12-06",
       "note": "unnamed-stories audit block 1; block unit set by MD12 after block 1 started"
+    },
+    {
+      "label": "batch12_audit_block2",
+      "sha256": "8a45754999c4a1690dfa36667c852293c406ad31d422c212d9fe45b343c1eefa",
+      "candidates_frozen_sha256": "80372c45e4486a985c65619b4f1d04ed4b4b41f3fbfb5e7dc637eb9469051f88",
+      "surahs": [
+        40,
+        87,
+        8,
+        26,
+        64,
+        44,
+        50,
+        85,
+        42,
+        6
+      ],
+      "received": "2026-12-06",
+      "note": "unnamed-stories audit block 2; a discarded draft candidates file preceded reading surah 6 (disclosed in notes)"
     }
   ]
 }
