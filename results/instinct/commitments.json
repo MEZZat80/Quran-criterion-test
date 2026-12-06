@@ -133,6 +133,25 @@
       "inner_file_dates": "2026-12-03",
       "received": "2026-12-06",
       "note": "last entity block (ranks 51-59); coding start/end logged per MD9"
+    },
+    {
+      "label": "batch11_audit_block1",
+      "sha256": "84c1917abb983794417a5b4b5a174c8f9b397c1f63e097751d2049f6ec718025",
+      "candidates_frozen_sha256": "28a32ac5dc243c3695b99c6fad9579a4453ec14c54fcb70e7e336fa0c5b5e8db",
+      "surahs": [
+        57,
+        23,
+        56,
+        83,
+        36,
+        99,
+        75,
+        86,
+        20,
+        93
+      ],
+      "received": "2026-12-06",
+      "note": "unnamed-stories audit block 1; block unit set by MD12 after block 1 started"
     }
   ]
 }
