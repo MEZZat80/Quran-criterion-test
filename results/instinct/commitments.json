@@ -328,6 +328,27 @@
         77
       ],
       "received": "2026-12-06"
+    },
+    {
+      "label": "batch21_audit_block11_plus_MD14A_backfill",
+      "sha256": "d4ec7365e8e70098686e04cf0ad849e177e1f2eb1dc5ca3ae25bf0e8d4017601",
+      "md14A_flagged_log_blocks1_10_sha256": "77f6c8f5757229530b579a1baf7a1c6d142d2b202d855684a6eea3f8579e9ad1",
+      "candidates_frozen_sha256": "9d6aa36ad6bfbc8d109aea2ea941b70e6890f1cb8992ef83e01b1c6a0433f0b2",
+      "cumulative_log_blocks1_11_sha256": "764ea53dfcf7e7a267f2882534267eef6a0057c68a32399e6df6e7560be9fd83",
+      "surahs": [
+        5,
+        48,
+        61,
+        72,
+        33,
+        12,
+        76,
+        102,
+        24,
+        28
+      ],
+      "received": "2026-12-06",
+      "note": "frozen coded families corrected to 25 (F26 AYYUB was missing from executor check scripts); blocks 6-10 notes said 24"
     }
   ]
 }
