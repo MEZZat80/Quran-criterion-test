@@ -58095,6 +58095,27 @@
       "sha256": "4420cf7e2b6028bb619c01f230ca48dd6a76bc9a94ca2561c1a5a316d04397d1",
       "received": "2026-12-06",
       "verified_by_maintainer": true
+    },
+    {
+      "label": "axis1_batch16a",
+      "sha256": "7a8f9be7e8d984f9106304a7127a1c7902393d900f21cc37f723bf28ec238e64",
+      "received": "2026-12-06",
+      "verified_by_maintainer": true,
+      "note": "ranks 361-370, coded 16:12-16:17 NY"
+    },
+    {
+      "label": "axis1_batch16b",
+      "sha256": "cc9c4c46c6e90ed577f46e4ed024bcd9df79a210f116b29e36f5c86e71da1d9d",
+      "received": "2026-12-06",
+      "verified_by_maintainer": true,
+      "note": "ranks 371-380, coded 16:18-16:20 NY; speed-flagged to coder-2 (MD9)"
+    },
+    {
+      "label": "S9_blind_pack_supp3",
+      "sha256": "dd3bfd8c71ebd42a329f5b84fe10ab4f39e1206bac1d0971543acfd24433b128",
+      "received": "2026-12-06",
+      "verified_by_maintainer": true,
+      "note": "inferential roots ranks 365-379; salt hash committed 2f5e145a before build"
     }
   ],
   "maintainer_notes": [
