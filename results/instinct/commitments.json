@@ -378,6 +378,20 @@
         "CHRISTIANS_EYES_OVERFLOW"
       ],
       "received": "2026-12-06"
+    },
+    {
+      "label": "batch24_newfam_block2",
+      "sha256": "433a87dbfe9ad2c72cc30a24f86a6b80792f01e16e2d79554957dcdc175451d3",
+      "inputs_frozen_sha256": "edf4c21bd3a1e30647813244522ca6155b197d2957a60945cc8f75de509e92ca",
+      "dimensions_sha256": "06ad1253d58f9a9a115927edbf38fbfe3d07516a3cd0470f256baede88186174",
+      "propositions_sha256": "9ac6ccff496e2a2b95b2f7fcf3e76eceff0ad1e131eb9b410479f0a9e0331d3f",
+      "exceptions_sha256": "3c46be3060d28940d3dbd646b84504048d49febee2b71a8bf99d282cc194aa99",
+      "families": [
+        "SABBATH_BREAKERS",
+        "RASS",
+        "IDRIS_DHULKIFL"
+      ],
+      "received": "2026-12-06"
     }
   ]
 }
