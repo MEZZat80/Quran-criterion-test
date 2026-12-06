@@ -211,6 +211,26 @@
       ],
       "received": "2026-12-06",
       "note": "key-freeze rule applied; first 23 entries unchanged"
+    },
+    {
+      "label": "batch15_audit_block5",
+      "sha256": "3ce9f5e7d3b4f0489dcee5c96350aebb406552413e7714112f512b8a603bcece",
+      "candidates_frozen_sha256": "93cd4915fa2861dbed49ba15cbeb6e9418afab673d4c0ead011289f7964dd5a3",
+      "cumulative_log_blocks1_5_sha256": "69a56fc75b34870a710663891f6f4fe9407e0c84e2f33e53480840618ac49464",
+      "surahs": [
+        103,
+        71,
+        106,
+        81,
+        2,
+        91,
+        41,
+        30,
+        100,
+        21
+      ],
+      "received": "2026-12-06",
+      "note": "key freeze applied; first 35 entries unchanged"
     }
   ]
 }
