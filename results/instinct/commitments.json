@@ -392,6 +392,20 @@
         "IDRIS_DHULKIFL"
       ],
       "received": "2026-12-06"
+    },
+    {
+      "label": "batch25_newfam_block3",
+      "sha256": "9924be759b0a62cd382284d9d50e75b9cb230d70b9d336abe6a1fc3191c552ec",
+      "inputs_frozen_sha256": "1ec0267ff4bcc380bd9d9b53a0d31a5efb2b5cda1a3b894d7b76ee6992514d4f",
+      "dimensions_sha256": "d9c34486b69e2709968baceafa96435ec95c448c00025af7e56fd43c1cc6a9a6",
+      "propositions_sha256": "fcbef5d121b7ea427f860a0589cda9686d586cc876fde211150a96f8dcdb34ca",
+      "exceptions_sha256": "3415c8184d75ca4e8443602ea4a9d65a2ad7600c8fa2b471e8a593c555460e89",
+      "families": [
+        "JIBRIL_VISION",
+        "PLOT_EXPEL_PROPHET",
+        "FATH_CONQUEST"
+      ],
+      "received": "2026-12-06"
     }
   ]
 }
