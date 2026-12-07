@@ -458,6 +458,21 @@
         "GOSPEL_DEATH_OF_JOHN_BAPTIST"
       ],
       "received": "2026-12-07"
+    },
+    {
+      "label": "translated, multi-editor, non-Arabic control",
+      "sha256": "ec340521b7a9b43e36d6e463f089bd77090ec6366b33112e9be5ccdb78dcd4eb",
+      "inputs_frozen_sha256": "843bf58e90e14e86b4a477cfd7ee14d0db933746baf49b9ee83cf00219b545cd",
+      "dimensions_sha256": "27527bc2fa0c678080df74004166410a48751de9118909d5b1a6e9c4c85bfb7f",
+      "propositions_sha256": "eee6de88cfd6720a1e6ee0c7c1c5936a0e17be1f2c5bec117458ec12f9e8bded",
+      "exceptions_sha256": "3d819a0524e0fbea722f4fd5a9aa7d46b5b5b038f2f7a337e16381b99d1edfad",
+      "units": [
+        "GOSPEL_FIG_TREE_CURSED",
+        "GOSPEL_BOY_WITH_SPIRIT",
+        "GOSPEL_TRIUMPHAL_ENTRY"
+      ],
+      "received": "2026-12-07",
+      "note": "batch31 not received by maintainer"
     }
   ]
 }
