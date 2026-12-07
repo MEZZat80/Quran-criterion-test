@@ -444,6 +444,20 @@
       "units": 63,
       "received": "2026-12-07",
       "note": "maintainer inspected unit list only (pre-coding); confirmed with both-ways rule for Lk 7:36-50 and Jn 4:46-54"
+    },
+    {
+      "label": "translated, multi-editor, non-Arabic control",
+      "sha256": "00420b7b6d21b89e605d8a28d5c2ace1dbfaa6f2334d57392e54e13c2ac335c9",
+      "inputs_frozen_sha256": "3a53c43e0b254e94be5c3c8837d27e1f009e3ee897ce7e71140f9a62385de01e",
+      "dimensions_sha256": "b5dfe36c0057330ded56b3b9c01f6abc9bda85e237237a1555dc507e1e4f0b5a",
+      "propositions_sha256": "1aae18e89c6641156de48222ea2d0ac32b9ba82dcbf5283ec3499b4e59fc45e0",
+      "exceptions_sha256": "df27dfa31b370c33f18cfbd93caac7ebec72bb2bc9b2d666bcedea51c4ac2023",
+      "units": [
+        "GOSPEL_HEALINGS_AT_EVENING",
+        "GOSPEL_TEMPLE_CLEANSING",
+        "GOSPEL_DEATH_OF_JOHN_BAPTIST"
+      ],
+      "received": "2026-12-07"
     }
   ]
 }
