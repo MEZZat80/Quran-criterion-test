@@ -853,6 +853,111 @@
       "original_reader_otxt_py_sha256": "aac30b14c9cf0bd260404415124f9df96e99cddbb804a34db1ca95619ed58f0f",
       "received": "2026-12-07",
       "verified_by_maintainer": true
+    },
+    {
+      "label": "batch54_v2_md5_block1",
+      "sha256": "74b90836b17d5552898e0ddd5dd9840ee8031beb6f900143304ec32e0a0b165b",
+      "inputs_frozen_sha256": "461ab6563ff0973922da5f434cd04b9a658972c974bfd810d39dcbbd813aa806",
+      "dimensions_sha256": "f734733c14c968dd5d33799de4b390a509595277919c71b9f6e8bc1ae47fc608",
+      "propositions_sha256": "0ddfa5c726be7afc88ba7678f145a04e5907cbdcf2844636d9ea81962836c40e",
+      "exceptions_sha256": "a2a9302f2136f2bd2a7f0f0fafa52608091c8e771ceb2653ad0e809758718d0c",
+      "units": [
+        "GOSPEL_HEALINGS_AT_EVENING",
+        "GOSPEL_TEMPLE_CLEANSING",
+        "GOSPEL_DEATH_OF_JOHN_BAPTIST"
+      ],
+      "label_ctrl": "original-language sensitivity (MD5): WLC / Nestle 1904; primary remains Van Dyck",
+      "original_reader_otxt_py_sha256": "aac30b14c9cf0bd260404415124f9df96e99cddbb804a34db1ca95619ed58f0f",
+      "supersedes": "batch54_md5_block1",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch55_v2_md5_block2",
+      "sha256": "290f2bd11681f32450010a77b208d3063ef03aff7283115be0561aa3427035cb",
+      "inputs_frozen_sha256": "7235708b6ff7cff64c164bd8e2259485d837e0cc21549667465836bd41a41108",
+      "dimensions_sha256": "b4d587b56d87f4a0f0f1ee871a9e93239ebbac69c7ebe012f7da65d9a82485da",
+      "propositions_sha256": "21998f385d8cf1aac0179cf45bcf1f918cb90d80d4372d8f7bc6a8f95a93543d",
+      "exceptions_sha256": "4893177a62f14cc286f038d6db8675a1d14ecaed01e0af14a09ea117eed6df9b",
+      "units": [
+        "GOSPEL_FIG_TREE_CURSED",
+        "GOSPEL_BOY_WITH_SPIRIT",
+        "GOSPEL_TRIUMPHAL_ENTRY"
+      ],
+      "label_ctrl": "original-language sensitivity (MD5): WLC / Nestle 1904; primary remains Van Dyck",
+      "original_reader_otxt_py_sha256": "aac30b14c9cf0bd260404415124f9df96e99cddbb804a34db1ca95619ed58f0f",
+      "supersedes": "batch55_md5_block2",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch56_v2_md5_block3",
+      "sha256": "e70a8b4f394f2ef0eb7deb65ca989afcf1de37caff0fec8e1b2bf0f0166781aa",
+      "inputs_frozen_sha256": "b0ab2ce38e5a3b91023adcea89056c7fcfb5c59915932c001c71f2a51c02ebad",
+      "dimensions_sha256": "afa72285598f229281c069135e2519af34a191273454e7a4fac3fd2825c76b1f",
+      "propositions_sha256": "3161dfe0331768385140d89e37cde529a4e8574723d9610f9d8981e4ad77b3b5",
+      "exceptions_sha256": "972e6fcd2191d99c01dee2f382d53cc2bdfc363f2b05f3b08aa82f9f27f695e2",
+      "units": [
+        "GEN_COVENANT_WITH_ABRAHAM",
+        "GOSPEL_BURIAL",
+        "GOSPEL_CHILDREN_BLESSED"
+      ],
+      "label_ctrl": "original-language sensitivity (MD5): WLC / Nestle 1904; primary remains Van Dyck",
+      "original_reader_otxt_py_sha256": "aac30b14c9cf0bd260404415124f9df96e99cddbb804a34db1ca95619ed58f0f",
+      "supersedes": "batch56_md5_block3",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch57_md5_block4",
+      "sha256": "e3f648840a735d440d1d51308b34dc115fef792890f476214bdbeadcdf3d1f1f",
+      "inputs_frozen_sha256": "9b5a794cad1c6ed0d55fa39b326b030fce196e7775aa673c9fff679e7308a88d",
+      "dimensions_sha256": "3b372a31d85cdc8c11ce613d8f4f878445dea6081a17e17554cd4e8a93b0ae66",
+      "propositions_sha256": "48c5307257177e863c8438ce8daf98407fab799e6a715fe403720b8d2d1f8e24",
+      "exceptions_sha256": "e21500632494dfcf376b3e3f4a8b125eca9b80e103f62e3f1130430ba34f5259",
+      "units": [
+        "GEN_BETHEL",
+        "GEN_CAIN_AND_SETH_LINES",
+        "GOSPEL_SADDUCEES_RESURRECTION"
+      ],
+      "label_ctrl": "original-language sensitivity (MD5): WLC / Nestle 1904; primary remains Van Dyck",
+      "original_reader_otxt_py_sha256": "aac30b14c9cf0bd260404415124f9df96e99cddbb804a34db1ca95619ed58f0f",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch58_md5_block5",
+      "sha256": "ce692f9b4035c8eb5d1f1eeb37b4078ca969fbfcb4eeb37e963b3142d497ff98",
+      "inputs_frozen_sha256": "ab7daaad8187ccb26759be003ba80c2f302d0b17deb620658f6cd6a6a9b53301",
+      "dimensions_sha256": "8835daeb543a40e4935e8b2f3a031f2909ad16ed68e9e8e45bdb23336b53ced1",
+      "propositions_sha256": "983210ef7473e7ef191782db42f91dd4adae5c8bf7493a23fbc1ed50535e4231",
+      "exceptions_sha256": "ac98abd4e43797e0ef9403e939e15ce247226e3e0cc561e1b8c3f5f79a80dc35",
+      "units": [
+        "GEN_BEERSHEBA_NAMING",
+        "GOSPEL_CENTURION_SERVANT",
+        "GOSPEL_JAIRUS_DAUGHTER"
+      ],
+      "label_ctrl": "original-language sensitivity (MD5): WLC / Nestle 1904; primary remains Van Dyck",
+      "original_reader_otxt_py_sha256": "aac30b14c9cf0bd260404415124f9df96e99cddbb804a34db1ca95619ed58f0f",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch59_md5_block6",
+      "sha256": "f71bd43d30759f5bf567a96f01d4d3b72b1f06a0e0bf0ddd49a6d3f537bb8bb3",
+      "inputs_frozen_sha256": "f25c6ad3387cc290cb0edc7bb953e97d3b905d376cca4df8f9afe5ffb532b2f6",
+      "dimensions_sha256": "5fd1ffce44d743b465a23565ca1c8cd2c24052a2411f2fe94cbb63b79efead7e",
+      "propositions_sha256": "0f0846f7ad6a8d13fc392fb9be5b50cda9dc89eb14cc086f00d8668565292198",
+      "exceptions_sha256": "cc5cdccae744e4d1b1a63a56ecb6240078c39a348945b06483baf364b2ff6523",
+      "units": [
+        "GEN_ISAAC_PROMISED",
+        "GOSPEL_CRUCIFIXION",
+        "GOSPEL_HEALING_PARALYTIC"
+      ],
+      "label_ctrl": "original-language sensitivity (MD5): WLC / Nestle 1904; primary remains Van Dyck",
+      "original_reader_otxt_py_sha256": "aac30b14c9cf0bd260404415124f9df96e99cddbb804a34db1ca95619ed58f0f",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
     }
   ],
   "maintainer_notes": [
@@ -875,6 +980,10 @@
     {
       "date": "2026-12-07",
       "note": "MD5 blocks 1-3 verified; otxt.py identical across the 3 zips (aac30b14...). Textual variants (Mk 6:20, Mt 17:20, Mk 9:29, Mt 17:21) documented as text-base differences, not coding changes."
+    },
+    {
+      "date": "2026-12-07",
+      "note": "MD5 v2 blocks 1-3 verified file-by-file vs v1: frozen files and coder1 propositions/pairs byte-identical; changed only coverage.json, md5_gen.py, notes; added text_base_variants.csv. MD5 blocks 4-6 verified; otxt.py unchanged. Mt 27:35 absent_in_original, both ways."
     }
   ],
   "errata": [
