@@ -592,12 +592,64 @@
       "label_ctrl": "translated, multi-editor, non-Arabic control",
       "received": "2026-12-07",
       "verified_by_maintainer": true
+    },
+    {
+      "label": "batch41_ctrl_block11_VD",
+      "sha256": "0b4a43eadcb0f100a2264820ae77d92f28c878bd33df2c437cd48fd4c3aee41f",
+      "inputs_frozen_sha256": "bb734148e37e0ef874909ec3618eda6e181b343379dd107a5b4c5cd28f0be056",
+      "dimensions_sha256": "72a4cdb982aebd8226b319089ef3c7aa3d0105aace1187c8a35fafd85bb676a2",
+      "propositions_sha256": "01a2276acd1c954b670ddf24db7bb046c0796ec9e5c9f1b640a1f4f636c522c5",
+      "exceptions_sha256": "d757254ebdb10450ada182a16712cb32556a8e3061c9da8a2fed8ad372493552",
+      "units": [
+        "GOSPEL_FIRST_DISCIPLES_CALLED",
+        "GOSPEL_RICH_MAN",
+        "GEN_CREATION_TWO_ACCOUNTS"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch42_ctrl_block12_VD",
+      "sha256": "9bda5962ea57558372aadaaa6b659fa313196e6fd980012c6b5c1af0a1b46fe6",
+      "inputs_frozen_sha256": "b47c288f5162b7feea274cda0465061f6f396ef875b232b547d04f476b46409b",
+      "dimensions_sha256": "a2a67b880fa5191344a5321cd2a126aba1a0cca0956b3c3d8ac5602a1137cda0",
+      "propositions_sha256": "7a708b4e186680ae815e66f4823eef8fc01c2fb65152344da3cfe53376e9b6ef",
+      "exceptions_sha256": "415c9fe1a4b520e41948667404bf19b506b658343a35adf58d6d8d39b4384c13",
+      "units": [
+        "GOSPEL_TEMPTATION",
+        "GOSPEL_WALKING_ON_WATER",
+        "GOSPEL_JUDAS_AGREES_TO_BETRAY"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch43_ctrl_block13_VD",
+      "sha256": "59d3355345d87d1de7eeaf8533c28190e7528de761e89fa7645630cc6dcbd018",
+      "inputs_frozen_sha256": "0660b8697af655581f0b1a21f2346a6d415eb6fc5cd9e76bae50f2ac3ac6a306",
+      "dimensions_sha256": "f64bd6eaba9a36f31bd35bf06369b4d4ec2556e5fa94c89e55b7a8703ab5acb2",
+      "propositions_sha256": "c5a81bd1938d456d721c03fed434bc51b1b6fd52b4625d46ea3b4ab111fe8d38",
+      "exceptions_sha256": "a49858232fbbf8736ac6452a6d2fa5322131cbbe714a96184870510c0f33ace4",
+      "units": [
+        "GOSPEL_ANOINTING_AT_BETHANY",
+        "GEN_FLOOD_INTERNAL_DOUBLET",
+        "GOSPEL_LAST_SUPPER"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
     }
   ],
   "maintainer_notes": [
     {
       "date": "2026-12-07",
       "note": "Control block 4 (batch34) not received. Errata: USFM continuation-line reader fix; blocks 1-4 rechecked, only Luke 9:43 tail changed, no code changed (per executor)."
+    },
+    {
+      "date": "2026-12-07",
+      "note": "Blocks 11-13 verified. Lk 7:36-50 computed both ways (external_context). Still pending: batch34 and errata hashes."
     }
   ]
 }
