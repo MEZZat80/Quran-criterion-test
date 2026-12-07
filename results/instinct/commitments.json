@@ -640,6 +640,54 @@
       "label_ctrl": "translated, multi-editor, non-Arabic control",
       "received": "2026-12-07",
       "verified_by_maintainer": true
+    },
+    {
+      "label": "batch44_ctrl_block14_VD",
+      "sha256": "f6096c6066eb6160cc30a0edc78a72ff40fd310f9b0ade5f8590f1f944c81ade",
+      "inputs_frozen_sha256": "4449593fa0ce68a16c0893491551e10f6da4fa29fa89d31ffa94d063e3ec6ce0",
+      "dimensions_sha256": "1eeb7fab2efb5b971ce0a3e15f1b3927a2179d9e64f6bede4921fb8c3151e827",
+      "propositions_sha256": "fa0e9d52282697dec11c858c670191f1962e50b71e4a41483b79cf208ffbad41",
+      "exceptions_sha256": "59cd715bd3aa8f3dd7a75dc2cc6f70e1072b7af66fdf5f22bb7fefa7a5aa7c6e",
+      "units": [
+        "GOSPEL_ARREST",
+        "GOSPEL_NAZARETH_REJECTION",
+        "GOSPEL_CLEANSING_LEPER"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch45_ctrl_block15_VD",
+      "sha256": "dbcc4f6f128e1199c57763b64561354444661afdd5e2ad4f92214ff6957e09f4",
+      "inputs_frozen_sha256": "32bb4a63ed77a260c85c26981f8cf840c877390248fba863f742e7f0f2527fbb",
+      "dimensions_sha256": "0068f6d2450019da9ecba29bb1e05dcccd4ccede10be7a2c6bf37ef00b97f406",
+      "propositions_sha256": "d32ab40277c5efdb842391e10a24e129f5a83807fdb760d80d78a28dfdb8ed64",
+      "exceptions_sha256": "57942680748fd6aea5f7fcf29c340a4117624301f226662f5343c8a959cae609",
+      "units": [
+        "GEN_HAGAR_FLIGHT_AND_EXPULSION",
+        "GOSPEL_EMPTY_TOMB",
+        "GOSPEL_AUTHORITY_QUESTION"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch46_ctrl_block16_VD",
+      "sha256": "b8c3e4c77b78a75ae0c4f27cab7c721a0d6a1aa8865adca489aaaf06c2dc6049",
+      "inputs_frozen_sha256": "5078718ce2f2f022931e7c419e0b0152845fab47de0e064ac38bd4e4fdb07989",
+      "dimensions_sha256": "3913724956ccdedb4a14fbc9e4a6cb8abbc98403190a96b7f8f65eca1cb3aa6a",
+      "propositions_sha256": "d1b77695ba20a2695f2abab23debb54457a71c1928867ed40ebb94a598d9d2d7",
+      "exceptions_sha256": "a05127707df70000d211afe06125773066fdbc2f7992043ada2e561c023295d3",
+      "units": [
+        "GOSPEL_BAPTISM_OF_JESUS",
+        "GOSPEL_JOHN_BAPTIST_PREACHING",
+        "GEN_JACOB_SENT_TO_PADDAN_ARAM"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
     }
   ],
   "maintainer_notes": [
@@ -650,6 +698,10 @@
     {
       "date": "2026-12-07",
       "note": "Blocks 11-13 verified. Lk 7:36-50 computed both ways (external_context). Still pending: batch34 and errata hashes."
+    },
+    {
+      "date": "2026-12-07",
+      "note": "Blocks 14-16 verified. GEN_HAGAR unit split into two events inside unit (Gen 16:9, 16:15): unit key unchanged required; bounded both ways (split vs merged). batch34 + errata hashes still pending (2nd request); hold after block 19 until received."
     }
   ]
 }
