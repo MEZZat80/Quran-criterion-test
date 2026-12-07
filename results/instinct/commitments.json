@@ -496,6 +496,108 @@
         "GOSPEL_BURIAL"
       ],
       "received": "2026-12-07"
+    },
+    {
+      "label": "batch35_ctrl_block5_VD",
+      "sha256": "877277d255b9359de1fc18789e7af40e51ff7a07b419e0782166b57109f0c7a6",
+      "inputs_frozen_sha256": "3c17d00aad84591578474bcb0b175076a89da7ddd9667b1d7d307c96685f5de7",
+      "dimensions_sha256": "07023c9c5156ff30ca94080b4b62cf9a8029e20eb2e2bf0001e43d9a47397139",
+      "propositions_sha256": "e9473227171e3920e38d2fba056e4c539e800362213621414ce71a5b74666f5c",
+      "exceptions_sha256": "b4bbe896361f735295aaadd5dafed66f7c98d64cca980c199588173fd27d58e3",
+      "units": [
+        "GOSPEL_JAIRUS_DAUGHTER",
+        "GOSPEL_CENTURION_SERVANT",
+        "GEN_BEERSHEBA_NAMING"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch36_ctrl_block6_VD",
+      "sha256": "b3f253f7ee143f5b827d4a6096707dcd6c9b3ed0dc0a8d5c09455d64cb8a7eac",
+      "inputs_frozen_sha256": "81dd20655f5b3f6eca4c2afa1812a82cbab40baee3422587161f1c302af36544",
+      "dimensions_sha256": "b170423cf511fafdbe3b3202c17d61f42f12bd8a9521ed9f0e482245757a3b0a",
+      "propositions_sha256": "0e1901f9ba301a34804ab1fdc91ab81e978bb864fb9536316536163bed203a1e",
+      "exceptions_sha256": "680ef1d36cbbf9173912bb815da32925fa6eb80d301eaefc6ed95a67280b4a8f",
+      "units": [
+        "GOSPEL_CRUCIFIXION",
+        "GOSPEL_HEALING_PARALYTIC",
+        "GEN_ISAAC_PROMISED"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch37_ctrl_block7_VD",
+      "sha256": "b7a26a7b756950b8e6bb9cb32d117e0cebb66b691fb005375da7217f3ae48667",
+      "inputs_frozen_sha256": "83cad8a5d70a0220b0a6874ea3a9913552c635a9b3302f68e803bad98df7fbe5",
+      "dimensions_sha256": "d145f605f6acb0d934f68258de3ac9eacf4424b09d60bbdfbd2d089d83847f1e",
+      "propositions_sha256": "c9deeb93a3b35e4ee84f5b65258ff31bfe3290472b23e275a11c68ed1dd7d160",
+      "exceptions_sha256": "5e7d22da5362726dfed7879b473c8f520581649900eef2c16e49565a00b49a73",
+      "units": [
+        "GOSPEL_FEEDING_FIVE_THOUSAND",
+        "GOSPEL_FEEDING_FOUR_THOUSAND",
+        "GOSPEL_GERASENE_DEMONIAC"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch38_ctrl_block8_VD",
+      "sha256": "36a9567d57d98c02c2df0379b33eb70c5f09926225290b80418588c158e6a445",
+      "inputs_frozen_sha256": "819d368715e32b16d4c300cd2393677a70192cf7ff894c11d93e1acbf0cdabea",
+      "dimensions_sha256": "2d47b6a0e576129890c8418b9c43d8aac02593937f01d502ed3ff012cdf8caf0",
+      "propositions_sha256": "ddf1038348fc7eb439a8ccb5e1287631427ab4ff345f2f8e4c66442985fbea48",
+      "exceptions_sha256": "c0f112cc4665f12a09cc8c501e0e4a67f98d071e6fd8d92a92059c2a5147a0f3",
+      "units": [
+        "GOSPEL_CALL_OF_LEVI",
+        "GOSPEL_WITHERED_HAND",
+        "GEN_JACOB_RENAMED_ISRAEL"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch39_ctrl_block9_VD",
+      "sha256": "9537c3633bcb307b1dcc33a22b44eacf0766f8fbfff56c138cc556dd57c02986",
+      "inputs_frozen_sha256": "46f54b64905a540ad2bdcaa2bc75695cbc643dbf6622ce557c30f0e15ade6e62",
+      "dimensions_sha256": "dd611c8c555f3584f1945f337b527724de1ec2591edb1cf781d27ee778cd6afd",
+      "propositions_sha256": "1054b01337497110ea336a9022c7a30bcc0ea089d88fcd3f7fc8392ef186371f",
+      "exceptions_sha256": "788efdfeb4d162590469d6947a31be4d1bcae199cce508bc420dddd6c5671053",
+      "units": [
+        "GOSPEL_ZEBEDEES_SONS_REQUEST",
+        "GOSPEL_CAPERNAUM_SPIRIT",
+        "GOSPEL_PETERS_DENIAL"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch40_ctrl_block10_VD",
+      "sha256": "9940508f29da4000a79ba2e6641dda792f30d71ed1822c82039117e9d441cf7c",
+      "inputs_frozen_sha256": "39d9d0ecff91bbcd7dcd8d763f10801b55d7e4f8266f3dfd6bed96a77db66d36",
+      "dimensions_sha256": "755db4c0b8e68072dc3ad19ff74435497527abb16843431d01ba6548f372e08e",
+      "propositions_sha256": "8359f25dfe08282768499640b3c0de85202f39d6c471e8a88d9d26972f849069",
+      "exceptions_sha256": "13194ac64dbbeed2b5e7b30f1d805e2ad2919ef2874f569b82bf2e692d850751",
+      "units": [
+        "GOSPEL_SYROPHOENICIAN_WOMAN",
+        "GOSPEL_GETHSEMANE",
+        "GOSPEL_CALMING_STORM"
+      ],
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    }
+  ],
+  "maintainer_notes": [
+    {
+      "date": "2026-12-07",
+      "note": "Control block 4 (batch34) not received. Errata: USFM continuation-line reader fix; blocks 1-4 rechecked, only Luke 9:43 tail changed, no code changed (per executor)."
     }
   ]
 }
