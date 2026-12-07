@@ -688,6 +688,120 @@
       "label_ctrl": "translated, multi-editor, non-Arabic control",
       "received": "2026-12-07",
       "verified_by_maintainer": true
+    },
+    {
+      "label": "batch34_ctrl_block4_VD",
+      "sha256": "3c0a20865cc8369b487fa518f94c255890fa8fdc7627d844b203cd6a7c793e00",
+      "inputs_frozen_sha256": "42f5cf4939b8b5e774d4a1617778825f8f8f9d15f3e488b9a0327a2d221e4902",
+      "dimensions_sha256": "9bad493d6ae1ba92ef8b6808589295ea90c7bf7b54c078b1c24c67ca07459882",
+      "propositions_sha256": "e512d226d2e981d567d05bac13b844a8625e033a58ceda035a9dc3191136cec0",
+      "exceptions_sha256": "baba9c9c0643cccb088f9adaa69a77c5d46d50543a9bb09100b37c10ed624c91",
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch47_ctrl_block17_VD",
+      "sha256": "e5f10fc2680ce2b1e0a59b08d5f5a74f92db61e6f8b3917c84b980e158484ef1",
+      "inputs_frozen_sha256": "a4401d3e3e98f9ae0f32e1fc01da26c01b24c0ab93792a8d5b1e75bf8d5dbb3d",
+      "dimensions_sha256": "b0d775da2e4dc519d005584766b66ea078a0e96e35c22450ca51f8f047d84ce5",
+      "propositions_sha256": "bbf0a92dc8e8f13a4a6e637f388e8eb04776a746ebb61e297c2174f805df2fd7",
+      "exceptions_sha256": "ec887c65a9f6867cdb7b2de0f274a544a7286a5bfc8aaa7165c864827c216f4f",
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true,
+      "units": [
+        "GOSPEL_BLIND_BARTIMAEUS",
+        "GOSPEL_TRIBUTE_TO_CAESAR",
+        "GEN_JOSEPH_SOLD_INTERNAL_DOUBLET"
+      ]
+    },
+    {
+      "label": "batch48_ctrl_block18_VD",
+      "sha256": "742eaf80139cc6d801e2839a60efd049b6fd3deeb7ce9676126cb3cfbc6fac14",
+      "inputs_frozen_sha256": "bd4769a09a18e7babdd634933d1a175ac6ef9952caed0ab65a327844cbcceadd",
+      "dimensions_sha256": "c62177ac5e985c87fa66b80aff1623d3b3f65b0500871d065d90aa76b0bda765",
+      "propositions_sha256": "d874eda354d9baa62ac5547274c3a5f273b7d98d2e157ea430c3dbed70df7383",
+      "exceptions_sha256": "a9d4afffd61ea3ad5506ec6666a00f6b015bf44ba18aa78be2d346331ae740ae",
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true,
+      "units": [
+        "GEN_WIFE_SISTER",
+        "GOSPEL_PLUCKING_GRAIN",
+        "GOSPEL_TRANSFIGURATION"
+      ]
+    },
+    {
+      "label": "batch49_ctrl_block19_VD",
+      "sha256": "01ff1ca300d85144fe13c679a412e68161a4ae53f3ecb41d32ed00adfb5d7796",
+      "inputs_frozen_sha256": "99843a9fd3c6073c6a348d5da6dce6d40609b7b5b5ed8fa31e9ddeab06764c3d",
+      "dimensions_sha256": "d7ea3e328848199040375cbb750d7b7bcef8d815322e483b6a62e0f8eb1e904a",
+      "propositions_sha256": "4a941efb09eda2bf3130b7785a32ccb9122e1bbea6376f91ae8fdbb955e1e7e0",
+      "exceptions_sha256": "9ec52ff270520725ef18d0d1831dfc5c969146c9d42b0f911d54042f41864c00",
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true,
+      "units": [
+        "GOSPEL_GREAT_COMMANDMENT",
+        "GOSPEL_WIDOWS_MITE",
+        "GOSPEL_BEFORE_THE_SANHEDRIN"
+      ]
+    },
+    {
+      "label": "batch50_ctrl_block20_VD",
+      "sha256": "13ebdcb1018cf7fb41f080a37cdfb844f28356cd82fa6caacae53ac2b4723aea",
+      "inputs_frozen_sha256": "5e006d8449db40b2241ba515c05dfa1638d804eec1d1765e9ee8ccc49cf6307d",
+      "dimensions_sha256": "faad5d1d5c0998bac6ce3487fa5c3790a551a92b897e7a7c49d8fceb211eaf23",
+      "propositions_sha256": "2263d17d896b8991edc697e42eb44e714a1ec3f3636d314c765cc902f15ffd68",
+      "exceptions_sha256": "5334852cca0403d7ef94a36b0218951ce7f48361946e0230140cba50bebf2a69",
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true,
+      "units": [
+        "GOSPEL_JESUS_FAMILY",
+        "GOSPEL_PETERS_MOTHER_IN_LAW",
+        "GOSPEL_SENDING_THE_TWELVE"
+      ]
+    },
+    {
+      "label": "batch51_ctrl_block21_VD",
+      "sha256": "941c45120664ac846898760e3858c3c90acb752aef225b5130d4ced179e50b91",
+      "inputs_frozen_sha256": "b160919655d7fe966450689fa765488edf16c973bd495a801801f9fb5ff78bcd",
+      "dimensions_sha256": "20f652332da75335a6eae6b75330291099dd97f974e7f54859c06a36eba017a4",
+      "propositions_sha256": "50de9c9ce773b4ea37a6f30589a75db8215fb632746e50b2ad1386275d1cbd05",
+      "exceptions_sha256": "7f655a0f9a67d31a5a77d51c0acb85b0627af986b0f3d1f385c89b034df81605",
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true,
+      "units": [
+        "GOSPEL_BEFORE_PILATE",
+        "GOSPEL_PETERS_CONFESSION",
+        "GEN_ESAU_WIVES"
+      ]
+    },
+    {
+      "label": "batch53_ctrl_block15_v2_VD",
+      "sha256": "66d3724f526f10c4fcd8226c32f3d0c29750f1b4c3971374e49d6aa15643deb2",
+      "inputs_frozen_sha256": "32bb4a63ed77a260c85c26981f8cf840c877390248fba863f742e7f0f2527fbb",
+      "dimensions_sha256": "0068f6d2450019da9ecba29bb1e05dcccd4ccede10be7a2c6bf37ef00b97f406",
+      "propositions_sha256": "d32ab40277c5efdb842391e10a24e129f5a83807fdb760d80d78a28dfdb8ed64",
+      "exceptions_sha256": "57942680748fd6aea5f7fcf29c340a4117624301f226662f5343c8a959cae609",
+      "label_ctrl": "translated, multi-editor, non-Arabic control",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true,
+      "units": [
+        "GEN_HAGAR_FLIGHT_AND_EXPULSION",
+        "GOSPEL_EMPTY_TOMB",
+        "GOSPEL_AUTHORITY_QUESTION"
+      ],
+      "supersedes": "batch45_ctrl_block15_VD"
+    },
+    {
+      "label": "batch52_ctrl_closing_summary",
+      "sha256": "cf33a76f62ce0c3f1565311e882d9957fa4a644f0e1e059b32b57c122fa35e3d",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
     }
   ],
   "maintainer_notes": [
@@ -702,6 +816,20 @@
     {
       "date": "2026-12-07",
       "note": "Blocks 14-16 verified. GEN_HAGAR unit split into two events inside unit (Gen 16:9, 16:15): unit key unchanged required; bounded both ways (split vs merged). batch34 + errata hashes still pending (2nd request); hold after block 19 until received."
+    },
+    {
+      "date": "2026-12-07",
+      "note": "batch34 and reader errata received and verified; block-4 gap closed. batch53 v2 verified: all batch45 coding/frozen files byte-identical, adds merged-view only. Blocks 17-21 + closing summary verified. Controls B2 (MD15) Van Dyck pass complete: 21 blocks, 63 units. Next: MD5 original-language sensitivity."
+    }
+  ],
+  "errata": [
+    {
+      "id": "ERR-VD-READER-1",
+      "date": "2026-12-07",
+      "reader_before_vtxt_old_py": "860bf0871d085f4d5f8e7dd4dd8279c7af4d7ef9f6500cfa82a9be4683c3fc12",
+      "reader_after_vtxt_py": "0b413801537f17f79e52eae903b7b6759591d5c05101fca103491b801f2a4b50",
+      "recheck_log_b1_4": "2e65b696e1b6dbc5eca0dace8f9410d9ec62504cfd010e498c64d615ad7cb961",
+      "scope": "1 differing verse (Lk 9:43 tail) in blocks 1-4; executor states no code changed"
     }
   ]
 }
