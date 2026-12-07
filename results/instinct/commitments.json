@@ -473,6 +473,28 @@
       ],
       "received": "2026-12-07",
       "note": "batch31 not received by maintainer"
+    },
+    {
+      "label": "batch31_ctrl_block1_v2_symmetry_backfill",
+      "sha256": "151da8988a69bbb3646550d3b675e2657ae4a82abcc12379a3301a6910056645",
+      "exceptions_v2_sha256": "8049d0b8abe6c69dbaa294e642cb4755cab638d2fa4a8ace50c5cc5ba87d222d",
+      "exceptions_v1_sha256": "df27dfa31b370c33f18cfbd93caac7ebec72bb2bc9b2d666bcedea51c4ac2023",
+      "received": "2026-12-07",
+      "note": "hash announced by executor; zip file not yet received by maintainer (upload contained batch33 twice)"
+    },
+    {
+      "label": "translated, multi-editor, non-Arabic control",
+      "sha256": "6b54dcd911582903ca4dc5d6ab2817ebde93221d47bca4c09d556b1ab025db54",
+      "inputs_frozen_sha256": "5e75a76ecd339f1873a7f5f994e7554e3ff75b00aeb21b6ae855772798d22cbb",
+      "dimensions_sha256": "cc3c911ebc40b953e138a2e5ae28d756b75cc9779a4e0e8091882d5591d8454b",
+      "propositions_sha256": "366a833e46bff0bd582dd0b433c490a1bed7f186f0c1279619a7d42b53ef09b0",
+      "exceptions_sha256": "104dd8c595fb27ce73c4468cc6348e929617aa125e57412942c7c65216f0ff55",
+      "units": [
+        "GOSPEL_CHILDREN_BLESSED",
+        "GEN_COVENANT_WITH_ABRAHAM",
+        "GOSPEL_BURIAL"
+      ],
+      "received": "2026-12-07"
     }
   ]
 }
