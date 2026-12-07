@@ -480,7 +480,8 @@
       "exceptions_v2_sha256": "8049d0b8abe6c69dbaa294e642cb4755cab638d2fa4a8ace50c5cc5ba87d222d",
       "exceptions_v1_sha256": "df27dfa31b370c33f18cfbd93caac7ebec72bb2bc9b2d666bcedea51c4ac2023",
       "received": "2026-12-07",
-      "note": "hash announced by executor; zip file not yet received by maintainer (upload contained batch33 twice)"
+      "note": "file received and verified by maintainer 2026-12-07",
+      "verified_by_maintainer": true
     },
     {
       "label": "translated, multi-editor, non-Arabic control",
