@@ -802,6 +802,57 @@
       "sha256": "cf33a76f62ce0c3f1565311e882d9957fa4a644f0e1e059b32b57c122fa35e3d",
       "received": "2026-12-07",
       "verified_by_maintainer": true
+    },
+    {
+      "label": "batch54_md5_block1",
+      "sha256": "69ed7d30f1de750dbb02930c7d6840ba25a998bf592a0db35500ee0f5b17ebe4",
+      "inputs_frozen_sha256": "461ab6563ff0973922da5f434cd04b9a658972c974bfd810d39dcbbd813aa806",
+      "dimensions_sha256": "f734733c14c968dd5d33799de4b390a509595277919c71b9f6e8bc1ae47fc608",
+      "propositions_sha256": "0ddfa5c726be7afc88ba7678f145a04e5907cbdcf2844636d9ea81962836c40e",
+      "exceptions_sha256": "a2a9302f2136f2bd2a7f0f0fafa52608091c8e771ceb2653ad0e809758718d0c",
+      "units": [
+        "GOSPEL_HEALINGS_AT_EVENING",
+        "GOSPEL_TEMPLE_CLEANSING",
+        "GOSPEL_DEATH_OF_JOHN_BAPTIST"
+      ],
+      "label_ctrl": "original-language sensitivity (MD5): WLC / Nestle 1904; primary remains Van Dyck",
+      "original_reader_otxt_py_sha256": "aac30b14c9cf0bd260404415124f9df96e99cddbb804a34db1ca95619ed58f0f",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch55_md5_block2",
+      "sha256": "6689ef666aade1b8e23ef536b38bbfe6d225359017341471b855aec83d4f0b1d",
+      "inputs_frozen_sha256": "7235708b6ff7cff64c164bd8e2259485d837e0cc21549667465836bd41a41108",
+      "dimensions_sha256": "b4d587b56d87f4a0f0f1ee871a9e93239ebbac69c7ebe012f7da65d9a82485da",
+      "propositions_sha256": "21998f385d8cf1aac0179cf45bcf1f918cb90d80d4372d8f7bc6a8f95a93543d",
+      "exceptions_sha256": "4893177a62f14cc286f038d6db8675a1d14ecaed01e0af14a09ea117eed6df9b",
+      "units": [
+        "GOSPEL_FIG_TREE_CURSED",
+        "GOSPEL_BOY_WITH_SPIRIT",
+        "GOSPEL_TRIUMPHAL_ENTRY"
+      ],
+      "label_ctrl": "original-language sensitivity (MD5): WLC / Nestle 1904; primary remains Van Dyck",
+      "original_reader_otxt_py_sha256": "aac30b14c9cf0bd260404415124f9df96e99cddbb804a34db1ca95619ed58f0f",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "batch56_md5_block3",
+      "sha256": "fc70b7deff02736511c644ff138151a08dcfbc7665fe5daa0ebf6cb56f4508bc",
+      "inputs_frozen_sha256": "b0ab2ce38e5a3b91023adcea89056c7fcfb5c59915932c001c71f2a51c02ebad",
+      "dimensions_sha256": "afa72285598f229281c069135e2519af34a191273454e7a4fac3fd2825c76b1f",
+      "propositions_sha256": "3161dfe0331768385140d89e37cde529a4e8574723d9610f9d8981e4ad77b3b5",
+      "exceptions_sha256": "972e6fcd2191d99c01dee2f382d53cc2bdfc363f2b05f3b08aa82f9f27f695e2",
+      "units": [
+        "GEN_COVENANT_WITH_ABRAHAM",
+        "GOSPEL_BURIAL",
+        "GOSPEL_CHILDREN_BLESSED"
+      ],
+      "label_ctrl": "original-language sensitivity (MD5): WLC / Nestle 1904; primary remains Van Dyck",
+      "original_reader_otxt_py_sha256": "aac30b14c9cf0bd260404415124f9df96e99cddbb804a34db1ca95619ed58f0f",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
     }
   ],
   "maintainer_notes": [
@@ -820,6 +871,10 @@
     {
       "date": "2026-12-07",
       "note": "batch34 and reader errata received and verified; block-4 gap closed. batch53 v2 verified: all batch45 coding/frozen files byte-identical, adds merged-view only. Blocks 17-21 + closing summary verified. Controls B2 (MD15) Van Dyck pass complete: 21 blocks, 63 units. Next: MD5 original-language sensitivity."
+    },
+    {
+      "date": "2026-12-07",
+      "note": "MD5 blocks 1-3 verified; otxt.py identical across the 3 zips (aac30b14...). Textual variants (Mk 6:20, Mt 17:20, Mk 9:29, Mt 17:21) documented as text-base differences, not coding changes."
     }
   ],
   "errata": [
