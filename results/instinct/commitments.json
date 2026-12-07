@@ -436,6 +436,14 @@
       "closing_summary_md_sha256": "d3170745a02a82ee1c5f5f7d4d382f8cf50c31ba40861426d1997c02a5927192",
       "received": "2026-12-06",
       "note": "summary hash recomputed by maintainer from inside the zip: match"
+    },
+    {
+      "label": "batch29_MD15_steps1_2_control_units",
+      "sha256": "58503c13fe7fc40eb4e8282cb92eb3b36a82060e616206433cee3851f5f53fcd",
+      "control_units_frozen_sha256": "4c65fe909336e30db178cecac10b2ce973531e55aca4b30d932e5f7390a93be7",
+      "units": 63,
+      "received": "2026-12-07",
+      "note": "maintainer inspected unit list only (pre-coding); confirmed with both-ways rule for Lk 7:36-50 and Jn 4:46-54"
     }
   ]
 }
