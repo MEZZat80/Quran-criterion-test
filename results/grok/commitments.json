@@ -58116,12 +58116,32 @@
       "received": "2026-12-06",
       "verified_by_maintainer": true,
       "note": "inferential roots ranks 365-379; salt hash committed 2f5e145a before build"
+    },
+    {
+      "label": "axis1_batch14a_14b_snapshot",
+      "sha256": "a1a8b09e5b3d610dc7e0f38b82630cd443ef13bd77860aaba188a39bf46261f5",
+      "ranks": "311-330",
+      "note": "One rebuilt repository snapshot (2165 files) sent under both names 14a and 14b; byte-identical. Supersedes old 14a hash 945db568 (executor D45).",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
+    },
+    {
+      "label": "S9_blind_pack_supp1",
+      "sha256": "9cac865bc2ef2e5183582c24b7494086460cef44426ab756a54988ec7fe237f3",
+      "ranks": "291-330",
+      "note": "salt hash f29cbfae accepted as late disclosure (executor D46)",
+      "received": "2026-12-07",
+      "verified_by_maintainer": true
     }
   ],
   "maintainer_notes": [
     {
       "date": "2026-12-06",
       "note": "15b: executor states D52 line hash 91d97d59... is stale; correct hash is 094d1718.... Batches 14a/14b (ranks 311-330) and supp1 pack not yet received by maintainer. Executor message included interim axis-1 percentages; recorded as R5 disclosure-to-maintainer incident, not relayed."
+    },
+    {
+      "date": "2026-12-07",
+      "note": "14a/14b gap closed by one snapshot zip covering 311-330; supp1 received. 17a/17b/supp4 zips not yet received by maintainer (only supp4 salt hash commit 09f258e). R5 incident refers to the 15a/15b message (D54), not 17a/17b. MD12-15 hashes sent to executor; they govern B2/audit/controls, not axis 1."
     }
   ]
 }
