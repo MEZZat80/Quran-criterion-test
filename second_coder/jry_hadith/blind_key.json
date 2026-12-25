@@ -1,0 +1,277 @@
+{
+ "1": {
+  "k": "53",
+  "class": "H",
+  "speaker": "R"
+ },
+ "2": {
+  "k": "173",
+  "class": "M",
+  "speaker": "N"
+ },
+ "3": {
+  "k": "19",
+  "class": "M",
+  "speaker": "N"
+ },
+ "4": {
+  "k": "108",
+  "class": "M",
+  "speaker": "R"
+ },
+ "5": {
+  "k": "193",
+  "class": "H",
+  "speaker": "N"
+ },
+ "6": {
+  "k": "175",
+  "class": "H",
+  "speaker": "N"
+ },
+ "7": {
+  "k": "314",
+  "class": "H",
+  "speaker": "N"
+ },
+ "8": {
+  "k": "20",
+  "class": "M",
+  "speaker": "N"
+ },
+ "9": {
+  "k": "177",
+  "class": "M",
+  "speaker": "N"
+ },
+ "10": {
+  "k": "194",
+  "class": "H",
+  "speaker": "N"
+ },
+ "11": {
+  "k": "7",
+  "class": "H",
+  "speaker": "R"
+ },
+ "12": {
+  "k": "102",
+  "class": "H",
+  "speaker": "N"
+ },
+ "13": {
+  "k": "178",
+  "class": "M",
+  "speaker": "N"
+ },
+ "14": {
+  "k": "61",
+  "class": "H",
+  "speaker": "N"
+ },
+ "15": {
+  "k": "18",
+  "class": "H",
+  "speaker": "R"
+ },
+ "16": {
+  "k": "297",
+  "class": "H?",
+  "speaker": "N"
+ },
+ "17": {
+  "k": "269",
+  "class": "H",
+  "speaker": "N"
+ },
+ "18": {
+  "k": "198",
+  "class": "M?",
+  "speaker": "N"
+ },
+ "19": {
+  "k": "56",
+  "class": "H",
+  "speaker": "R"
+ },
+ "20": {
+  "k": "133",
+  "class": "M",
+  "speaker": "R"
+ },
+ "21": {
+  "k": "52",
+  "class": "M",
+  "speaker": "R"
+ },
+ "22": {
+  "k": "270",
+  "class": "H",
+  "speaker": "N"
+ },
+ "23": {
+  "k": "201",
+  "class": "H",
+  "speaker": "N"
+ },
+ "24": {
+  "k": "81",
+  "class": "H",
+  "speaker": "R"
+ },
+ "25": {
+  "k": "268",
+  "class": "M",
+  "speaker": "N"
+ },
+ "26": {
+  "k": "152",
+  "class": "M",
+  "speaker": "N"
+ },
+ "27": {
+  "k": "251",
+  "class": "M",
+  "speaker": "R"
+ },
+ "28": {
+  "k": "22",
+  "class": "M",
+  "speaker": "N"
+ },
+ "29": {
+  "k": "69",
+  "class": "M",
+  "speaker": "N"
+ },
+ "30": {
+  "k": "58",
+  "class": "H",
+  "speaker": "R"
+ },
+ "31": {
+  "k": "273",
+  "class": "M",
+  "speaker": "N"
+ },
+ "32": {
+  "k": "317",
+  "class": "M",
+  "speaker": "R"
+ },
+ "33": {
+  "k": "79",
+  "class": "H?",
+  "speaker": "N"
+ },
+ "34": {
+  "k": "195",
+  "class": "H",
+  "speaker": "N"
+ },
+ "35": {
+  "k": "59",
+  "class": "H",
+  "speaker": "R"
+ },
+ "36": {
+  "k": "70",
+  "class": "AMB",
+  "speaker": "R"
+ },
+ "37": {
+  "k": "274",
+  "class": "M",
+  "speaker": "N"
+ },
+ "38": {
+  "k": "254",
+  "class": "M",
+  "speaker": "N"
+ },
+ "39": {
+  "k": "174",
+  "class": "H?",
+  "speaker": "N"
+ },
+ "40": {
+  "k": "172",
+  "class": "H",
+  "speaker": "R"
+ },
+ "41": {
+  "k": "4",
+  "class": "H",
+  "speaker": "N"
+ },
+ "42": {
+  "k": "284",
+  "class": "M",
+  "speaker": "N"
+ },
+ "43": {
+  "k": "307",
+  "class": "M",
+  "speaker": "R"
+ },
+ "44": {
+  "k": "229",
+  "class": "H",
+  "speaker": "R"
+ },
+ "45": {
+  "k": "114",
+  "class": "M",
+  "speaker": "R"
+ },
+ "46": {
+  "k": "308",
+  "class": "M",
+  "speaker": "N"
+ },
+ "47": {
+  "k": "267",
+  "class": "M",
+  "speaker": "N"
+ },
+ "48": {
+  "k": "293",
+  "class": "H",
+  "speaker": "N"
+ },
+ "49": {
+  "k": "100",
+  "class": "H",
+  "speaker": "N"
+ },
+ "50": {
+  "k": "57",
+  "class": "H",
+  "speaker": "R"
+ },
+ "51": {
+  "k": "286",
+  "class": "AMB",
+  "speaker": "R"
+ },
+ "52": {
+  "k": "71",
+  "class": "H",
+  "speaker": "N"
+ },
+ "53": {
+  "k": "21",
+  "class": "M",
+  "speaker": "N"
+ },
+ "54": {
+  "k": "285",
+  "class": "M",
+  "speaker": "N"
+ },
+ "55": {
+  "k": "171",
+  "class": "H",
+  "speaker": "R"
+ }
+}
